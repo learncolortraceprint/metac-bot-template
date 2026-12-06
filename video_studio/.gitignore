@@ -1,0 +1,6 @@
+.env
+projects/**/assets/
+projects/**/audio/
+projects/**/build/
+__pycache__/
+.pytest_cache/

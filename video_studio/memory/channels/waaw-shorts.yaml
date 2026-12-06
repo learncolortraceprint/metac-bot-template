@@ -1,0 +1,21 @@
+# Facts verified 2026-12-06 via vidIQ vidiq_user_channels. Fields marked TODO need the owner's input.
+name: WaaW Shorts
+slug: waaw-shorts
+youtube_channel_id: UCGm7MPQCMPwy9MYusGxikTQ
+handle: "@waawshorts"
+stats_at_setup: {subscribers: 76, views: 73302, videos: 129}
+niche: TODO (run vidiq_youtube_channel_audit to see what has worked)
+formats: [short]
+audience:
+  primary: TODO
+promise: TODO
+voice:
+  provider: elevenlabs
+  voice_id: TODO
+  style: TODO
+visual_style:
+  look: TODO
+  ai_label_text: AI-generated reenactment
+sound: natural ambience + sound effects; NO music
+do: []
+dont: []

@@ -1,0 +1,13 @@
+name: ""
+slug: ""
+youtube_channel_id: ""
+handle: ""
+niche: ""
+formats: [short]
+audience: {primary: "", watch_context: ""}
+promise: ""
+voice: {provider: elevenlabs, voice_id: "", style: ""}
+visual_style: {footage_priority: [], look: "", ai_label_text: AI-generated reenactment}
+sound: natural ambience + sound effects; NO music
+do: []
+dont: []

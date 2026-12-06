@@ -1,0 +1,23 @@
+# Facts verified 2026-12-06 via vidIQ vidiq_user_channels. Fields marked TODO need the owner's input.
+name: Apex Exotic
+slug: apex-exotic
+youtube_channel_id: UCOblTb4z4HcxaJbIs0Tj10g
+handle: "@apexexoticwild"
+stats_at_setup: {subscribers: 0, views: 3, videos: 2}
+niche: wildlife / exotic animals (inferred from name and handle; confirm)   # TODO confirm
+formats: [short, long]
+audience:
+  primary: TODO (e.g. 13-34, English-speaking, curious about rare animals)
+  watch_context: TODO
+promise: TODO one sentence ("Real facts about the world's strangest animals in 60 seconds")
+voice:
+  provider: elevenlabs   # or vidiq
+  voice_id: TODO         # pick once from creative_list_voices, then keep it fixed for brand consistency
+  style: calm documentary narrator, measured pace, no hype
+visual_style:
+  footage_priority: [authentic stock of the exact species, authentic stock of habitat, labelled AI visualisation]
+  look: natural colour, no heavy filters, captions bottom-centre, bold white with black outline
+  ai_label_text: AI visualisation
+sound: ambience of the animal's habitat + subtle foley; NO music
+do: [cite species facts from primary sources, name the species and region accurately]
+dont: [show a different species as if it were the subject, exaggerate danger, gore]
