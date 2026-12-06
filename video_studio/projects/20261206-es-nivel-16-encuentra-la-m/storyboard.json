@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "Nivel 16: Encuentra la M",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

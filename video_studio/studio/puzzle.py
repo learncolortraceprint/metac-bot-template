@@ -54,6 +54,8 @@ def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
         tmp = Image.new("RGBA", (260, 260), (0, 0, 0, 0))
         ImageDraw.Draw(tmp).text((130, 130), sym, font=f, anchor="mm", fill=color)
         tmp = tmp.crop(tmp.getbbox() or (0, 0, 260, 260))
+        target = int(size * 0.78)  # letters need visible gaps between neighbours
+        tmp.thumbnail((target, target), Image.LANCZOS)
     tmp.thumbnail((size, size), Image.LANCZOS)
     tile = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     tile.paste(tmp, ((size - tmp.width) // 2, (size - tmp.height) // 2), tmp)
@@ -82,7 +84,7 @@ def _rich_text(draw: ImageDraw.ImageDraw, base: Image.Image, text: str, cy: int,
 def render_frames(spec: PuzzleSpec):
     rng = random.Random(spec.seed)
     odd_idx = rng.randrange(spec.cols * spec.rows)
-    top, bottom, margin = 330, 1660, 40
+    top, bottom, margin = 320, 1600, 60
     cell = min((W - 2 * margin) // spec.cols, (bottom - top) // spec.rows)
     gx = (W - cell * spec.cols) // 2
     gy = top + ((bottom - top) - cell * spec.rows) // 2
