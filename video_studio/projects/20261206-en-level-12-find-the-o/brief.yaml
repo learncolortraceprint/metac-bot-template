@@ -1,0 +1,12 @@
+topic: 'en Level 12: Find the O'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-06T04:42:39+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: O
+  crowd: '0'
+  seed: 1000
+updated_at: '2026-12-06T04:43:18+00:00'

@@ -35,6 +35,7 @@ class PuzzleSpec:
     bg: str = "#fff7e0"
     seed: int | None = None
     footer: str = ""               # e.g. "Comment your time!"
+    reveal_text: str = "Found it?"
 
 
 def _is_emoji(s: str) -> bool:
@@ -61,10 +62,13 @@ def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
 
 def _rich_text(draw: ImageDraw.ImageDraw, base: Image.Image, text: str, cy: int, size: int) -> None:
     """Centered line mixing normal text and emoji."""
-    font = ImageFont.truetype(TEXT_FONT, size)
-    parts: list[tuple[str, int]] = []
-    for ch in text.replace("\ufe0f", ""):
-        parts.append((ch, size if _is_emoji(ch) else int(draw.textlength(ch, font=font))))
+    text = text.replace("\ufe0f", "")
+    while True:  # shrink until the line fits with a margin
+        font = ImageFont.truetype(TEXT_FONT, size)
+        parts = [(ch, size if _is_emoji(ch) else int(draw.textlength(ch, font=font))) for ch in text]
+        if sum(w for _, w in parts) <= W - 100 or size <= 30:
+            break
+        size -= 4
     x = (W - sum(w for _, w in parts)) // 2
     for ch, w in parts:
         if _is_emoji(ch):
@@ -114,7 +118,7 @@ def render_frames(spec: PuzzleSpec):
             k = min(1.0, (f - n_search) / (0.25 * FPS))     # circle grows in over 0.25 s
             rad = int(cell * (0.4 + 0.35 * k))
             dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=12)
-            dr.text((W // 2, bar_y + 10), "Found it?", font=ImageFont.truetype(TEXT_FONT, 70), anchor="mm", fill="#e8423f")
+            dr.text((W // 2, bar_y + 10), spec.reveal_text, font=ImageFont.truetype(TEXT_FONT, 70), anchor="mm", fill="#e8423f")
         yield im
     return
 

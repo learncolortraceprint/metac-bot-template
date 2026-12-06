@@ -21,6 +21,7 @@ exercised beyond listing; **BLOCKED** = configured but unreachable; **NOT SET UP
 | Thumbnails | vidIQ thumbnail generate/score; Canva MCP | CONNECTED | |
 | Assembly, captions, loudness | FFmpeg 6.1 local + studio | TESTED | 4/4 pytest end-to-end tests; real Pexels clip render |
 | YouTube analytics | vidIQ channel/video analytics | CONNECTED | |
+| YouTube upload | vidIQ `video_upload` (localFile -> curl to GCS) -> `social_post_draft_create` -> `social_post_publish` | PARTIAL | 2026-12-06: file upload + private YouTube draft TESTED on WaaW Shorts; publish step awaiting approval |
 | YouTube Data API | studio.providers.youtube | NOT SET UP | googleapis.com reachable; needs API key (reads). Uploads: use vidIQ or Studio |
 | Runway API | runway-dev plugin | BLOCKED | proxy refuses api host; **not needed** (Runway models available via ElevenLabs) |
 | Apify | apify plugin | BLOCKED | proxy refuses mcp.apify.com; **optional** (vidIQ covers TikTok/IG/X trends) |

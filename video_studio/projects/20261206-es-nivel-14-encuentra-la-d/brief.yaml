@@ -1,0 +1,12 @@
+topic: 'es Nivel 14: Encuentra la d'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-06T04:42:52+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: d
+  crowd: b
+  seed: 1021
+updated_at: '2026-12-06T04:43:27+00:00'
