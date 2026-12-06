@@ -1,0 +1,136 @@
+{
+  "claims": [
+    {
+      "claim": "Sperm whales rest motionless in a vertical posture near the surface (drift dives)",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1016/j.cub.2007.11.003",
+          "title": "Stereotypical resting behavior of the sperm whale (Miller et al. 2008)",
+          "publisher": "Current Biology",
+          "accessed": "2026-12-06",
+          "primary": true
+        },
+        {
+          "url": "https://doi.org/10.1002/ece3.3322",
+          "title": "Sperm whale dive behavior characteristics... (Irvine et al. 2017)",
+          "publisher": "Ecology and Evolution",
+          "accessed": "2026-12-06",
+          "primary": true
+        },
+        {
+          "url": "https://doi.org/10.1242/jeb.251920",
+          "title": "Buoyancy regulation through modulation of onboard gas volume by resting sperm whales (Freymond, Burslem, Miller 2026)",
+          "publisher": "Journal of Experimental Biology",
+          "accessed": "2026-12-06",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Miller 2008 is the primary description; Irvine 2017 and Freymond 2026 restate it.",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "claim": "Scientists think these drift dives are how sperm whales sleep",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1016/j.cub.2007.11.003",
+          "title": "Stereotypical resting behavior of the sperm whale (Miller et al. 2008)",
+          "publisher": "Current Biology",
+          "accessed": "2026-12-06",
+          "primary": true
+        },
+        {
+          "url": "https://doi.org/10.1002/ece3.3322",
+          "title": "Sperm whale dive behavior characteristics... (Irvine et al. 2017)",
+          "publisher": "Ecology and Evolution",
+          "accessed": "2026-12-06",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Irvine: 'thought to be resting'; Miller 2008 indexed under Sleep/physiology. Phrase as 'scientists think'.",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "claim": "A 2026 study found resting sperm whales release bubbles, thought to help control buoyancy",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1242/jeb.251920",
+          "title": "Buoyancy regulation through modulation of onboard gas volume by resting sperm whales (Freymond, Burslem, Miller 2026)",
+          "publisher": "Journal of Experimental Biology",
+          "accessed": "2026-12-06",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Abstract: all resting individuals released bubbles; hypothesised buoyancy regulation. Say 'scientists think'.",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "claim": "Sperm whales are the largest toothed whales, males up to about 16 m (52 ft)",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+          "title": "Sperm Whale species profile",
+          "publisher": "NOAA Fisheries",
+          "accessed": "2026-12-06",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "claim": "Sperm whales hunt squid on dives that often last about 45 minutes",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+          "title": "Sperm Whale species profile",
+          "publisher": "NOAA Fisheries",
+          "accessed": "2026-12-06",
+          "primary": true
+        },
+        {
+          "url": "https://doi.org/10.1111/j.1365-2656.2006.01101.x",
+          "title": "Deep-diving foraging behaviour of sperm whales (Watwood et al. 2006)",
+          "publisher": "Journal of Animal Ecology",
+          "accessed": "2026-12-06",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Watwood: mean dive 45 min (SD 6.3); NOAA: dives can last 45 min, diet includes squid.",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "claim": "Sperm whale clicks reach up to 236 dB re 1 uPa underwater, the loudest sound made by any animal",
+      "sources": [
+        {
+          "url": "https://www.guinnessworldrecords.de/world-records/70669-loudest-animal-sound",
+          "title": "Loudest animal sound",
+          "publisher": "Guinness World Records",
+          "accessed": "2026-12-06",
+          "primary": false
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0144503",
+          "title": "Size distribution of sperm whales... (Caruso et al. 2015), citing Mohl et al. 2003",
+          "publisher": "PLOS ONE",
+          "accessed": "2026-12-06",
+          "primary": true
+        },
+        {
+          "url": "https://www.britannica.com/science/What-Is-the-Loudest-Animal-on-Earth",
+          "title": "What is the loudest animal on Earth?",
+          "publisher": "Encyclopaedia Britannica",
+          "accessed": "2026-12-06",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Say 'underwater'; do not compare with in-air decibels (jet engine comparison is misleading).",
+      "at": "2026-12-06T04:26:16+00:00"
+    }
+  ]
+}

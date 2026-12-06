@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "tool": "vidiq",
+      "action": "outliers+trending+rising keywords",
+      "credits": 15,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "find_broll x7",
+      "credits": 7,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "tool": "firecrawl",
+      "action": "3 paper searches + 3 scrapes + 1 search",
+      "credits": 5,
+      "usd": 0,
+      "note": "paper-search credits not reported; 5 is a floor",
+      "at": "2026-12-06T04:26:16+00:00"
+    }
+  ]
+}
