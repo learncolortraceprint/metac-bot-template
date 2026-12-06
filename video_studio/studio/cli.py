@@ -10,6 +10,7 @@
   finish PROJECT                 record costs to memory (after QC passes)
   perf ...                       append a performance row
   lesson TEXT [--channel C] [--evidence E]
+  puzzle --channel C --odd X --crowd Y --title T [--seed N --cols 7 --rows 10 --footer F]
 """
 
 from __future__ import annotations
@@ -142,6 +143,15 @@ def cmd_lesson(a) -> int:
     return 0
 
 
+def cmd_puzzle(a) -> int:
+    from .puzzle import PuzzleSpec, make_project
+    spec = PuzzleSpec(odd=a.odd, crowd=a.crowd, title=a.title, cols=a.cols, rows=a.rows, seed=a.seed,
+                      footer=a.footer, search_seconds=a.seconds)
+    proj = make_project(spec, a.channel)
+    print(proj.root)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="studio")
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -175,6 +185,12 @@ def main(argv: list[str] | None = None) -> int:
     pf.add_argument("--notes", default=""); pf.set_defaults(fn=cmd_perf)
     le = sp.add_parser("lesson"); le.add_argument("text"); le.add_argument("--channel", default="all")
     le.add_argument("--evidence", default=""); le.set_defaults(fn=cmd_lesson)
+    pz = sp.add_parser("puzzle")
+    for x in ("--channel", "--odd", "--crowd", "--title"):
+        pz.add_argument(x, required=True)
+    pz.add_argument("--cols", type=int, default=7); pz.add_argument("--rows", type=int, default=10)
+    pz.add_argument("--seed", type=int, default=None); pz.add_argument("--footer", default="")
+    pz.add_argument("--seconds", type=float, default=6.0); pz.set_defaults(fn=cmd_puzzle)
     a = ap.parse_args(argv)
     return a.fn(a)
 

@@ -1,21 +1,33 @@
-# Facts verified 2026-12-06 via vidIQ vidiq_user_channels. Fields marked TODO need the owner's input.
+# Updated 2026-12-06 from vidIQ channel audit (period 2026-11-04..12-03) + channel_videos.
 name: WaaW Shorts
 slug: waaw-shorts
 youtube_channel_id: UCGm7MPQCMPwy9MYusGxikTQ
 handle: "@waawshorts"
 stats_at_setup: {subscribers: 76, views: 73302, videos: 129}
-niche: TODO (run vidiq_youtube_channel_audit to see what has worked)
-formats: [short]
+niche: visual puzzles ("find the odd one") for kids and families, English + Spanish
+formats: [short]            # long-form compilations: 16% avg viewed, ~100 views/month; paused
 audience:
-  primary: TODO
-promise: TODO
+  primary: parents 25-44 (68% of signed-in viewers; 56% female) watching with or for kids
+  note: kids watching on a parent's account are counted as the parent
+promise: a quick, fair eye puzzle you can solve in 6 seconds, then see the answer
 voice:
-  provider: elevenlabs
-  voice_id: TODO
-  style: TODO
+  provider: none            # puzzles need no narration
+  voice_id: null
 visual_style:
-  look: TODO
+  look: cream background, emoji or letter grid, countdown bar, red circle reveal
+  generator: python -m studio puzzle (local, 0 credits)
   ai_label_text: AI-generated reenactment
-sound: natural ambience + sound effects; NO music
-do: []
-dont: []
+sound: synthesized ticks + reveal pop; NO music
+evidence:
+  winners: "Level N: Find the X among Ys", 6-8 s, outlier 41-55x, avg viewed 120-160% (rewatches)
+  weak: ABC letter Shorts (0.1-0.6x), count-the-dots math (0.03x), coloring pages, 14-37 s quizzes
+  spanish: same format in Spanish also reaches ~1K (Nivel 1 dog/cats 1.15x)
+  traffic: 95% Shorts feed; subscribers ~1.1 per 1K views (low)
+do:
+  - 6-8 s, one odd item, numbered "Level N" series, difficulty rising
+  - end on the answer so the loop restarts the puzzle
+  - ask a real question in the title ("Can you find...?")
+  - publish the Spanish twin of every winner
+dont:
+  - invented statistics in titles ("Only 1% can find..." is not measured: deceptive per standards)
+  - long intros, narration, music

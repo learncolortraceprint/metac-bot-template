@@ -106,3 +106,13 @@ def test_unlabelled_ai_fails_qc(proj: Project):
     proj.write_json("storyboard.json", board)
     r = run_qc(proj)
     assert any("without on-screen label" in x["message"] for x in r["findings"])
+
+
+def test_puzzle_short_renders_and_passes_qc(tmp_path, monkeypatch):
+    from studio.puzzle import PuzzleSpec, make_project
+    monkeypatch.setattr(project_mod, "PROJECTS_DIR", tmp_path)
+    proj = make_project(PuzzleSpec(odd="🐆", crowd="🐅", title="Level 1: Find the 🐆", seed=1,
+                                   footer="Comment your time ⏱️"), channel="waaw-shorts")
+    info = probe(proj.path("build/final.mp4"))
+    assert abs(float(info["format"]["duration"]) - 8.0) < 0.2
+    assert run_qc(proj)["passed"]
