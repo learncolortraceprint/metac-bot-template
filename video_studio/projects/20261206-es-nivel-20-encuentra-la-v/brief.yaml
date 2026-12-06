@@ -1,0 +1,12 @@
+topic: 'es Nivel 20: Encuentra la v'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-06T06:11:04+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: v
+  crowd: y
+  seed: 3021
+updated_at: '2026-12-06T06:11:29+00:00'

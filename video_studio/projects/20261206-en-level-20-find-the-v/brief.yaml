@@ -1,0 +1,12 @@
+topic: 'en Level 20: Find the v'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-06T06:11:01+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: v
+  crowd: y
+  seed: 3020
+updated_at: '2026-12-06T06:11:28+00:00'

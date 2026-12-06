@@ -1,0 +1,12 @@
+topic: 'es Nivel 19: Encuentra la G'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-06T06:10:59+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: G
+  crowd: C
+  seed: 3011
+updated_at: '2026-12-06T06:11:28+00:00'
