@@ -1,15 +1,97 @@
-{"channel": "UCGm7MPQCMPwy9MYusGxikTQ", "status": "drafted, awaiting owner approval to publish", "posts": [
- {"at": "2026-12-07T15:00:00Z", "project": "20261206-en-spot-it-level-5-find-the", "postId": "bf95c66a-8e5f-47b0-916e-4442081b4832", "revision": "0b22adae"},
- {"at": "2026-12-07T19:00:00Z", "project": "20261206-es-nivel-12-encuentra-la-o", "postId": "704fbd08-32ba-4956-9407-30c8af1d60c4", "revision": "d80a77f9"},
- {"at": "2026-12-07T23:00:00Z", "project": "20261206-en-level-13-find-the-e", "postId": "9e36c63c-747e-43b2-83a4-5ea4f685b86c", "revision": "24386436"},
- {"at": "2026-12-08T15:00:00Z", "project": "20261206-en-spot-it-level-6-find-the", "postId": "74e0e808-21fc-44a1-b3dd-645695981c3f", "revision": "bab026c5"},
- {"at": "2026-12-08T19:00:00Z", "project": "20261206-es-encu-ntralo-nivel-5", "postId": "a865820a-d8be-4e6f-b8f0-7feee599f4f1", "revision": "7f9aca42"},
- {"at": "2026-12-08T23:00:00Z", "project": "20261206-en-level-14-find-the-d", "postId": "bce95659-62cc-4498-b853-909193e429fe", "revision": "bbbe856d"},
- {"at": "2026-12-09T15:00:00Z", "project": "20261206-en-spot-it-level-7-find-the", "postId": "b864397a-1ee1-4d64-9531-2b0b245ea6ee", "revision": "0c8700ce"},
- {"at": "2026-12-09T19:00:00Z", "project": "20261206-es-nivel-13-encuentra-la-e", "postId": "ec7cda2b-1ea0-4f9c-b882-675f324fe4f5", "revision": "b9069cc7"},
- {"at": "2026-12-09T23:00:00Z", "project": "20261206-es-encu-ntralo-nivel-6", "postId": "bbe0dd43-8d3f-4b97-b92a-c02180f052e4", "revision": "76ada750"},
- {"at": "2026-12-10T15:00:00Z", "project": "20261206-en-spot-it-level-8-find-the", "postId": "c6da1f49-8017-44a6-a77b-05e94595e66f", "revision": "8be6d105"},
- {"at": "2026-12-10T19:00:00Z", "project": "20261206-es-nivel-14-encuentra-la-d", "postId": "1624d78d-2186-4da4-94d4-ebace4c60286", "revision": "6b0266ce"},
- {"at": "2026-12-10T23:00:00Z", "project": "20261206-es-encu-ntralo-nivel-7", "postId": "51ec0548-8c7f-46ff-b56b-fa5747e23140", "revision": "1a7e0437"},
- {"at": "2026-12-11T15:00:00Z", "project": "20261206-es-encu-ntralo-nivel-8", "postId": "6fbbf2d1-b44d-4832-baf9-fcdcb480bc73", "revision": "6516899a"}
-]}
+{
+ "channel": "UCGm7MPQCMPwy9MYusGxikTQ",
+ "status": "published 2026-12-06 (uploaded private, scheduled public at 'at'); track at +48h and +7d",
+ "posts": [
+  {
+   "at": "2026-12-07T15:00:00Z",
+   "project": "20261206-en-spot-it-level-5-find-the",
+   "postId": "bf95c66a-8e5f-47b0-916e-4442081b4832",
+   "revision": "0b22adae",
+   "youtube_id": "qiCsCSjrkYY"
+  },
+  {
+   "at": "2026-12-07T19:00:00Z",
+   "project": "20261206-es-nivel-12-encuentra-la-o",
+   "postId": "704fbd08-32ba-4956-9407-30c8af1d60c4",
+   "revision": "d80a77f9",
+   "youtube_id": "C2i55NcV79Y"
+  },
+  {
+   "at": "2026-12-07T23:00:00Z",
+   "project": "20261206-en-level-13-find-the-e",
+   "postId": "9e36c63c-747e-43b2-83a4-5ea4f685b86c",
+   "revision": "24386436",
+   "youtube_id": "lTNLPGYMhik"
+  },
+  {
+   "at": "2026-12-08T15:00:00Z",
+   "project": "20261206-en-spot-it-level-6-find-the",
+   "postId": "74e0e808-21fc-44a1-b3dd-645695981c3f",
+   "revision": "bab026c5",
+   "youtube_id": "lmNV2hRf-rM"
+  },
+  {
+   "at": "2026-12-08T19:00:00Z",
+   "project": "20261206-es-encu-ntralo-nivel-5",
+   "postId": "a865820a-d8be-4e6f-b8f0-7feee599f4f1",
+   "revision": "7f9aca42",
+   "youtube_id": "Uq4BKWYkvIQ"
+  },
+  {
+   "at": "2026-12-08T23:00:00Z",
+   "project": "20261206-en-level-14-find-the-d",
+   "postId": "bce95659-62cc-4498-b853-909193e429fe",
+   "revision": "bbbe856d",
+   "youtube_id": "f16jO6vpbC4"
+  },
+  {
+   "at": "2026-12-09T15:00:00Z",
+   "project": "20261206-en-spot-it-level-7-find-the",
+   "postId": "b864397a-1ee1-4d64-9531-2b0b245ea6ee",
+   "revision": "0c8700ce",
+   "youtube_id": "IazqeeHlqE0"
+  },
+  {
+   "at": "2026-12-09T19:00:00Z",
+   "project": "20261206-es-nivel-13-encuentra-la-e",
+   "postId": "ec7cda2b-1ea0-4f9c-b882-675f324fe4f5",
+   "revision": "b9069cc7",
+   "youtube_id": "q4GMSVdOY2w"
+  },
+  {
+   "at": "2026-12-09T23:00:00Z",
+   "project": "20261206-es-encu-ntralo-nivel-6",
+   "postId": "bbe0dd43-8d3f-4b97-b92a-c02180f052e4",
+   "revision": "76ada750",
+   "youtube_id": "FZmOVi2-8YA"
+  },
+  {
+   "at": "2026-12-10T15:00:00Z",
+   "project": "20261206-en-spot-it-level-8-find-the",
+   "postId": "c6da1f49-8017-44a6-a77b-05e94595e66f",
+   "revision": "8be6d105",
+   "youtube_id": "M6hCJ0DRzOs"
+  },
+  {
+   "at": "2026-12-10T19:00:00Z",
+   "project": "20261206-es-nivel-14-encuentra-la-d",
+   "postId": "1624d78d-2186-4da4-94d4-ebace4c60286",
+   "revision": "6b0266ce",
+   "youtube_id": "hQVd27Aau9Y"
+  },
+  {
+   "at": "2026-12-10T23:00:00Z",
+   "project": "20261206-es-encu-ntralo-nivel-7",
+   "postId": "51ec0548-8c7f-46ff-b56b-fa5747e23140",
+   "revision": "1a7e0437",
+   "youtube_id": "i0tCy296Aps"
+  },
+  {
+   "at": "2026-12-11T15:00:00Z",
+   "project": "20261206-es-encu-ntralo-nivel-8",
+   "postId": "6fbbf2d1-b44d-4832-baf9-fcdcb480bc73",
+   "revision": "6516899a",
+   "youtube_id": "lB4QkvmWSFU"
+  }
+ ]
+}
