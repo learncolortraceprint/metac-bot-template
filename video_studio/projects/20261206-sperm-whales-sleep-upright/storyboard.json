@@ -1,3 +1,122 @@
 {
-  "scenes": []
+  "scenes": [
+    {
+      "duration": 4.72,
+      "narration": "Sperm whales nap upright, hanging motionless in the open ocean.",
+      "narration_start": 0,
+      "narration_end": 4.56,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 0
+      },
+      "claim": 1,
+      "on_screen_text": "How sperm\nwhales nap",
+      "sfx": [
+        {
+          "asset": "sfx_waves",
+          "at": 0,
+          "volume": 0.45
+        }
+      ],
+      "id": "s01"
+    },
+    {
+      "duration": 3.72,
+      "narration": "Scientists think these vertical drifts are how they sleep.",
+      "narration_start": 4.88,
+      "narration_end": 8.32,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 4.72
+      },
+      "claim": 2,
+      "id": "s02"
+    },
+    {
+      "duration": 7.24,
+      "narration": "A 2026 study found resting whales release bubbles, which scientists think helps them control their buoyancy.",
+      "narration_start": 8.56,
+      "narration_end": 15.52,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 8.44
+      },
+      "claim": 3,
+      "sfx": [
+        {
+          "asset": "sfx_bubbles",
+          "at": 2.7,
+          "volume": 0.55
+        }
+      ],
+      "id": "s03"
+    },
+    {
+      "duration": 5.88,
+      "narration": "Awake, they're the largest toothed whales on Earth, up to sixteen meters long.",
+      "narration_start": 15.84,
+      "narration_end": 21.52,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 15.07
+      },
+      "claim": 4,
+      "id": "s04"
+    },
+    {
+      "duration": 4.24,
+      "narration": "They hunt squid on dives that often last forty-five minutes.",
+      "narration_start": 21.6,
+      "narration_end": 25.76,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 20.95
+      },
+      "claim": 5,
+      "id": "s05"
+    },
+    {
+      "duration": 7.04,
+      "narration": "Their clicks reach 236 decibels underwater: the loudest sound made by any animal.",
+      "narration_start": 25.84,
+      "narration_end": 32.8,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 25.19
+      },
+      "claim": 6,
+      "id": "s06"
+    },
+    {
+      "duration": 5.16,
+      "narration": "So if you ever see one floating upright... let it sleep.",
+      "narration_start": 32.88,
+      "narration_end": 37.04,
+      "visual": {
+        "kind": "stock",
+        "asset": "whale_vertical",
+        "start": 0.3
+      },
+      "claim": null,
+      "id": "s07"
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0
+  },
+  "ambience": [
+    {
+      "asset": "amb_underwater",
+      "start": 0,
+      "end": 38.0,
+      "volume": 0.2
+    }
+  ]
 }

@@ -41,6 +41,62 @@
       "is_music": false,
       "notes": "",
       "added_at": "2026-12-06T04:24:52+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "AI narration voice; script written and fact-checked in sources.json",
+      "added_at": "2026-12-06T05:59:29+00:00"
+    },
+    {
+      "id": "amb_underwater",
+      "path": "audio/amb_underwater.wav",
+      "kind": "audio",
+      "source": "vidiq",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "generated sound effect, not music; vidIQ sfx_gufxct26gmees06y4s8tzubt (loop)",
+      "added_at": "2026-12-06T05:59:29+00:00"
+    },
+    {
+      "id": "sfx_waves",
+      "path": "audio/sfx_waves.wav",
+      "kind": "audio",
+      "source": "vidiq",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "generated sound effect, not music; vidIQ sfx_enxu1lbukxru01oem0ugerrp",
+      "added_at": "2026-12-06T05:59:29+00:00"
+    },
+    {
+      "id": "sfx_bubbles",
+      "path": "audio/sfx_bubbles.wav",
+      "kind": "audio",
+      "source": "vidiq",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "generated sound effect, not music; vidIQ sfx_mv1l95lcm6irit78qyama7f0",
+      "added_at": "2026-12-06T05:59:29+00:00"
     }
   ]
 }

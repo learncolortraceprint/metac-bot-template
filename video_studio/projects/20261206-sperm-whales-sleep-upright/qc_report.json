@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-06T06:02:27+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by Chen EdisoN on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.4 LUFS, peak -1.3 dBFS, 38.00s"
+    }
+  ]
+}

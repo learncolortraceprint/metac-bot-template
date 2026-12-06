@@ -23,6 +23,30 @@
       "usd": 0,
       "note": "paper-search credits not reported; 5 is a floor",
       "at": "2026-12-06T04:26:16+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "narration 1 take, eleven_v4, Magellan",
+      "credits": 510,
+      "usd": 0.08,
+      "note": "ElevenLabs credits from Pro quota",
+      "at": "2026-12-06T06:02:25+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "sound_effect_generate x3 (12s loop, 3s, 3s)",
+      "credits": 12,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-06T06:02:25+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title x3",
+      "credits": 15,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-06T06:02:25+00:00"
     }
   ]
 }
