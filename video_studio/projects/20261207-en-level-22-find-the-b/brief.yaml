@@ -1,0 +1,12 @@
+topic: 'en Level 22: Find the b'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T00:28:21+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: b
+  crowd: h
+  seed: 4010
+updated_at: '2026-12-07T00:28:53+00:00'
