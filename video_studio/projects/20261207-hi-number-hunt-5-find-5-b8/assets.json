@@ -1,0 +1,18 @@
+{
+  "assets": [
+    {
+      "id": "puzzle",
+      "path": "build/final.mp4",
+      "kind": "video",
+      "source": "studio-puzzle",
+      "license": "Own work (generated locally; Noto fonts and Noto Emoji, SIL OFL)",
+      "origin_url": "",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T15:59:54+00:00"
+    }
+  ]
+}

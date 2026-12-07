@@ -1,0 +1,12 @@
+topic: pt number hunt 6 find 8 b8
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T16:00:54+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '8'
+  crowd: '6'
+  seed: 7802
+updated_at: '2026-12-07T16:01:20+00:00'
