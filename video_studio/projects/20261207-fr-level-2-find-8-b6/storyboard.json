@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 10.2,
+      "narration": "",
+      "on_screen_text": "Niveau 2 : Trouve le 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

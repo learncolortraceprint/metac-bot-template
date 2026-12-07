@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 10.2,
+      "narration": "",
+      "on_screen_text": "المستوى 2: ابحث عن 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

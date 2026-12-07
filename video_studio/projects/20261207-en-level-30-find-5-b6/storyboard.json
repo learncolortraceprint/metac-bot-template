@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 10.2,
+      "narration": "",
+      "on_screen_text": "Level 30: Find the 5",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

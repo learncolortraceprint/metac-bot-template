@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "duration": 6.5,
+      "narration": "",
+      "on_screen_text": "🟢 FÁCIL: Ache o 3",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    },
+    {
+      "duration": 8.5,
+      "narration": "",
+      "on_screen_text": "🟡 MÉDIO: Ache o 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s02"
+    },
+    {
+      "duration": 11.7,
+      "narration": "",
+      "on_screen_text": "🔴 DIFÍCIL: Ache o 5",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s03"
+    }
+  ]
+}

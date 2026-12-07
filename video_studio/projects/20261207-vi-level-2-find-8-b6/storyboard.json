@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 10.2,
+      "narration": "",
+      "on_screen_text": "Cấp 2: Tìm số 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 10.2,
+      "narration": "",
+      "on_screen_text": "Level 29: Find the 0",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

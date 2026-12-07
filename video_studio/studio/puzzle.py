@@ -1,7 +1,13 @@
-"""Find-the-odd-one puzzle Shorts, rendered locally (Pillow + FFmpeg, no credits).
+"""Find-the-odd-one puzzle videos, rendered locally (Pillow + FFmpeg, no credits).
 
 Format proven on WaaW Shorts (audit 2026-12-06): 6-8 s, a grid of one symbol with a single odd one,
 a countdown bar, then the answer circled. Viewers rewatch it (average viewed 110-160%).
+
+Extensions (2026-12-07):
+- any language: on-screen text uses a script-appropriate Noto font, shaped with libraqm (RTL for Arabic/Urdu);
+- an optional end card ("next level tomorrow - subscribe"), no music;
+- sequences: several rounds in one video (Easy/Medium/Hard Shorts, long-form compilations);
+- landscape layout for long-form (FORMATS["long"]).
 
 Audio is synthesized ticks and a short noise "pop": sound effects only, never music.
 """
@@ -10,7 +16,8 @@ from __future__ import annotations
 
 import random
 import subprocess
-from dataclasses import dataclass
+import tempfile
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -19,8 +26,16 @@ from .config import FORMATS
 from .project import Asset, Project
 
 EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-TEXT_FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-W, H, FPS = FORMATS["short"].width, FORMATS["short"].height, FORMATS["short"].fps
+GLYPH_FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"   # grid symbols: keep the proven look
+NOTO = "/usr/share/fonts/truetype/noto/"
+LANG_FONT = {   # on-screen text font by language (needs fonts-noto-core)
+    "hi": NOTO + "NotoSansDevanagari-Bold.ttf", "mr": NOTO + "NotoSansDevanagari-Bold.ttf",
+    "ar": NOTO + "NotoSansArabic-Bold.ttf", "ur": NOTO + "NotoSansArabic-Bold.ttf",
+    "bn": NOTO + "NotoSansBengali-Bold.ttf", "th": NOTO + "NotoSansThai-Bold.ttf",
+}
+DEFAULT_TEXT_FONT = NOTO + "NotoSans-Bold.ttf"     # Latin, Vietnamese, Cyrillic, Greek
+RTL = {"ar", "ur", "fa", "he"}
+FPS = 30
 
 
 @dataclass
@@ -36,10 +51,18 @@ class PuzzleSpec:
     seed: int | None = None
     footer: str = ""               # e.g. "Comment your time!"
     reveal_text: str = "Found it?"
+    lang: str = "en"
+    fmt: str = "short"             # "short" (1080x1920) or "long" (1920x1080)
+    end_card: list[str] = field(default_factory=list)   # lines shown after the reveal, e.g. ["Level 30 tomorrow", "🔔 Subscribe"]
+    end_seconds: float = 1.2
+
+    @property
+    def seconds(self) -> float:
+        return self.search_seconds + self.reveal_seconds + (self.end_seconds if self.end_card else 0)
 
 
 def _is_emoji(s: str) -> bool:
-    return any(ord(ch) >= 0x2300 for ch in s.replace("\ufe0f", "").replace("\u200d", ""))
+    return any(ord(ch) >= 0x2300 for ch in s.replace("️", "").replace("‍", ""))
 
 
 def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
@@ -50,7 +73,7 @@ def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
         ImageDraw.Draw(tmp).text((80, 80), sym, font=f, anchor="mm", embedded_color=True)
         tmp = tmp.crop(tmp.getbbox() or (0, 0, 160, 160))
     else:
-        f = ImageFont.truetype(TEXT_FONT, 200)
+        f = ImageFont.truetype(GLYPH_FONT, 200)
         tmp = Image.new("RGBA", (260, 260), (0, 0, 0, 0))
         ImageDraw.Draw(tmp).text((130, 130), sym, font=f, anchor="mm", fill=color)
         tmp = tmp.crop(tmp.getbbox() or (0, 0, 260, 260))
@@ -62,29 +85,71 @@ def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
     return tile
 
 
-def _rich_text(draw: ImageDraw.ImageDraw, base: Image.Image, text: str, cy: int, size: int) -> None:
-    """Centered line mixing normal text and emoji."""
-    text = text.replace("\ufe0f", "")
+def _runs(text: str, lang: str = "en") -> list[tuple[str, str]]:
+    """Split into (kind, chunk) runs: 'emoji', 'latin' (Latin letters inside a non-Latin script line, which
+    script fonts such as Noto Devanagari/Arabic lack) or 'text'. Text runs keep their shaping."""
+    out: list[tuple[str, str]] = []
+    for ch in text:
+        if _is_emoji(ch):
+            k = "emoji"
+        elif lang in LANG_FONT and ch.isascii() and ch.isalpha():
+            k = "latin"
+        else:
+            k = "text"
+        if out and out[-1][0] == k and k != "emoji":
+            out[-1] = (k, out[-1][1] + ch)
+        else:
+            out.append((k, ch))
+    return out
+
+
+def _rich_text(base: Image.Image, text: str, cy: int, size: int, lang: str = "en",
+               fill: str = "#1b1b1b") -> None:
+    """Centered line mixing shaped text (any script) and colour emoji."""
+    W = base.width
+    draw = ImageDraw.Draw(base)
+    text = text.replace("️", "")
+    rtl = lang in RTL
+    fpath = LANG_FONT.get(lang, DEFAULT_TEXT_FONT)
+    kw = {"direction": "rtl", "language": lang} if rtl else {"language": lang}
+    runs = _runs(text, lang)
     while True:  # shrink until the line fits with a margin
-        font = ImageFont.truetype(TEXT_FONT, size)
-        parts = [(ch, size if _is_emoji(ch) else int(draw.textlength(ch, font=font))) for ch in text]
-        if sum(w for _, w in parts) <= W - 100 or size <= 30:
+        font = ImageFont.truetype(fpath, size, layout_engine=ImageFont.Layout.RAQM)
+        latin = ImageFont.truetype(DEFAULT_TEXT_FONT, size, layout_engine=ImageFont.Layout.RAQM)
+        widths = [size if k == "emoji" else int(draw.textlength(t, font=latin)) if k == "latin"
+                  else int(draw.textlength(t, font=font, **kw)) for k, t in runs]
+        if sum(widths) <= W - 100 or size <= 30:
             break
         size -= 4
-    x = (W - sum(w for _, w in parts)) // 2
-    for ch, w in parts:
-        if _is_emoji(ch):
-            g = _glyph(ch, size)
+    if rtl:
+        runs, widths = runs[::-1], widths[::-1]
+    x = (W - sum(widths)) // 2
+    for (k, t), w in zip(runs, widths):
+        if k == "emoji":
+            g = _glyph(t, size)
             base.paste(g, (x, cy - size // 2), g)
+        elif k == "latin":
+            draw.text((x, cy), t, font=latin, anchor="lm", fill=fill)
         else:
-            draw.text((x, cy), ch, font=font, anchor="lm", fill="#1b1b1b")
+            draw.text((x, cy), t, font=font, anchor="lm", fill=fill, **kw)
         x += w
 
 
+def _layout(spec: PuzzleSpec) -> dict:
+    W, H = FORMATS[spec.fmt].width, FORMATS[spec.fmt].height
+    if H > W:   # portrait Short
+        return dict(W=W, H=H, title_y=190, title_px=78, top=320, bottom=1600, margin=60,
+                    bar_y=1720, bar_h=34, bar_x=80, count_px=64, reveal_px=70, footer_y=1830, footer_px=54)
+    return dict(W=W, H=H, title_y=75, title_px=58, top=140, bottom=900, margin=200,
+                bar_y=975, bar_h=28, bar_x=260, count_px=50, reveal_px=56, footer_y=1040, footer_px=38)
+
+
 def render_frames(spec: PuzzleSpec):
+    L = _layout(spec)
+    W, H = L["W"], L["H"]
     rng = random.Random(spec.seed)
     odd_idx = rng.randrange(spec.cols * spec.rows)
-    top, bottom, margin = 320, 1600, 60
+    top, bottom, margin = L["top"], L["bottom"], L["margin"]
     cell = min((W - 2 * margin) // spec.cols, (bottom - top) // spec.rows)
     gx = (W - cell * spec.cols) // 2
     gy = top + ((bottom - top) - cell * spec.rows) // 2
@@ -92,43 +157,55 @@ def render_frames(spec: PuzzleSpec):
     crowd_t, odd_t = _glyph(spec.crowd, cell - 2 * pad), _glyph(spec.odd, cell - 2 * pad)
 
     base = Image.new("RGB", (W, H), spec.bg)
-    d = ImageDraw.Draw(base)
-    _rich_text(d, base, spec.title, 190, 78)
+    _rich_text(base, spec.title, L["title_y"], L["title_px"], spec.lang)
     for i in range(spec.cols * spec.rows):
         r, c = divmod(i, spec.cols)
         t = odd_t if i == odd_idx else crowd_t
         base.paste(t, (gx + c * cell + pad, gy + r * cell + pad), t)
     if spec.footer:
-        _rich_text(d, base, spec.footer, 1830, 54)
+        _rich_text(base, spec.footer, L["footer_y"], L["footer_px"], spec.lang)
 
     orow, ocol = divmod(odd_idx, spec.cols)
     ox, oy = gx + ocol * cell + cell // 2, gy + orow * cell + cell // 2
-    n_search, n_total = int(spec.search_seconds * FPS), int((spec.search_seconds + spec.reveal_seconds) * FPS)
-    bar_y, bar_h = 1720, 34
-    for f in range(n_total):
+    n_search = int(spec.search_seconds * FPS)
+    n_reveal = int(spec.reveal_seconds * FPS)
+    bar_y, bar_h, bx = L["bar_y"], L["bar_h"], L["bar_x"]
+    count_font = ImageFont.truetype(DEFAULT_TEXT_FONT, L["count_px"])
+    last = None
+    for f in range(n_search + n_reveal):
         im = base.copy()
         dr = ImageDraw.Draw(im)
         if f < n_search:
             left = 1 - f / n_search
-            dr.rounded_rectangle((80, bar_y, W - 80, bar_y + bar_h), 17, fill="#e6dcc3")
+            dr.rounded_rectangle((bx, bar_y, W - bx, bar_y + bar_h), bar_h // 2, fill="#e6dcc3")
             colr = "#2bb673" if left > 0.5 else "#f5a623" if left > 0.2 else "#e8423f"
-            dr.rounded_rectangle((80, bar_y, 80 + int((W - 160) * left), bar_y + bar_h), 17, fill=colr)
+            dr.rounded_rectangle((bx, bar_y, bx + int((W - 2 * bx) * left), bar_y + bar_h), bar_h // 2, fill=colr)
             secs = int(spec.search_seconds - f / FPS) + 1
-            dr.text((W // 2, bar_y - 50), str(min(secs, int(spec.search_seconds))), font=ImageFont.truetype(TEXT_FONT, 64),
-                    anchor="mm", fill="#1b1b1b")
+            dr.text((W // 2, bar_y - int(L["count_px"] * 0.8)), str(min(secs, int(spec.search_seconds))),
+                    font=count_font, anchor="mm", fill="#1b1b1b")
         else:
             k = min(1.0, (f - n_search) / (0.25 * FPS))     # circle grows in over 0.25 s
             rad = int(cell * (0.4 + 0.35 * k))
-            dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=12)
-            dr.text((W // 2, bar_y + 10), spec.reveal_text, font=ImageFont.truetype(TEXT_FONT, 70), anchor="mm", fill="#e8423f")
+            dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=max(6, cell // 10))
+            _rich_text(im, spec.reveal_text, bar_y + bar_h // 2, L["reveal_px"], spec.lang, fill="#e8423f")
+        last = im
         yield im
-    return
+    if spec.end_card:
+        card = last.copy()
+        ov = Image.new("RGBA", card.size, (255, 255, 255, 210))
+        card = Image.alpha_composite(card.convert("RGBA"), ov).convert("RGB")
+        n = len(spec.end_card)
+        px = int(L["title_px"] * 1.25)
+        for i, line in enumerate(spec.end_card):
+            _rich_text(card, line, H // 2 + int((i - (n - 1) / 2) * px * 1.6), px, spec.lang)
+        for _ in range(int(spec.end_seconds * FPS)):
+            yield card
 
 
 def _sfx(spec: PuzzleSpec, out: Path) -> None:
-    """1 kHz tick each second while searching, short noise pop at the reveal. SFX only."""
-    ticks = [i for i in range(int(spec.search_seconds))]
-    total = spec.search_seconds + spec.reveal_seconds
+    """1 kHz tick each second while searching, short noise pop at the reveal, silence on the end card. SFX only."""
+    ticks = list(range(int(spec.search_seconds)))
+    total = spec.seconds
     inputs, filters = [], []
     for n, t in enumerate(ticks):
         inputs += ["-f", "lavfi", "-i", "sine=frequency=1000:duration=0.05"]
@@ -145,34 +222,63 @@ def _sfx(spec: PuzzleSpec, out: Path) -> None:
                    check=True)
 
 
-def render(spec: PuzzleSpec, out: Path) -> Path:
+def _frame_count(spec: PuzzleSpec) -> int:
+    return int(spec.search_seconds * FPS) + int(spec.reveal_seconds * FPS) + \
+        (int(spec.end_seconds * FPS) if spec.end_card else 0)
+
+
+def render_sequence(specs: list[PuzzleSpec], out: Path) -> Path:
+    """Render one or more rounds back to back into one video (all specs must share fmt)."""
+    fmt = specs[0].fmt
+    assert all(s.fmt == fmt for s in specs)
+    W, H = FORMATS[fmt].width, FORMATS[fmt].height
     out.parent.mkdir(parents=True, exist_ok=True)
-    wav = out.with_suffix(".sfx.wav")
-    _sfx(spec, wav)
-    p = subprocess.Popen(
-        ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-         "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav),
-         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)],
-        stdin=subprocess.PIPE,
-    )
-    for im in render_frames(spec):
-        p.stdin.write(im.tobytes())
-    p.stdin.close()
-    if p.wait() != 0:
-        raise RuntimeError("ffmpeg failed rendering puzzle")
-    wav.unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory() as td:
+        wavs = []
+        for i, s in enumerate(specs):
+            w = Path(td) / f"r{i}.wav"
+            _sfx(s, w)
+            # pad/trim each round's audio to exactly its frame count so A/V stay in sync across rounds
+            exact = Path(td) / f"e{i}.wav"
+            subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(w), "-af",
+                            f"apad,atrim=0:{_frame_count(s) / FPS}", str(exact)], check=True)
+            wavs.append(exact)
+        lst = Path(td) / "list.txt"
+        lst.write_text("".join(f"file '{w}'\n" for w in wavs))
+        wav = Path(td) / "all.wav"
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0",
+                        "-i", str(lst), str(wav)], check=True)
+        p = subprocess.Popen(
+            ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav),
+             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)],
+            stdin=subprocess.PIPE,
+        )
+        for s in specs:
+            for im in render_frames(s):
+                p.stdin.write(im.tobytes())
+        p.stdin.close()
+        if p.wait() != 0:
+            raise RuntimeError("ffmpeg failed rendering puzzle")
     return out
 
 
-def make_project(spec: PuzzleSpec, channel: str, topic: str | None = None) -> Project:
-    """Create a project, render the puzzle into build/final.mp4 and register it so `qc` can run."""
-    proj = Project.create(topic or spec.title, channel=channel, fmt="short", factual=False, kind="puzzle",
-                          puzzle={"odd": spec.odd, "crowd": spec.crowd, "seed": spec.seed})
-    render(spec, proj.path("build/final.mp4"))
+def render(spec: PuzzleSpec, out: Path) -> Path:
+    return render_sequence([spec], out)
+
+
+def make_project(spec: PuzzleSpec | list[PuzzleSpec], channel: str, topic: str | None = None) -> Project:
+    """Create a project, render the puzzle(s) into build/final.mp4 and register it so `qc` can run."""
+    specs = spec if isinstance(spec, list) else [spec]
+    first = specs[0]
+    proj = Project.create(topic or first.title, channel=channel, fmt=first.fmt, factual=False, kind="puzzle",
+                          puzzle=[{"odd": s.odd, "crowd": s.crowd, "seed": s.seed} for s in specs]
+                          if len(specs) > 1 else {"odd": first.odd, "crowd": first.crowd, "seed": first.seed})
+    render_sequence(specs, proj.path("build/final.mp4"))
     proj.add_asset(Asset(id="puzzle", path="build/final.mp4", kind="video", source="studio-puzzle",
-                         license="Own work (generated locally; Noto Emoji, SIL OFL)"))
-    proj.set_scenes([{"duration": spec.search_seconds + spec.reveal_seconds, "narration": "",
-                      "on_screen_text": spec.title, "visual": {"kind": "graphic", "asset": "puzzle"}}])
+                         license="Own work (generated locally; Noto fonts and Noto Emoji, SIL OFL)"))
+    proj.set_scenes([{"duration": _frame_count(s) / FPS, "narration": "", "on_screen_text": s.title,
+                      "visual": {"kind": "graphic", "asset": "puzzle"}} for s in specs])
     proj.set_status("rendered")
     return proj

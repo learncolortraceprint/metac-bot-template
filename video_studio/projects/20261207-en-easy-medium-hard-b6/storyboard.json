@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "duration": 6.5,
+      "narration": "",
+      "on_screen_text": "🟢 EASY: Find the 4",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    },
+    {
+      "duration": 8.5,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM: Find the 5",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s02"
+    },
+    {
+      "duration": 11.7,
+      "narration": "",
+      "on_screen_text": "🔴 HARD: Find the 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s03"
+    }
+  ]
+}

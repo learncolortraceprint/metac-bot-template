@@ -1,0 +1,18 @@
+topic: en easy medium hard b6
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T05:05:03+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+- odd: '4'
+  crowd: '1'
+  seed: 6100
+- odd: '5'
+  crowd: '6'
+  seed: 6101
+- odd: '8'
+  crowd: B
+  seed: 6102
+updated_at: '2026-12-07T05:05:50+00:00'

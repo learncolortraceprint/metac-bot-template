@@ -1,0 +1,12 @@
+topic: en level 30 find 5 b6
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T05:04:15+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '5'
+  crowd: '2'
+  seed: 6001
+updated_at: '2026-12-07T05:05:39+00:00'
