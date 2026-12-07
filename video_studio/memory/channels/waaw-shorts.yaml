@@ -24,13 +24,17 @@ evidence:
   spanish: same format in Spanish also reaches ~1K (Nivel 1 dog/cats 1.15x)
   traffic: 95% Shorts feed; subscribers ~1.1 per 1K views (low)
 do:
-  - 6-8 s, one odd item, numbered "Level N" series, difficulty rising
+  - 8 s (6 s search + 2 s reveal, no end card), one odd item, difficulty rising
+  - "Level N" numbering belongs to the main series (other session); digit puzzles use the localized "Number Hunt N" series (batch 6 = 1-2, batch 7 = 3-4)
   - end on the answer so the loop restarts the puzzle
   - ask a real question in the title ("Can you find...?")
   - publish the Spanish twin of every winner
 dont:
   - invented statistics in titles ("Only 1% can find..." is not measured: deceptive per standards)
   - long intros, narration, music
+  - Gumroad link (owner name); use the Etsy shop only
+  - phonics, worksheets, mazes, shape quizzes, anything 17 s+
+  - women, pigs, holiday/Santa content; Spot It emoji in FR/IT/HI (other session's series)
 tiktok:
   account_id: _0005GvwYIGkFv8v_-Zxgl1OkT5DSxeKwVEe
   privacyLevel: PUBLIC_TO_EVERYONE   # chosen by owner 2026-12-07

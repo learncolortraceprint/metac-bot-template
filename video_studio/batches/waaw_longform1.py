@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from studio.puzzle import FPS, PuzzleSpec, _frame_count, make_project  # noqa: E402
 
 SHOP = "https://learncolortraceprint.etsy.com"
-FREE = "https://aymanboom.gumroad.com/l/free-sampler"
+FREE = None  # Gumroad link (owner name) flagged 2026-12-07: do not use
 
 # (odd, crowd) pairs; look-alikes get harder through the video.
 EASY = [("7", "1"), ("6", "0"), ("E", "F"), ("🍏", "🍎"), ("3", "8"),
@@ -55,8 +55,7 @@ def main() -> None:
             "different. Find it before the timer runs out; the answer is circled after every round. "
             "Keep score and tell us in the comments how many you got out of 30!\n\n"
             f"Chapters:\n{chap}\n\n"
-            "A screen-free version for kids: printable puzzle books at " + SHOP + "\n"
-            "FREE 10-page sampler: " + FREE + "\n\n"
+            "A screen-free version for kids: printable puzzle books at " + SHOP + "\n\n"
             "New puzzles every day. Subscribe so you don't miss the next one.")
     proj.write_json("publish.json", {
         "title": "Find the Odd One Out: 30 Puzzles from Easy to Hard | Brain Test for All Ages",

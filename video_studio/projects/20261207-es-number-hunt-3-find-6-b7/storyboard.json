@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "Caza de Números 3: Encuentra el 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

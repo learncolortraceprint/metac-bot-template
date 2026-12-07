@@ -18,3 +18,8 @@ Newest first. Each lesson names the channel (or `all`) and, where possible, the 
 - Hindi/Arabic need fonts-noto-core (apt) in each new container; Devanagari font lacks "·" and Latin letters.
 - One draft can carry Instagram + TikTok destinations; TikTok needs owner-chosen privacy/comment/music flags (in channel yaml).
 - Long-form 16:9 renders with PuzzleSpec(fmt="long"): 30 rounds = 301 s, ~77 s render time, 8 MB.
+- 2026-12-07 coordination with the other WaaW session (binding): never reuse "Level/Nivel/Nível/Niveau/लेवल" numbers (main
+  series owns them); digit puzzles run as "Number Hunt" (EN) / Caza de Números / Caça aos Números / Chasse aux Chiffres /
+  नंबर खोज / صيد الأرقام / Săn Số / Berburu Angka. No "1%/99%" hooks, no Gumroad link (shows owner's name; Etsy only),
+  no music, no women, no pigs, no holiday/Santa, no AI labels on these. Spot It emoji series in FR/IT/HI belongs to the other
+  session. Winners: 8 s puzzles (6 s search + 2 s reveal, no end card). Losers: phonics, worksheets, mazes, shape quizzes, 17 s+.
