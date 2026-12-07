@@ -1,3 +1,162 @@
 {
-  "scenes": []
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.45,
+      "narration": "Komodo dragons don't kill with dirty mouths. They use venom.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_green",
+        "start": 0.0
+      },
+      "claim": [
+        3,
+        4
+      ],
+      "on_screen_text": "MYTH: a\ndirty mouth",
+      "sfx": []
+    },
+    {
+      "id": "s02",
+      "duration": 4.95,
+      "narration": "For decades, people said their saliva was full of deadly bacteria.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_waterhole",
+        "start": 0.5,
+        "zoom": 1.6,
+        "crop_y": 1.0
+      },
+      "claim": 3
+    },
+    {
+      "id": "s03",
+      "duration": 4.6,
+      "narration": "Then, in 2009, scientists scanned a dragon's head.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_closeup",
+        "start": 0.0,
+        "crop_x": 0.6
+      },
+      "claim": 4
+    },
+    {
+      "id": "s04",
+      "duration": 2.95,
+      "narration": "They found a venom gland in its lower jaw.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_closeup",
+        "start": 5.5,
+        "crop_x": 0.66
+      },
+      "claim": 4,
+      "on_screen_text": "FACT: a\nvenom gland",
+      "sfx": [
+        {
+          "asset": "sfx_whoosh",
+          "at": 0.0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "duration": 2.65,
+      "narration": "The venom stops blood from clotting",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_np",
+        "start": 15.0,
+        "crop_x": 0.45
+      },
+      "claim": 5
+    },
+    {
+      "id": "s06",
+      "duration": 3.25,
+      "narration": "and drops blood pressure, so prey goes into shock.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_green",
+        "start": 4.6
+      },
+      "claim": 5
+    },
+    {
+      "id": "s07",
+      "duration": 4.2,
+      "narration": "The team found no compelling evidence that bacteria help it hunt.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_closeup",
+        "start": 10.0,
+        "crop_x": 0.64
+      },
+      "claim": 6
+    },
+    {
+      "id": "s08",
+      "duration": 6.4,
+      "narration": "A 2013 study of captive dragons found their mouth bacteria are much like other meat-eaters'.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_green",
+        "start": 7.9
+      },
+      "claim": 7
+    },
+    {
+      "id": "s09",
+      "duration": 4.85,
+      "narration": "The world's largest lizard, about seventy kilograms, lives only on a few Indonesian islands.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_np",
+        "start": 0.0
+      },
+      "claim": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "id": "s10",
+      "duration": 1.9,
+      "narration": "",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_np",
+        "start": 17.9
+      },
+      "claim": 8
+    },
+    {
+      "id": "s11",
+      "duration": 4.8,
+      "narration": "And with fewer than fourteen hundred adults left, it's endangered.",
+      "visual": {
+        "kind": "stock",
+        "asset": "komodo_closeup",
+        "start": 11.5,
+        "crop_x": 0.7
+      },
+      "claim": 9,
+      "on_screen_text": "ENDANGERED"
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_savanna",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
 }

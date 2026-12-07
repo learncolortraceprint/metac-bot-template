@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-07T18:07:17+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by A Antoni on Pexels",
+    "Video by Anselma I on Pexels",
+    "Video by Guillaume Kremer on Pexels",
+    "Video by Roman Odintsov on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.3 LUFS, peak -1.2 dBFS, 45.00s"
+    }
+  ]
+}

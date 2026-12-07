@@ -1,3 +1,102 @@
 {
-  "assets": []
+  "assets": [
+    {
+      "id": "komodo_green",
+      "path": "assets/komodo_green.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/komodo-dragon-in-lush-green-nature-37685038/",
+      "creator": "Anselma I",
+      "attribution": "Video by Anselma I on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:53:55+00:00"
+    },
+    {
+      "id": "komodo_closeup",
+      "path": "assets/komodo_closeup.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/close-up-view-of-a-komodo-dragon-12715039/",
+      "creator": "Roman Odintsov",
+      "attribution": "Video by Roman Odintsov on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:53:57+00:00"
+    },
+    {
+      "id": "komodo_waterhole",
+      "path": "assets/komodo_waterhole.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/komodo-dragon-by-waterhole-at-komodo-island-37886491/",
+      "creator": "Guillaume Kremer",
+      "attribution": "Video by Guillaume Kremer on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:53:59+00:00"
+    },
+    {
+      "id": "komodo_np",
+      "path": "assets/komodo_np.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/guide-komoodo-27582854/",
+      "creator": "A Antoni",
+      "attribution": "Video by A Antoni on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:54:01+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/sqmlmcrRYMmMAOVuHlnO/z8F1HFIF9rSwkbAyOtib/content.mp3?Expires=1796673600&KeyName=assets-cdn-key-1&Signature=5sBBhQdHnYreXluE7eMhMpjTUUE=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:56:10+00:00"
+    },
+    {
+      "id": "sfx_whoosh",
+      "path": "audio/sfx_whoosh.wav",
+      "kind": "audio",
+      "source": "vidiq",
+      "license": "vidIQ SFX library (commercial use)",
+      "origin_url": "https://s3.us-east-1.amazonaws.com/ai-sfx-library/sfx/whoosh/whoosh-long-low-01--v1.wav?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQLTYEZQZ2HIBPW4T%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T175541Z&X-Amz-Expires=21600&X-Amz-SignedHeaders=host&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAIaCXVzLWVhc3QtMSJHMEUCIQCowyBT3Ihi3rLn82O3BqIeiv9ooW7toqGUU6jkZsyRXwIgMVtmluDif5DOC6F133qAONEr%2FpRqWTXdaHVYvvd%2Bi5QqiAUIyv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMjQ5NDgwMzQ2MTEiDGphpvTezmvDKzVX1ircBCvifTvowtaiM1CKNU8uS0%2FZx5ge6rWRAMEeNdq02K0s2DVpDtnmLHm5ZA2EiBv0%2FZS%2BfRof7tAtLrBl%2B62KL4RCsPYRpmtxYb%2BcxEItXxoWtvFR9bz7lKe%2BGN9xjMISaE2x8LodcMOHsH3HO9Q%2BBdmctCzfe384IQ7iE1G1QeEux4Zj2Ednd%2BjAZpr3p1TXDfIddx%2FD8u7U7kjwhjcnFzSS6T7B2AsN9eulbRwJg3t8rm6Ucp4iW8nZE%2F7X22Q3l7dyCYdFgSTFpAAFJ8UJ6w06IMah6Cf44IIdSub1rtfPKS6vcfcDmhP2D4J1v%2BJJkCADYVmdDuMgGrHHtwivMB7%2BBkzdoIbm9nwbFz%2B7BPQ2mvt%2FzQy7iQmTOI2UkqjE8fuXQEX7Znayc%2FQ7BORyh1DQ105kOvdEoTjgcDx8Rj5RCOT1DRa77lg7lnrcEbZD8rKWcFzCMyx6H3TuRFuAEkC3mNJCL5BXEXi%2FoMZ0vREXn%2Fc3nLI%2BZp%2B1EpZnGM4u1NBiPsEs99Hnx81qVX1ynIostal8WEVdHJ6G2yOj1BOEMlE3A9jOW0l0Q6al8SWstoWT3Vlab6n4y4TRHuzKjLmuNLe8zzcG8I9tBwm8ijTZEsIpPOWyjId1NHZo%2Fox6I7xHjaOeCNeMKSqY1v2A1JYIKtGaO4CFNT%2Bns8ZCqXdy27q%2B%2Bs4EFI8aNAlDicHI9DRBcpwA%2FrWHQl124lrMauaPM8fUlYWy4Ra4GTk%2F%2FwCZ4kvRcUWGYABnUrC5vAuvfTY%2FvQKWwu350RwiBnZvvorSEUKGgJrVNC%2BixbQw%2FOPb2AY6mAFkAYzybgWYkvcmpKQ4ehOFOQvCnuem4HCd%2FKDQuWZV%2Fdfs72dHLHYKeFea9nEBQHN0boEb3E2kSIRwX8vJ6y5Fl%2FhrLLAavoZBGbchnMfcz1cqMfHZ53D4cImGd8ZzsNWrEG7O4c4xPeQ7La%2Fic2BQLOLzKKShoOm6Vlguo%2FKpTfqm1jNRRf0nVwqJMoCUR0iSgXwyYPUNqQ%3D%3D&X-Amz-Signature=c659d00e4d6848696b6c649cced31e5a9ad9203969d0d4117d3a21c92f4e8620",
+      "creator": "vidIQ whoosh-long-low-01",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:56:11+00:00"
+    },
+    {
+      "id": "amb_savanna",
+      "path": "audio/amb_savanna.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/hJ0Ng57fkeb2TWxjuE0E/dClDX6wUM3qV6z7SSsvH/content.mp3?Expires=1796673600&KeyName=assets-cdn-key-1&Signature=eqwUdumKBT9gYB4RmG6gF-AhGTc=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-07T17:57:01+00:00"
+    }
+  ]
 }

@@ -92,7 +92,15 @@ def _render_scene(scene: dict, asset: dict, proj: Project, fmt, out: Path, tmp: 
             speed = clip_len / dur
             if speed < 0.66:
                 raise AssemblyError(f"scene {scene['id']}: clip too short ({clip_len:.1f}s for {dur}s)")
-        filters.append(f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}")
+        # Optional framing: crop_x / crop_y (0-1) place the crop window's centre within the frame,
+        # e.g. crop_x=0.7 keeps a subject on the right of a landscape clip. Default: centred.
+        cx = min(max(float(vis.get("crop_x", 0.5)), 0.0), 1.0)
+        cy = min(max(float(vis.get("crop_y", 0.5)), 0.0), 1.0)
+        # Optional "zoom" (>=1, video only) scales up before cropping, e.g. to frame out an edge.
+        vz = max(float(vis.get("zoom", 1.0)), 1.0)
+        sw, sh = int(round(W * vz / 2)) * 2, int(round(H * vz / 2)) * 2
+        filters.append(f"scale={sw}:{sh}:force_original_aspect_ratio=increase")
+        filters.append(f"crop={W}:{H}:x='(iw-{W})*{cx}':y='(ih-{H})*{cy}'")
         if speed != 1.0:
             filters.append(f"setpts=PTS/{speed:.4f}")
         filters.append(f"fps={fps}")

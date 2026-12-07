@@ -15,6 +15,30 @@
       "usd": 0,
       "note": "",
       "at": "2026-12-07T17:44:41+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "narration 627 chars, Magellan eleven_v4",
+      "credits": 627,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T17:56:11+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "savanna ambience sfx 30s",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T17:57:01+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title x3",
+      "credits": 15,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T18:06:33+00:00"
     }
   ]
 }
