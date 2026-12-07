@@ -1,23 +1,31 @@
-# Facts verified 2026-12-06 via vidIQ vidiq_user_channels. Fields marked TODO need the owner's input.
+# Facts verified 2026-12-06 via vidIQ vidiq_user_channels; niche/audience/promise/format agreed with owner 2026-12-07
+# after vidIQ audit (memory/research/apex_demand_2026-12-07.md).
 name: Apex Exotic
 slug: apex-exotic
 youtube_channel_id: UCOblTb4z4HcxaJbIs0Tj10g
 handle: "@apexexoticwild"
 stats_at_setup: {subscribers: 0, views: 3, videos: 2}
-niche: wildlife / exotic animals (inferred from name and handle; confirm)   # TODO confirm
+stats_2026-12-07: {subscribers: 0, uploads: 3, note: "2 long (2:31, 4:00) + 1 Short; single-digit views"}
+channel_verified: false   # phone-verify in YouTube Studio; until then schedule uploads with allowDeferral
+niche: apex predators + strange/exotic animals (orca, honey badger, komodo dragon, shoebill, cassowary, sperm whale...)
 formats: [short, long]
+format_plan: >
+  Shorts first: 3-5 a week, 30-50 s, one animal per Short, myth-busting or "why" framing.
+  Turn proven Short topics (>=3x channel median views) into 8-12 min long videos later.
+  Avoid 2-5 min mid-length uploads.
 audience:
-  primary: TODO (e.g. 13-34, English-speaking, curious about rare animals)
-  watch_context: TODO
-promise: TODO one sentence ("Real facts about the world's strangest animals in 60 seconds")
+  primary: global English-speaking viewers 13-34 (top search markets VN, PK, IN, US); simple clear English
+  watch_context: phone, Shorts feed, scrolling; family-friendly
+promise: "The wild's deadliest and strangest animals: real footage, verified facts, no myths."
 voice:
-  provider: elevenlabs   # or vidiq
-  voice_id: TODO         # pick once from creative_list_voices, then keep it fixed for brand consistency
+  provider: elevenlabs
+  voice_id: CJlEMfhTiz6ruIfdcWB8   # 'Magellan - Deep Documentary Narrator', eleven_v4; used on the sperm whale Short. Keep fixed.
   style: calm documentary narrator, measured pace, no hype
 visual_style:
   footage_priority: [authentic stock of the exact species, authentic stock of habitat, labelled AI visualisation]
   look: natural colour, no heavy filters, captions bottom-centre, bold white with black outline
   ai_label_text: AI visualisation
 sound: ambience of the animal's habitat + subtle foley; NO music
-do: [cite species facts from primary sources, name the species and region accurately]
-dont: [show a different species as if it were the subject, exaggerate danger, gore]
+hooks_that_fit: ["Why you shouldn't ... (myth vs fact)", "Why is X so dangerous?", "This animal ... (one surprising verified fact)"]
+do: [cite species facts from primary sources, name the species and region accurately, correct a popular myth with evidence]
+dont: [show a different species as if it were the subject, exaggerate danger, gore, invented "vs" fight outcomes presented as fact]
