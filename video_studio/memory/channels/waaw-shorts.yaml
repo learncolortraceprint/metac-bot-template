@@ -31,3 +31,10 @@ do:
 dont:
   - invented statistics in titles ("Only 1% can find..." is not measured: deceptive per standards)
   - long intros, narration, music
+tiktok:
+  account_id: _0005GvwYIGkFv8v_-Zxgl1OkT5DSxeKwVEe
+  privacyLevel: PUBLIC_TO_EVERYONE   # chosen by owner 2026-12-07
+  allowComment: true                 # chosen by owner 2026-12-07
+  musicUsageConfirmed: true          # owner accepted TikTok Music Usage Confirmation 2026-12-07
+instagram:
+  account_id: "29034009119625681"    # @waawshorts
