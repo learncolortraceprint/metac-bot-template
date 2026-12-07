@@ -1,0 +1,12 @@
+topic: 'es Nivel 28: Encuentra el 3'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T00:43:40+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '3'
+  crowd: '8'
+  seed: 5041
+updated_at: '2026-12-07T00:44:05+00:00'

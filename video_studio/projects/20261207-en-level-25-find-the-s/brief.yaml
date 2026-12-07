@@ -1,0 +1,12 @@
+topic: 'en Level 25: Find the S'
+channel: waaw-shorts
+format: short
+created_at: '2026-12-07T00:43:22+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: S
+  crowd: '5'
+  seed: 5010
+updated_at: '2026-12-07T00:44:01+00:00'
