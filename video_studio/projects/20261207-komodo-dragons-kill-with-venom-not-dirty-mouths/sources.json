@@ -1,0 +1,188 @@
+{
+  "claims": [
+    {
+      "claim": "Komodo dragons are the largest living lizards",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+          "title": "Komodo dragon fact sheet",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/news/2021/september/komodo-dragon-is-now-listed-as-endangered-from-rising-sea-levels.html",
+          "title": "Komodo dragon is now listed as Endangered",
+          "publisher": "Natural History Museum London",
+          "accessed": "2026-12-07",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian: largest living lizard; NHM: world's largest lizard.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Wild Komodo dragons typically weigh about 70 kg; the largest verified specimen was 3.13 m long and 166 kg",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+          "title": "Komodo dragon fact sheet",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Institution's own fact sheet (primary). Script uses 'about 70 kilograms' only.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "A long-held idea says Komodo dragons kill prey with deadly bacteria in their saliva (sepsis)",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.0810883106",
+          "title": "A central role for venom in predation by Varanus komodoensis (Fry et al. 2009)",
+          "publisher": "PNAS",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23805543/",
+          "title": "Anaerobic and aerobic bacteriology of the saliva and gingiva from 16 captive Komodo dragons (Goldstein et al. 2013)",
+          "publisher": "Journal of Zoo and Wildlife Medicine",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Both papers describe this 'bacteria as venom' hypothesis before testing it.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Fry et al. 2009 found a venom gland in the Komodo dragon's lower jaw using MRI",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.0810883106",
+          "title": "A central role for venom in predation by Varanus komodoensis (Fry et al. 2009)",
+          "publisher": "PNAS",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+          "title": "Komodo dragon fact sheet",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "PNAS primary; Smithsonian also states a venom gland in the lower jaw.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Komodo venom stops blood clotting and lowers blood pressure, pushing prey into shock",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.0810883106",
+          "title": "A central role for venom in predation by Varanus komodoensis (Fry et al. 2009)",
+          "publisher": "PNAS",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+          "title": "Komodo dragon fact sheet",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Fry 2009: anticoagulant PLA2 + hypotension-inducing toxins -> shock. Smithsonian: prevents clotting, blood loss, shock.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Fry et al. found no compelling evidence that bacteria play a role in Komodo predation",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.0810883106",
+          "title": "A central role for venom in predation by Varanus komodoensis (Fry et al. 2009)",
+          "publisher": "PNAS",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Direct quote from the paper's discussion. Smithsonian still mentions bacteria+venom, so script says 'no compelling evidence' rather than 'proven false'.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "A 2013 study found Komodo mouth bacteria are like those of other carnivores, reflecting recent meals, and unlikely to cause rapid fatal infection",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23805543/",
+          "title": "Anaerobic and aerobic bacteriology of the saliva and gingiva from 16 captive Komodo dragons (Goldstein et al. 2013)",
+          "publisher": "Journal of Zoo and Wildlife Medicine",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Captive animals (16). Script says 'a 2013 study of captive dragons'.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Komodo dragons live only on a few Indonesian islands",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/komodo-dragon",
+          "title": "Komodo dragon fact sheet",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://worldheritageoutlook.iucn.org/explore-sites/komodo-national-park",
+          "title": "Komodo National Park, World Heritage Outlook",
+          "publisher": "IUCN",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian: limited to a few islands of the Lesser Sunda group; IUCN WHO: Komodo NP.",
+      "at": "2026-12-07T17:44:19+00:00"
+    },
+    {
+      "claim": "Komodo dragons were listed as Endangered by the IUCN in 2021; fewer than 1,400 adults remain",
+      "sources": [
+        {
+          "url": "https://www.iucnredlist.org/species/22884/123633058",
+          "title": "Varanus komodoensis, IUCN Red List assessment 2021 (Jessop et al.)",
+          "publisher": "IUCN",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://worldheritageoutlook.iucn.org/explore-sites/komodo-national-park",
+          "title": "Komodo National Park, World Heritage Outlook",
+          "publisher": "IUCN",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/news/2021/september/komodo-dragon-is-now-listed-as-endangered-from-rising-sea-levels.html",
+          "title": "Komodo dragon is now listed as Endangered",
+          "publisher": "Natural History Museum London",
+          "accessed": "2026-12-07",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "IUCN assessment 2021 (Jessop et al.).",
+      "at": "2026-12-07T17:44:19+00:00"
+    }
+  ]
+}

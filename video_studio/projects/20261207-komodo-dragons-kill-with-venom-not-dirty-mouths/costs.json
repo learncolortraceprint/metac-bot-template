@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "tool": "firecrawl",
+      "action": "fact research (searches+scrapes, shared with honey badger)",
+      "credits": 10,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T17:44:41+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "find_broll x2",
+      "credits": 2,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T17:44:41+00:00"
+    }
+  ]
+}

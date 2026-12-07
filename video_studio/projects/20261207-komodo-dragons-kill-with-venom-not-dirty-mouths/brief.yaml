@@ -1,0 +1,22 @@
+topic: Komodo dragons kill with venom, not dirty mouths
+channel: apex-exotic
+format: short
+created_at: '2026-12-07T17:44:01+00:00'
+status: brief
+title_working: "Komodo Dragons Don't Kill With Dirty Mouths"
+factual: true
+angle: myth vs fact (bacteria myth -> 2009 venom gland discovery), then size/range/status
+demand: {komodo dragon: 473K/mo comp 61, komodo dragon venom: 4K comp 39}
+shot_list:   # all Pexels, all real Varanus komodoensis unless noted; checked by preview 2026-12-07
+  - {beat: 1, clip: pexels 37685038 (Anselma I, 1080x1920, dragon walking in green), note: hook}
+  - {beat: 2, clip: pexels 7715015 (Mikhail Nilov, dragon resting on sand)}
+  - {beat: 3-4, clip: pexels 12715039 (Roman Odintsov, close-up head), note: slow push-in on jaw}
+  - {beat: 5, clip: pexels 7723881 (Mikhail Nilov, dragon in habitat), note: verify the dragon is in frame after download}
+  - {beat: 6-7, clip: pexels 37886491 (Guillaume Kremer, waterhole on Komodo Island), note: crop to lower half, tourist not shown}
+  - {beat: 8, clip: pexels 27582854 (A Antoni, Komodo NP landscape), note: habitat only, not a dragon}
+  - {beat: 9, clip: pexels 37685038 second half}
+rejected_footage:
+  pexels 17147857: beach lizard in Koh Phangan, Thailand - likely water monitor, not Komodo
+  pexels 25852549: rock on a cliff, no animal
+sound: dry savanna ambience (wind, insects), dry-leaf footsteps, subtle low whoosh on beat 4; NO music
+on_screen_text: {beat 1: "MYTH: dirty mouth", beat 4: "FACT: venom gland"}
