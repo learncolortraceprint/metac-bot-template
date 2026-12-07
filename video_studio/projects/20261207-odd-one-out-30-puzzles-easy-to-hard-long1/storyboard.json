@@ -1,0 +1,304 @@
+{
+  "scenes": [
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 1/30: Find the 7",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 2/30: Find the 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s02"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 3/30: Find the E",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s03"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 4/30: Find the 🍏",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s04"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 5/30: Find the 3",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s05"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 6/30: Find the G",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s06"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 7/30: Find the 😃",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s07"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 8/30: Find the 9",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s08"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 9/30: Find the P",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s09"
+    },
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "🟢 EASY  Round 10/30: Find the 🌼",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s10"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 11/30: Find the 5",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s11"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 12/30: Find the Q",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s12"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 13/30: Find the 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s13"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 14/30: Find the 🐢",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s14"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 15/30: Find the 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s15"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 16/30: Find the M",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s16"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 17/30: Find the 🍋",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s17"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 18/30: Find the W",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s18"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 19/30: Find the 😊",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s19"
+    },
+    {
+      "duration": 10.0,
+      "narration": "",
+      "on_screen_text": "🟡 MEDIUM  Round 20/30: Find the 4",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s20"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 21/30: Find the 0",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s21"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 22/30: Find the 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s22"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 23/30: Find the 😐",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s23"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 24/30: Find the 2",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s24"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 25/30: Find the 5",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s25"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 26/30: Find the 🌓",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s26"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 27/30: Find the 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s27"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 28/30: Find the V",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s28"
+    },
+    {
+      "duration": 12.0,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 29/30: Find the E",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s29"
+    },
+    {
+      "duration": 13.2,
+      "narration": "",
+      "on_screen_text": "🔴 HARD  Round 30/30: Find the 1",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s30"
+    }
+  ]
+}
