@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "tool": "elevenlabs",
+      "action": "narration 629 chars",
+      "credits": 629,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T18:12:09+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "bushveld ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T18:12:09+00:00"
+    },
+    {
+      "tool": "firecrawl",
+      "action": "research (shared, logged on Komodo)",
+      "credits": 0,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-07T18:12:09+00:00"
+    }
+  ]
+}

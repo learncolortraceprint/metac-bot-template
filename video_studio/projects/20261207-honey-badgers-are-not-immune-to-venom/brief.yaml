@@ -1,0 +1,23 @@
+topic: Honey badgers are not immune to venom
+channel: apex-exotic
+format: short
+created_at: '2026-12-07T18:10:44+00:00'
+status: brief
+title_working: "Honey Badgers Aren't Immune to Venom"
+factual: true
+angle: myth vs fact (immune -> resistant; 2015 receptor study), then skin, bees, size
+demand: {honey badger: 1.02M/mo comp 61, honey badger documentary: 100K comp 14, honey badger vs snake: 48K +74.5%}
+visuals: real Wikimedia Commons photos with slow Ken Burns (owner approved 2026-12-07); NO Pexels honey badger video exists
+photo_candidates:   # licences checked via Commons API 2026-12-07; full metadata in commons_candidates.json
+  - {file: "Ratel (Mellivora capensis) (54043837631).jpg", licence: CC BY-SA 2.0, author: Bernard DUPONT}
+  - {file: "Ratel (Mellivora capensis) (54044280645).jpg", licence: CC BY-SA 2.0, author: Bernard DUPONT}
+  - {file: "Day 52 Ratel (Mellivora capensis) on the move ... (53322351341).jpg", licence: CC BY-SA 2.0, author: Bernard DUPONT}
+  - {file: "Day 52 Ratel (Mellivora capensis) on the move ... (53322579518).jpg", licence: CC BY-SA 2.0, author: Bernard DUPONT}
+  - {file: "G2P1070589 (39780854585).jpg", licence: CC BY 2.0, author: Regina Hart}
+  - {file: "G2P1070590 (26804418118).jpg", licence: CC BY 2.0, author: Regina Hart}
+  - {file: "Honey Badger.jpg", licence: CC BY-SA 4.0, author: Sumeet Moghe, note: Kruger NP}
+  - {file: "Honigdachs, honey badger (Mellivora capensis).jpg", licence: CC BY-SA 4.0, author: Gerhard mauracher}
+  - {file: "Mellivora capensis.jpg", licence: CC0, author: Nuevocaledonio}
+  - {file: "Honey badger walking in grass - DPLA - f5f00ac2...jpg", licence: CC BY-SA 4.0, author: Warren Garst}
+  - {file: "Honey badger standing on grass close up - DPLA - 93099168...jpg", licence: CC BY-SA 4.0, author: Warren Garst}
+blocked: Wikimedia returns HTTP 429 to this cloud server's shared IP for every file download (2026-12-07)

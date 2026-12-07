@@ -1,0 +1,153 @@
+{
+  "claims": [
+    {
+      "claim": "Honey badgers prey on venomous snakes (elapids such as cobras) and survive their bites",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/",
+          "title": "Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites (Drabeck, Dean & Jansa 2015)",
+          "publisher": "Toxicon",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Drabeck abstract: 'prey upon and survive bites from venomous snakes (Family: Elapidae)'. SDZ: 'seem to be resistant to snake venom'.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Scientists describe this as venom resistance, not immunity",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/",
+          "title": "Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites (Drabeck, Dean & Jansa 2015)",
+          "publisher": "Toxicon",
+          "accessed": "2026-12-07",
+          "primary": true
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Both sources use 'resistance'/'resistant'; neither claims immunity.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Snake alpha-neurotoxins (cobra-type venom) target the nicotinic acetylcholine receptor in muscles",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/",
+          "title": "Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites (Drabeck, Dean & Jansa 2015)",
+          "publisher": "Toxicon",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Drabeck abstract: 'The muscular nicotinic cholinergic receptor (nAChR), targeted by snake alpha-neurotoxins'. Primary.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Honey badgers have amino-acid changes in that receptor's toxin-binding site that impede toxin binding",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/",
+          "title": "Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites (Drabeck, Dean & Jansa 2015)",
+          "publisher": "Toxicon",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Drabeck abstract. Script: 'that receptor has changed, so the toxin struggles to grab hold'.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Hedgehogs independently evolved functionally equivalent changes (convergent evolution)",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/",
+          "title": "Why the honey badger don't care: convergent evolution of venom-targeted nicotinic acetylcholine receptors in mammals that survive venomous snake bites (Drabeck, Dean & Jansa 2015)",
+          "publisher": "Toxicon",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Drabeck abstract lists honey badgers, hedgehogs and others. Script names hedgehogs only.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Honey badger skin is thick and loose, letting it twist and bite an attacker that grabs it",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ species page (institution's own page).",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Honey badger skin can withstand bee stings and porcupine quills",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ fun facts.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Honey badgers raiding hives are mainly after bee larvae rather than the honey",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ: 'what they are actually looking to eat are the bee larvae'.",
+      "at": "2026-12-07T18:10:58+00:00"
+    },
+    {
+      "claim": "Honey badgers weigh about 6 to 14 kg",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel",
+          "title": "Honey Badger (Ratel)",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-07",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ: 6.2-13.6 kg; script rounds to 'six to fourteen kilograms'.",
+      "at": "2026-12-07T18:10:58+00:00"
+    }
+  ]
+}

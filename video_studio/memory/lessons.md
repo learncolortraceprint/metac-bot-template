@@ -4,6 +4,9 @@ Newest first. Each lesson names the channel (or `all`) and, where possible, the 
 (a performance row, a QC finding, a comment pattern). Added with `python -m studio lesson`.
 
 <!-- entries -->
+- **2026-12-07** [all] Landscape stock cropped to 9:16 can cut off the subject. Use the storyboard's crop_x/crop_y/zoom (added 2026-12-07) and check frames after assembling. _Evidence: Komodo Short: landscape close-up center-crop cut off the head_
+- **2026-12-07** [all] Wikimedia Commons downloads are rate-limited from this cloud server. Plan for the owner to download Commons photos by hand, or retry later; never put channel or owner details in a User-Agent. _Evidence: Commons API + upload.wikimedia.org returned HTTP 429 for every request on 2026-12-07; thumbnails need thumb.wikimedia.org, not allowlisted_
+- **2026-12-07** [apex-exotic] Pexels has no real footage of many exotic species (honey badger, shoebill). Check stock BEFORE scripting a topic, and check every clip's frames: 'honey badger' results were a coati and a European badger. _Evidence: find_broll for honey badger/ratel/shoebill returned European badger, coati, ferret, other storks; Komodo returned a likely water monitor_
 - **2026-12-07** [waaw-shorts] Batches 2-4 dropped the Etsy + free-sampler links batch 1 had; restored from batch 5. _Evidence: descriptions of batch 1 vs batches 2-4_
 - **2026-12-07** [waaw-shorts] Top Shorts are look-alike digit/letter pairs: 9-in-6s 10.3K, N-in-Ms 7.7K, B-in-8s 6.4K, Q-in-Os 4.1K, 8-in-3s 3.5K vs ~1K for emoji Spot It and 5-second quizzes. Older uploads had more days, so batch 5 tests 5 look-alike + 2 Spot It; compare at equal age. _Evidence: channel analytics 2026-11-20..12-07, 50 videos_
 - **2026-12-06** [waaw-shorts] Short "find the odd one" puzzles (6-8 s) beat every other format by 40-50x; ABC, math and long compilations underperform. Evidence: vidIQ audit, 20 sampled Shorts, 30 days.
