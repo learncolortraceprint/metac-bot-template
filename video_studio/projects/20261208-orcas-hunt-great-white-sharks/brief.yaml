@@ -1,0 +1,21 @@
+topic: Orcas hunt great white sharks
+channel: apex-exotic
+format: short
+created_at: '2026-12-08T03:18:32+00:00'
+status: ready_to_publish
+title_working: Orcas Hunt Great White Sharks
+factual: true
+replaces: honey badger Short (owner chose orca 2026-12-08)
+demand:
+  orca: 4.1M/mo comp 59
+  orca hunting: 113K comp 46
+  orca vs great white shark: 33K comp 55
+footage: only real wild orca clip on Pexels is 5607993 (Zlatin Georgiev, Andenes,
+  Norway, 21 s); labelled Illustrative - wild orcas, Norway on hunt beats
+rejected_footage:
+  pexels 17036401: captive orca show (Nagoya aquarium) with trainers
+  pexels 30144128: sand tiger shark in aquarium, not a white shark
+  pexels 7997370: distant sharks, species unclear
+  pexels 14146693/13568071/13841191: southern right whales returned for "orca"
+updated_at: '2026-12-08T03:24:10+00:00'
+drive_backup: {folder: "AI Video Studio/Projects/20261208 Apex Exotic - Orca vs white shark Short", folder_id: 1Ryuy7vLXZso7J8UqfK83fDhFuvSLySFB, uploaded: [thumbnail.jpg, narration.mp3], final_mp4: "22 MB, owner has it via chat card"}

@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "tool": "elevenlabs",
+      "action": "narration 487 chars",
+      "credits": 487,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:20:24+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "underwater ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:20:24+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "find_broll x8",
+      "credits": 8,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:20:24+00:00"
+    },
+    {
+      "tool": "firecrawl",
+      "action": "fact research",
+      "credits": 6,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:20:24+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title x2",
+      "credits": 10,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:24:01+00:00"
+    }
+  ]
+}

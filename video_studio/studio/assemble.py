@@ -108,8 +108,9 @@ def _render_scene(scene: dict, asset: dict, proj: Project, fmt, out: Path, tmp: 
     else:
         raise AssemblyError(f"scene {scene['id']}: asset kind {asset['kind']} is not visual")
 
-    # Honest labelling of synthetic depictions.
-    if vis.get("kind") in SYNTHETIC_KINDS and not vis.get("non_depictive"):
+    # Honest labelling of synthetic depictions; a "label" on any other visual (e.g. illustrative
+    # stock that is not the event being described) is drawn the same way.
+    if (vis.get("kind") in SYNTHETIC_KINDS and not vis.get("non_depictive")) or vis.get("label"):
         label_file = tmp / f"{scene['id']}_label.txt"
         label_file.write_text(vis.get("label") or "AI-generated reenactment")
         fs = max(22, H // 48)

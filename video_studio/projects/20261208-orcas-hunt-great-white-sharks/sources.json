@@ -1,0 +1,152 @@
+{
+  "claims": [
+    {
+      "claim": "The killer whale is the largest member of the dolphin family",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+          "title": "Killer Whale",
+          "publisher": "NOAA Fisheries",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NOAA species page, first line.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "Some killer whales hunt white sharks",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1002/ecy.3875",
+          "title": "Direct observation of killer whales preying on white sharks and evidence of a flight response (Towner et al. 2023)",
+          "publisher": "Ecology",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2025/jan/23/south-africa-gansbaai-marine-biology-apex-predators-orcas-conquer-great-white-sharks-seals-penguins-trophic-cascade-aoe",
+          "title": "How two orcas with a taste for liver decimated the great white shark capital of the world",
+          "publisher": "The Guardian",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Towner 2023: killer whales known to hunt white sharks; South Africa observations.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "On 16 May 2022 off Mossel Bay, South Africa, a drone filmed a group of five killer whales; it recorded the first confirmed observation of a group killing a white shark",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1002/ecy.3875",
+          "title": "Direct observation of killer whales preying on white sharks and evidence of a flight response (Towner et al. 2023)",
+          "publisher": "Ecology",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2025/jan/23/south-africa-gansbaai-marine-biology-apex-predators-orcas-conquer-great-white-sharks-seals-penguins-trophic-cascade-aoe",
+          "title": "How two orcas with a taste for liver decimated the great white shark capital of the world",
+          "publisher": "The Guardian",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Towner 2023 (primary): five killer whales, drone, Hartenbos/Mossel Bay; figure caption 'first confirmed observation'.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "The killer whales bit into the shark's body just behind the pectoral fins",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1002/ecy.3875",
+          "title": "Direct observation of killer whales preying on white sharks and evidence of a flight response (Towner et al. 2023)",
+          "publisher": "Ecology",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Towner 2023: 'biting into its abdomen just behind the pectoral fins'.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "White shark carcasses attributed to orcas have been found with their livers missing",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1002/ecy.3875",
+          "title": "Direct observation of killer whales preying on white sharks and evidence of a flight response (Towner et al. 2023)",
+          "publisher": "Ecology",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2025/jan/23/south-africa-gansbaai-marine-biology-apex-predators-orcas-conquer-great-white-sharks-seals-penguins-trophic-cascade-aoe",
+          "title": "How two orcas with a taste for liver decimated the great white shark capital of the world",
+          "publisher": "The Guardian",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Towner 2023 cites carcasses with missing livers (Engelbrecht et al. 2019); Guardian: all four carcasses missing livers.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "After the predation, white sharks left the area and stayed away for at least seven weeks",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1002/ecy.3875",
+          "title": "Direct observation of killer whales preying on white sharks and evidence of a flight response (Towner et al. 2023)",
+          "publisher": "Ecology",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Towner 2023: 'white sharks fled the area immediately and remained away for at least 7 weeks'.",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "In 2023 a single male orca known as Starboard killed a juvenile white shark alone, within about two minutes",
+      "sources": [
+        {
+          "url": "https://www.scientificamerican.com/article/lone-orca-killed-great-white-shark-in-first-documented-case/",
+          "title": "A Lone Orca Killed a Great White Shark in First Attack of Its Kind to Be Documented in Detail",
+          "publisher": "Scientific American",
+          "accessed": "2026-12-08",
+          "primary": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2025/jan/23/south-africa-gansbaai-marine-biology-apex-predators-orcas-conquer-great-white-sharks-seals-penguins-trophic-cascade-aoe",
+          "title": "How two orcas with a taste for liver decimated the great white shark capital of the world",
+          "publisher": "The Guardian",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "SciAm: lone orca Starboard killed a white shark by itself; Guardian: dead in just two minutes, liver devoured. Based on Towner et al. 2024 (African Journal of Marine Science).",
+      "at": "2026-12-08T03:19:32+00:00"
+    },
+    {
+      "claim": "Killer whales often hunt as a coordinated team",
+      "sources": [
+        {
+          "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+          "title": "Killer Whale",
+          "publisher": "NOAA Fisheries",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NOAA: 'They often use a coordinated hunting strategy, working as a team like a pack of wolves.'",
+      "at": "2026-12-08T03:19:32+00:00"
+    }
+  ]
+}
