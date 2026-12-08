@@ -3,13 +3,20 @@
   "project": "20261208-en-number-hunt-15-find-9-b13",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-en-number-hunt-15-find-9-b13/build/final.mp4",
   "size": 170846,
-  "publish_at": "2027-01-16T07:00:00Z"
+  "publish_at": "2027-01-16T07:00:00Z",
+  "uploadId": "a27384e3-702d-440e-9f04-a41555d882f0",
+  "postId": "0d46ecec-38b8-4439-b716-0d1468f0c878",
+  "revision": "75345a46-bf3d4336-e7a3e1b9",
+  "yt_pub": "284bfdd9-533f-4b19-9187-1baa3bb64bb7",
+  "status": "published",
+  "youtube_id": "ZgAa-OqiqHQ"
  },
  {
   "project": "20261208-hi-number-hunt-15-find-9-b13",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-hi-number-hunt-15-find-9-b13/build/final.mp4",
   "size": 171546,
-  "publish_at": "2027-01-16T11:00:00Z"
+  "publish_at": "2027-01-16T11:00:00Z",
+  "uploadId": "e4599db6-2fb5-46d1-9f1c-45a665f9d854"
  },
  {
   "project": "20261208-pt-number-hunt-15-find-9-b13",
