@@ -21,3 +21,4 @@ photo_candidates:   # licences checked via Commons API 2026-12-07; full metadata
   - {file: "Honey badger walking in grass - DPLA - f5f00ac2...jpg", licence: CC BY-SA 4.0, author: Warren Garst}
   - {file: "Honey badger standing on grass close up - DPLA - 93099168...jpg", licence: CC BY-SA 4.0, author: Warren Garst}
 blocked: Wikimedia returns HTTP 429 to this cloud server's shared IP for every file download (2026-12-07)
+drive_backup: {folder: "AI Video Studio/Projects/20261207 Apex Exotic - Honey badger venom Short", folder_id: 17yAt4cKQilWd2mOJ5-smc8480v82e3hx, uploaded: [narration.mp3, amb_bushveld.mp3], note: "audio/ is gitignored; restore from here in a new container. Owner can drop the Commons photos into this folder."}
