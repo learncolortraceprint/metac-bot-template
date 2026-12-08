@@ -1,0 +1,12 @@
+topic: pt number hunt 10 find 0 b10
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T03:23:33+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '0'
+  crowd: '9'
+  seed: 8010
+updated_at: '2026-12-08T03:23:54+00:00'

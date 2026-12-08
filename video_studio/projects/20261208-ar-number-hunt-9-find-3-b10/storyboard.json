@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "صيد الأرقام 9: ابحث عن 3",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

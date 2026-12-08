@@ -1,0 +1,12 @@
+topic: vi number hunt 9 find 3 b10
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T03:23:20+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '3'
+  crowd: '5'
+  seed: 8005
+updated_at: '2026-12-08T03:23:56+00:00'
