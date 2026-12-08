@@ -16,19 +16,35 @@
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-hi-number-hunt-15-find-9-b13/build/final.mp4",
   "size": 171546,
   "publish_at": "2027-01-16T11:00:00Z",
-  "uploadId": "e4599db6-2fb5-46d1-9f1c-45a665f9d854"
+  "uploadId": "e4599db6-2fb5-46d1-9f1c-45a665f9d854",
+  "postId": "2c43fab7-5260-4dbc-a49b-cc4971639099",
+  "revision": "1467397e-793d34de-bce73a49",
+  "yt_pub": "a079e0db-b33a-49e1-b9ec-2a5600593468",
+  "status": "published",
+  "youtube_id": "4POTEp0NNpw"
  },
  {
   "project": "20261208-pt-number-hunt-15-find-9-b13",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-pt-number-hunt-15-find-9-b13/build/final.mp4",
   "size": 171546,
-  "publish_at": "2027-01-17T03:00:00Z"
+  "publish_at": "2027-01-17T03:00:00Z",
+  "uploadId": "e8f237df-a432-45c8-96de-79474a207d72",
+  "postId": "3ce59c09-0f47-408f-b18b-c14a32e585d6",
+  "revision": "050393a9-b12e0f4c-ce1811fe",
+  "yt_pub": "74896c5a-80c8-46ed-91e9-a7125ec093bf",
+  "status": "published",
+  "youtube_id": "f8DArTmceiw"
  },
  {
   "project": "20261208-es-number-hunt-15-find-9-b13",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-es-number-hunt-15-find-9-b13/build/final.mp4",
   "size": 176992,
-  "publish_at": "2027-01-17T07:00:00Z"
+  "publish_at": "2027-01-17T07:00:00Z",
+  "uploadId": "480fef23-8407-4bb4-8648-2ce5636adff1",
+  "postId": "3e00c9ac-f2e5-4366-994e-1ffe545b906c",
+  "revision": "5f8736b0-84f207e0-d0dd0266",
+  "yt_pub": "5bdff522-c825-4f2a-89d9-0331bd0b74e7",
+  "status": "drafted"
  },
  {
   "project": "20261208-vi-number-hunt-15-find-9-b13",
