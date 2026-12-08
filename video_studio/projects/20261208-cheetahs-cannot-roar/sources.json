@@ -1,0 +1,165 @@
+{
+  "claims": [
+    {
+      "claim": "The cheetah is the world's fastest land animal",
+      "sources": [
+        {
+          "url": "https://cheetah.org/learn/about-cheetahs/",
+          "title": "About Cheetahs",
+          "publisher": "Cheetah Conservation Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-do-cheetahs-have-spots-and-other-cheetah-facts",
+          "title": "Why Do Cheetahs Have Spots? And Other Cheetah Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/cheetah",
+          "title": "Cheetah",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "All three.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Cheetahs can reach about 70 mph (about 110 km/h)",
+      "sources": [
+        {
+          "url": "https://cheetah.org/uk/cheetahfacts/",
+          "title": "Cheetah Facts",
+          "publisher": "Cheetah Conservation Fund UK",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/cheetah",
+          "title": "Cheetah",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-do-cheetahs-have-spots-and-other-cheetah-facts",
+          "title": "Why Do Cheetahs Have Spots? And Other Cheetah Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "CCF UK 110 km/h (70 mph); SDZ 70 mph/112 km/h; NZ 60-70 mph.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "A cheetah can accelerate from zero to 45 mph in about 2.5 seconds",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-do-cheetahs-have-spots-and-other-cheetah-facts",
+          "title": "Why Do Cheetahs Have Spots? And Other Cheetah Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian's National Zoo (institution's own page).",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "At top speed, a cheetah is off the ground more than half of its running time",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/cheetah",
+          "title": "Cheetah",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ species page.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Cheetahs cannot sustain a high-speed chase for very long",
+      "sources": [
+        {
+          "url": "https://cheetah.org/learn/about-cheetahs/",
+          "title": "About Cheetahs",
+          "publisher": "Cheetah Conservation Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://cheetah.org/uk/cheetahfacts/",
+          "title": "Cheetah Facts",
+          "publisher": "Cheetah Conservation Fund UK",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "CCF.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Cheetahs cannot roar; they purr and make bird-like chirps",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-do-cheetahs-have-spots-and-other-cheetah-facts",
+          "title": "Why Do Cheetahs Have Spots? And Other Cheetah Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://cheetah.org/learn/about-cheetahs/",
+          "title": "About Cheetahs",
+          "publisher": "Cheetah Conservation Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://animals.sandiegozoo.org/animals/cheetah",
+          "title": "Cheetah",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NZ: purr, bark, chirp; CCF: cannot roar; SDZ kids: chirrup.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "The cheetah is Africa's most endangered big cat",
+      "sources": [
+        {
+          "url": "https://cheetah.org/learn/about-cheetahs/",
+          "title": "About Cheetahs",
+          "publisher": "Cheetah Conservation Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://cheetah.org/uk/cheetahfacts/",
+          "title": "Cheetah Facts",
+          "publisher": "Cheetah Conservation Fund UK",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "CCF (conservation body's own statement).",
+      "at": "2026-12-08T03:56:15+00:00"
+    }
+  ]
+}

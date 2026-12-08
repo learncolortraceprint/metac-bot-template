@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "claim": "Chameleon colour change is not just for camouflage; panther chameleons change colour rapidly in social interactions such as male contests and courtship",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/ncomms7368",
+          "title": "Photonic crystals cause active colour change in chameleons (Teyssier et al. 2015)",
+          "publisher": "Nature Communications",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.the-scientist.com/how-chameleons-change-colors-35803",
+          "title": "How Chameleons Change Colors",
+          "publisher": "The Scientist",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Paper abstract; The Scientist: 'aren't just for camouflage'.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Chameleons shift colour by actively tuning a lattice of tiny guanine nanocrystals in skin cells called iridophores",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/ncomms7368",
+          "title": "Photonic crystals cause active colour change in chameleons (Teyssier et al. 2015)",
+          "publisher": "Nature Communications",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.the-scientist.com/how-chameleons-change-colors-35803",
+          "title": "How Chameleons Change Colors",
+          "publisher": "The Scientist",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Teyssier 2015 abstract.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Changing the spacing between the crystals changes which colours of light are reflected",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/ncomms7368",
+          "title": "Photonic crystals cause active colour change in chameleons (Teyssier et al. 2015)",
+          "publisher": "Nature Communications",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.the-scientist.com/how-chameleons-change-colors-35803",
+          "title": "How Chameleons Change Colors",
+          "publisher": "The Scientist",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Structural colour via nanocrystal spacing.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "A chameleon can move each eye independently, giving it a full 360-degree view",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/chameleon",
+          "title": "Chameleon",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/new-zoo-meet-mellers-chameleon",
+          "title": "New at the Zoo: Meet a Meller's Chameleon",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ: full 360-degree view; National Zoo: all species move eyes independently.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "In some chameleons the tongue is longer than the body",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/chameleon",
+          "title": "Chameleon",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.nationalgeographic.com/science/article/pocket-science-chameleons-hunt-with-cold-proof-tongues-and-zebrafish-babies-go-blind-at-night",
+          "title": "Chameleons hunt with cold-proof tongues",
+          "publisher": "National Geographic",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "SDZ fun fact; NatGeo: up to twice body length.",
+      "at": "2026-12-08T03:56:15+00:00"
+    }
+  ]
+}

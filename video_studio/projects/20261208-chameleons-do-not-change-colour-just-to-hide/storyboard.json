@@ -1,0 +1,86 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 2.9,
+      "narration": "Chameleons don't change colour just to hide.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_wood",
+        "start": 0.0,
+        "crop_x": 0.4
+      },
+      "on_screen_text": "NOT JUST\nTO HIDE"
+    },
+    {
+      "id": "s02",
+      "duration": 5.4,
+      "narration": "Panther chameleons flash bright colours when males face off, or during courtship.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_dwarf",
+        "start": 0.0,
+        "label": "Shown: Cape dwarf chameleon"
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 6.2,
+      "narration": "A 2015 study found how. Their skin holds cells packed with tiny crystals.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_dwarf",
+        "start": 9.0,
+        "label": "Shown: Cape dwarf chameleon"
+      },
+      "on_screen_text": "TINY\nCRYSTALS"
+    },
+    {
+      "id": "s04",
+      "duration": 6.5,
+      "narration": "By changing the spacing between those crystals, a chameleon changes which colours of light bounce back.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_wood",
+        "start": 6.0,
+        "crop_x": 0.4,
+        "label": "Shown: veiled chameleon"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 6.9,
+      "narration": "And that's not its only trick. Each eye moves on its own, giving it a full 360-degree view.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_wood",
+        "start": 14.0,
+        "crop_x": 0.42,
+        "zoom": 1.2
+      },
+      "on_screen_text": "360\u00b0"
+    },
+    {
+      "id": "s06",
+      "duration": 4.6,
+      "narration": "And in some species, the tongue shoots out longer than the whole body.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cham_branch",
+        "start": 0.0
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_rainforest",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

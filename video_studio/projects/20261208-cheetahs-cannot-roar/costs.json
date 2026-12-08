@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "tool": "elevenlabs",
+      "action": "narration 448 chars",
+      "credits": 448,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:58:31+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "savanna ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:58:31+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title",
+      "credits": 5,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T04:07:23+00:00"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 3.6,
+      "narration": "The fastest land animal on Earth can't roar.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_plains",
+        "start": 3.0
+      },
+      "on_screen_text": "CAN'T\nROAR"
+    },
+    {
+      "id": "s02",
+      "duration": 6.0,
+      "narration": "A cheetah can hit about seventy miles per hour, roughly a hundred and ten kilometres per hour.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_stroll",
+        "start": 0.0,
+        "crop_x": 0.62
+      },
+      "on_screen_text": "~110 KM/H"
+    },
+    {
+      "id": "s03",
+      "duration": 4.4,
+      "narration": "It goes from zero to forty-five in about two and a half seconds.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_plains",
+        "start": 12.0
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 3.9,
+      "narration": "At top speed, it spends more than half its time in the air.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_stroll",
+        "start": 6.0,
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 2.4,
+      "narration": "But it can't keep that pace for long.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_savanna",
+        "start": 5.0
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 3.8,
+      "narration": "And unlike lions or tigers, it never roars.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_relax",
+        "start": 0.0,
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 4.0,
+      "narration": "Cheetahs purr, and they chirp, almost like a bird.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_relax",
+        "start": 4.0,
+        "crop_x": 0.55
+      },
+      "on_screen_text": "PURR +\nCHIRP"
+    },
+    {
+      "id": "s08",
+      "duration": 4.3,
+      "narration": "Sadly, it's also Africa's most endangered big cat.",
+      "visual": {
+        "kind": "stock",
+        "asset": "cheetah_savanna",
+        "start": 25.0
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_savanna",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}
