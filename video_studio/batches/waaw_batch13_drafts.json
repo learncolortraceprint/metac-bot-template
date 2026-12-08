@@ -92,7 +92,8 @@
   "postId": "de6074dc-d43b-45a7-a22f-685967fa3717",
   "revision": "407ef478-6329c571-6cf2bf0d",
   "yt_pub": "187dec33-8143-45ee-b637-7d94cbb353bc",
-  "status": "published"
+  "status": "published",
+  "youtube_id": "_2zTzT7Bi5s"
  },
  {
   "project": "20261208-es-number-hunt-16-find-5-b13",
@@ -103,7 +104,8 @@
   "postId": "3ce2029f-7451-4f28-8424-d9d2132774f6",
   "revision": "2a4e215a-38f4cbc0-c48698a4",
   "yt_pub": "e67e285b-1e5d-4487-83ff-e89ef3045caa",
-  "status": "published"
+  "status": "published",
+  "youtube_id": "3QkbsJudPZ4"
  },
  {
   "project": "20261208-en-number-hunt-16-find-5-b13",
@@ -121,7 +123,11 @@
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-hi-number-hunt-16-find-5-b13/build/final.mp4",
   "size": 181674,
   "publish_at": "2027-01-19T11:00:00Z",
-  "uploadId": "68e79f13-d09f-4510-b771-991f0dcf30b7"
+  "uploadId": "68e79f13-d09f-4510-b771-991f0dcf30b7",
+  "postId": "e3e37bb1-c1b4-4f41-8979-15e38d59b8ea",
+  "revision": "4b5ad10a-60338bce-d7e09ee9",
+  "yt_pub": "15126389-110c-4e7b-9036-e64b74ec597d",
+  "status": "published"
  },
  {
   "project": "20261208-pt-number-hunt-16-find-5-b13",
