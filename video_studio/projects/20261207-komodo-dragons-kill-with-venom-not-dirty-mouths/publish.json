@@ -17,11 +17,16 @@
   "thumbnail": "build/thumbnail.jpg",
   "ai_disclosure": false,
   "ai_disclosure_note": "Footage is real; only the narration voice is AI (disclosed in description). No synthetic visuals.",
-  "made_for_kids": "OWNER_DECIDES",
+  "made_for_kids": "no (default chosen; owner said YES 2026-12-08)",
   "privacy": "public (scheduled)",
   "title_scores": {
     "Komodo Dragons Don't Kill With Dirty Mouths": 91,
     "How Komodo Dragons Really Kill: Venom, Not Bacteria": 91,
     "The Komodo Dragon Myth Scientists Got Wrong for Decades": "82 (rejected: overstates)"
-  }
+  },
+  "vidiq_post_id": "6cdd0a55-a42e-4d2b-b3ed-4a009839763b",
+  "vidiq_revision": "22227c8a",
+  "vidiq_upload_id": "bfc6c3e2-e0cd-4bf0-b4be-0e75e6c6370b",
+  "scheduled_public": "2026-12-08T15:00:00Z",
+  "status": "draft - awaiting final publish yes"
 }
