@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "tool": "elevenlabs",
+      "action": "narration 547 chars",
+      "credits": 547,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "river ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "keyword research x6 + find_broll x7 (shared across 3 Shorts)",
+      "credits": 37,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "firecrawl",
+      "action": "fact research (shared)",
+      "credits": 16,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title",
+      "credits": 5,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:46:37+00:00"
+    }
+  ]
+}

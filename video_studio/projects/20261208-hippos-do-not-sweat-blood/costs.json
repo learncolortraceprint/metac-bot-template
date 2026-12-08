@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "tool": "elevenlabs",
+      "action": "narration 494 chars",
+      "credits": 494,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "pool ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:40:44+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title",
+      "credits": 5,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T03:46:37+00:00"
+    }
+  ]
+}

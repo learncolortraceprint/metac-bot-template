@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 2.6,
+      "narration": "An octopus has three hearts.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_reef",
+        "start": 0.0,
+        "crop_x": 0.45
+      },
+      "on_screen_text": "3 HEARTS"
+    },
+    {
+      "id": "s02",
+      "duration": 4.9,
+      "narration": "Two pump blood through its gills. The third sends it around the body.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_mesmer",
+        "start": 0.0,
+        "crop_x": 0.42
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 7.5,
+      "narration": "And that blood is blue. Instead of iron, it carries oxygen with a copper-based molecule called hemocyanin.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_aquarium",
+        "start": 0.0
+      },
+      "on_screen_text": "BLUE BLOOD"
+    },
+    {
+      "id": "s04",
+      "duration": 6.3,
+      "narration": "Even stranger: about two-thirds of its neurons aren't in its head. They're in its arms.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_fisk",
+        "start": 4.0,
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 5.9,
+      "narration": "Its skin holds thousands of tiny pigment cells, so it can change colour in an instant.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_camo",
+        "start": 0.0,
+        "crop_x": 0.55
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 4.2,
+      "narration": "And hidden at the centre of all those arms is a sharp beak.",
+      "visual": {
+        "kind": "stock",
+        "asset": "octo_fisk",
+        "start": 14.0,
+        "crop_x": 0.5
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_reef",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}
