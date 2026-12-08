@@ -1,0 +1,12 @@
+topic: es number hunt 9 find 3 b10
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T03:23:10+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '3'
+  crowd: '5'
+  seed: 8001
+updated_at: '2026-12-08T03:23:51+00:00'
