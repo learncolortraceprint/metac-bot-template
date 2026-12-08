@@ -19,6 +19,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from studio.puzzle import PuzzleSpec, make_project  # noqa: E402
 
 SHOP = "https://learncolortraceprint.etsy.com"
+# Amazon KDP books, filtered to the publisher name so only our own books show (added 2026-12-08).
+AMZ_URL = "https://www.amazon.com/s?i=stripbooks&rh=p_27%3ALearnColorTracePrint%2BPress"
+AMZ = {"en": "Activity books on Amazon", "es": "Libros de actividades en Amazon (en inglés)", "pt": "Livros de atividades na Amazon (em inglês)", "fr": "Livres d'activités sur Amazon (en anglais)", "id": "Buku aktivitas di Amazon (bahasa Inggris)", "vi": "Sách hoạt động trên Amazon (tiếng Anh)", "hi": "Amazon पर एक्टिविटी किताबें (अंग्रेज़ी में)", "ar": "كتب أنشطة على أمازون (بالإنجليزية)"}
+AMZ_SEP = {"fr": " : "}
 
 # Per language: series name, on-screen line, footer, reveal word, title, description, tags.
 L = {
@@ -99,7 +103,7 @@ def main() -> None:
             proj = make_project(spec, "waaw-shorts", topic=f"{lang} number hunt {n} find {o} b10")
             title = t["title"].format(o=o, c=c, n=n)
             proj.write_json("publish.json", {
-                "title": title, "description": t["desc"], "tags": t["tags"], "language": lang,
+                "title": title, "description": t["desc"] + "\n" + AMZ[lang] + AMZ_SEP.get(lang, ": ") + AMZ_URL, "tags": t["tags"], "language": lang,
                 "ai_disclosure": False, "made_for_kids": "OWNER_DECIDES", "privacy": "private",
             })
             print(f"{proj.root.name}\t{lang}\t{len(title)}\t{title}")
