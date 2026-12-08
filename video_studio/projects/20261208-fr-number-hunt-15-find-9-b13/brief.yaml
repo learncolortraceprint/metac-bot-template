@@ -1,0 +1,12 @@
+topic: fr number hunt 15 find 9 b13
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T09:25:02+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '9'
+  crowd: '3'
+  seed: 8303
+updated_at: '2026-12-08T09:25:19+00:00'

@@ -1,0 +1,12 @@
+topic: es number hunt 15 find 9 b13
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T09:24:57+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '9'
+  crowd: '3'
+  seed: 8301
+updated_at: '2026-12-08T09:25:18+00:00'
