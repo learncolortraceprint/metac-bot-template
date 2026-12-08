@@ -26,5 +26,7 @@
   "vidiq_revision": "495e4168",
   "vidiq_upload_id": "e82243bf-9809-4e89-9355-052b3db4c460",
   "scheduled_public": "2026-12-22T15:00:00Z",
-  "status": "draft - awaiting owner publish yes"
+  "status": "uploaded to YouTube; private until scheduled_public",
+  "youtube_id": "faA9cDfkIIk",
+  "youtube_url": "https://www.youtube.com/watch?v=faA9cDfkIIk"
 }
