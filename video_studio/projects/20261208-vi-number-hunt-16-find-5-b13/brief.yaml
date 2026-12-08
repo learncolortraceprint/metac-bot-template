@@ -1,0 +1,12 @@
+topic: vi number hunt 16 find 5 b13
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T09:24:18+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '5'
+  crowd: '9'
+  seed: 8313
+updated_at: '2026-12-08T09:24:41+00:00'

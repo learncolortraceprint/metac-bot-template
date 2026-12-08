@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-08T09:24:33+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -15.6 LUFS, peak -4.0 dBFS, 8.00s"
+    }
+  ]
+}

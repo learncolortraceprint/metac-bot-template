@@ -1,0 +1,12 @@
+topic: fr number hunt 14 find 3 b12
+channel: waaw-shorts
+format: short
+created_at: '2026-12-08T04:30:40+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '3'
+  crowd: '2'
+  seed: 8211
+updated_at: '2026-12-08T04:30:56+00:00'
