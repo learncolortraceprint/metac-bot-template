@@ -4,28 +4,48 @@
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-en-number-hunt-13-find-5-b12/build/final.mp4",
   "size": 186455,
   "publish_at": "2027-01-11T03:00:00Z",
-  "uploadId": "e15b9c5a-ead2-4d48-8ff8-ed9984cdcb65"
+  "uploadId": "e15b9c5a-ead2-4d48-8ff8-ed9984cdcb65",
+  "postId": "e5f8bb6a-c1a4-4008-acad-03ba2ef07a82",
+  "revision": "2f5ded34-63082bb4-cb812aae",
+  "yt_pub": "69d18681-65a2-4ff5-b703-f44ddc2cac1c",
+  "status": "published",
+  "youtube_id": "2hJtHeywvXo"
  },
  {
   "project": "20261208-hi-number-hunt-13-find-5-b12",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-hi-number-hunt-13-find-5-b12/build/final.mp4",
   "size": 186422,
   "publish_at": "2027-01-11T07:00:00Z",
-  "uploadId": "a9a4168f-316d-4bc0-aa86-9f17ca408d07"
+  "uploadId": "a9a4168f-316d-4bc0-aa86-9f17ca408d07",
+  "postId": "fb549694-04be-4b07-bf18-81f7919543af",
+  "revision": "21677769-3d515c14-8997af46",
+  "yt_pub": "049c0cd0-89dd-4a81-b8e1-c5d2e02f095e",
+  "status": "published",
+  "youtube_id": "rtDi51hFhD4"
  },
  {
   "project": "20261208-pt-number-hunt-13-find-5-b12",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-pt-number-hunt-13-find-5-b12/build/final.mp4",
   "size": 185365,
   "publish_at": "2027-01-11T11:00:00Z",
-  "uploadId": "0c80c9aa-25c1-4c56-b361-7e82d7cec84b"
+  "uploadId": "0c80c9aa-25c1-4c56-b361-7e82d7cec84b",
+  "postId": "955a9cef-ab16-4312-8e4d-24ff5ef57784",
+  "revision": "a0654f00-b71a929d-f1d62279",
+  "yt_pub": "2a4ac09c-76d1-4a55-9745-e78ab9290f5d",
+  "status": "published",
+  "youtube_id": "ebNTaY0d3L4"
  },
  {
   "project": "20261208-es-number-hunt-13-find-5-b12",
   "path": "/home/user/metac-bot-template/video_studio/projects/20261208-es-number-hunt-13-find-5-b12/build/final.mp4",
   "size": 193552,
   "publish_at": "2027-01-12T03:00:00Z",
-  "uploadId": "98ffcf0f-4fbe-4999-85c3-5e1c3e36a1e7"
+  "uploadId": "98ffcf0f-4fbe-4999-85c3-5e1c3e36a1e7",
+  "postId": "6531b5c8-02aa-4d7b-a72a-0ad7eda7aef8",
+  "revision": "249ef7e6-83050f13-965ca335",
+  "yt_pub": "2294c3f5-9e3c-42da-a9fe-e84cfc810816",
+  "status": "published",
+  "youtube_id": "KKQ9aWSiDZ0"
  },
  {
   "project": "20261208-vi-number-hunt-13-find-5-b12",
