@@ -1,0 +1,102 @@
+{
+  "assets": [
+    {
+      "id": "croc_salt_aerial",
+      "path": "assets/croc_salt_aerial.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/saltwater-crocodile-from-above-20432857/",
+      "creator": "Eclipse Chasers",
+      "attribution": "Video by Eclipse Chasers on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:44+00:00"
+    },
+    {
+      "id": "croc_face",
+      "path": "assets/croc_face.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/close-up-of-crocodile-face-in-murky-water-30852995/",
+      "creator": "György Lakatos",
+      "attribution": "Video by György Lakatos on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:44+00:00"
+    },
+    {
+      "id": "croc_salt2",
+      "path": "assets/croc_salt2.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/saltwater-crocodile-27064128/",
+      "creator": "Eclipse Chasers",
+      "attribution": "Video by Eclipse Chasers on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:44+00:00"
+    },
+    {
+      "id": "croc_nile",
+      "path": "assets/croc_nile.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/majestic-nile-crocodile-basking-on-riverbank-31702221/",
+      "creator": "MC G'Zay",
+      "attribution": "Video by MC G'Zay on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:45+00:00"
+    },
+    {
+      "id": "croc_bank",
+      "path": "assets/croc_bank.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/crocodiles-relaxing-by-the-water-edge-35356743/",
+      "creator": "Sanjay Sharma",
+      "attribution": "Video by Sanjay Sharma on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:45+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/AjbBQKIGea1dcIB3geul/1xSOo9JMVKzMuIsmkGII/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=8PbtH4WGJzApE2npbJM0er72A0c=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:40:40+00:00"
+    },
+    {
+      "id": "amb_river",
+      "path": "audio/amb_river.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/OWVYxK5Q5j1DWdz2jvvW/2ZMaIFj4AsvmyY0zm4oF/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=lupHtG9CTi-lV1s0zc3bHnrhcis=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:40:41+00:00"
+    }
+  ]
+}

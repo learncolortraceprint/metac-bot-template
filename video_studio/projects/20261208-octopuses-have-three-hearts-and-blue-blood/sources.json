@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "claim": "Octopuses (cephalopods) have three hearts",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian Ocean: 'three hearts to be exact'.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Two branchial hearts pump blood through the gills; the systemic heart pumps it to the rest of the body",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian Ocean.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Octopus blood is blue because it carries oxygen with copper-based hemocyanin rather than iron-based hemoglobin",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian Ocean.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "About two-thirds of an octopus's neurons are in its arms",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+          "title": "Octopuses keep surprising us - here are eight examples how",
+          "publisher": "Natural History Museum London",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Both: about two thirds in the arms.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Octopuses change colour using thousands of pigment-filled cells called chromatophores",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian Ocean: chromatophores, thousands of pigment-filled cells.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Octopuses eat with a sharp beak",
+      "sources": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "title": "Cephalopods: Octopus, Squid, Cuttlefish, and Nautilus",
+          "publisher": "Smithsonian Ocean",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Smithsonian Ocean: sharp beak chops prey.",
+      "at": "2026-12-08T03:38:01+00:00"
+    }
+  ]
+}

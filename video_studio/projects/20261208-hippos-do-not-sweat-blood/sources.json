@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "claim": "Hippo skin secretions are neither blood nor true sweat",
+      "sources": [
+        {
+          "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html",
+          "title": "Hippos beat the burn",
+          "publisher": "Nature News",
+          "accessed": "2026-12-08",
+          "primary": false
+        },
+        {
+          "url": "https://doi.org/10.1038/429363a",
+          "title": "Pigment chemistry: the red sweat of the hippopotamus (Saikawa et al. 2004)",
+          "publisher": "Nature",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Nature News: 'neither blood nor precisely sweat'.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "The secretion starts colourless and turns red within minutes, then brown",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/429363a",
+          "title": "Pigment chemistry: the red sweat of the hippopotamus (Saikawa et al. 2004)",
+          "publisher": "Nature",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html",
+          "title": "Hippos beat the burn",
+          "publisher": "Nature News",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Saikawa 2004 abstract.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "It contains a red pigment, hipposudoric acid, and an orange one, norhipposudoric acid",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/429363a",
+          "title": "Pigment chemistry: the red sweat of the hippopotamus (Saikawa et al. 2004)",
+          "publisher": "Nature",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html",
+          "title": "Hippos beat the burn",
+          "publisher": "Nature News",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Saikawa 2004; Nature News.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "The pigments act as a sunscreen by absorbing ultraviolet light, and also have antibiotic properties",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1038/429363a",
+          "title": "Pigment chemistry: the red sweat of the hippopotamus (Saikawa et al. 2004)",
+          "publisher": "Nature",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html",
+          "title": "Hippos beat the burn",
+          "publisher": "Nature News",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Nature News: sunscreen and antibiotic.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Hippos cannot swim or float; they push off the bottom or walk along the riverbed",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/hippo",
+          "title": "Hippo",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ species page.",
+      "at": "2026-12-08T03:38:01+00:00"
+    },
+    {
+      "claim": "Adult hippos can hold their breath for five minutes or longer",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/hippo",
+          "title": "Hippo",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ species page.",
+      "at": "2026-12-08T03:38:01+00:00"
+    }
+  ]
+}

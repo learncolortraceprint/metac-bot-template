@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-08T03:46:46+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by Entdecker Fuchs on Pexels",
+    "Video by JUN HO LEE on Pexels",
+    "Video by Tom Fisk on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.3 LUFS, peak -1.2 dBFS, 31.40s"
+    }
+  ]
+}

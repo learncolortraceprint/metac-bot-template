@@ -1,0 +1,102 @@
+{
+  "assets": [
+    {
+      "id": "octo_reef",
+      "path": "assets/octo_reef.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/intriguing-ocean-octopus-on-coral-reef-39027961/",
+      "creator": "JUN HO LEE",
+      "attribution": "Video by JUN HO LEE on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:46+00:00"
+    },
+    {
+      "id": "octo_aquarium",
+      "path": "assets/octo_aquarium.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/pulpa-aquarium-biarritz-17836505/",
+      "creator": "Entdecker Fuchs",
+      "attribution": "Video by Entdecker Fuchs on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:46+00:00"
+    },
+    {
+      "id": "octo_fisk",
+      "path": "assets/octo_fisk.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/video-of-an-octopus-underwater-1312397/",
+      "creator": "Tom Fisk",
+      "attribution": "Video by Tom Fisk on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:46+00:00"
+    },
+    {
+      "id": "octo_mesmer",
+      "path": "assets/octo_mesmer.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/mesmerizing-underwater-octopus-in-coral-reef-31634411/",
+      "creator": "JUN HO LEE",
+      "attribution": "Video by JUN HO LEE on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:47+00:00"
+    },
+    {
+      "id": "octo_camo",
+      "path": "assets/octo_camo.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/octopus-camouflages-in-coral-reef-31496835/",
+      "creator": "JUN HO LEE",
+      "attribution": "Video by JUN HO LEE on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:38:47+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/NSzgPJTXUdNgO8uWiHg3/J6vwcdnI9FwnHPcqX7bX/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=Ne5ndlMIc4hTBrrXnbyoyYIGeKA=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:40:41+00:00"
+    },
+    {
+      "id": "amb_reef",
+      "path": "audio/amb_reef.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/8fsQr4Fa5FbJcFpio7sO/o49ZHUAADLpioQO93cJl/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=O54MtGrUA-yg3W1zUpqHRrNC1-I=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:40:42+00:00"
+    }
+  ]
+}

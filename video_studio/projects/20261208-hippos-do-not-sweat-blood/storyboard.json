@@ -1,0 +1,93 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.8,
+      "narration": "Hippos don't sweat blood. But it's easy to see why people thought so.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_mouth",
+        "start": 6.0
+      },
+      "on_screen_text": "BLOOD\nSWEAT?"
+    },
+    {
+      "id": "s02",
+      "duration": 6.9,
+      "narration": "Their skin oozes a fluid that starts out clear, then turns red within minutes, and later brown.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_zambezi",
+        "start": 5.0,
+        "crop_x": 0.45
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 5.3,
+      "narration": "A 2004 study found two pigments in it: one red, one orange.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_zambezi",
+        "start": 20.0,
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 6.6,
+      "narration": "Together, they absorb ultraviolet light, like a natural sunscreen, and they also fight bacteria.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_slomo",
+        "start": 5.0,
+        "crop_x": 0.55
+      },
+      "on_screen_text": "NATURAL\nSUNSCREEN"
+    },
+    {
+      "id": "s05",
+      "duration": 5.4,
+      "narration": "And here's another surprise. Hippos can't swim. They can't even float.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_porpoise",
+        "start": 4.0,
+        "crop_x": 0.5
+      },
+      "on_screen_text": "CAN'T SWIM"
+    },
+    {
+      "id": "s06",
+      "duration": 3.1,
+      "narration": "They walk or push off along the riverbed,",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_land2water",
+        "start": 30.0
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 3.7,
+      "narration": "and an adult can hold its breath for five minutes or more.",
+      "visual": {
+        "kind": "stock",
+        "asset": "hippo_waterhole",
+        "start": 15.0
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_pool",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

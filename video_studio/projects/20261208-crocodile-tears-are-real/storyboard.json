@@ -1,0 +1,106 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.4,
+      "narration": "Crocodile tears are real. Scientists watched it happen.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_face",
+        "start": 0.0
+      },
+      "on_screen_text": "CROCODILE\nTEARS"
+    },
+    {
+      "id": "s02",
+      "duration": 5.1,
+      "narration": "For centuries, stories said crocodiles weep while eating their prey.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_nile",
+        "start": 0.0
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 3.6,
+      "narration": "In 2007, scientists put it to the test.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_bank",
+        "start": 0.0,
+        "label": "Illustrative: crocodiles, not the study animals"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 6.2,
+      "narration": "They filmed seven alligators and caimans, the crocodile's close relatives, eating on dry land.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_bank",
+        "start": 3.6,
+        "label": "Illustrative: crocodiles, not the study animals"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 4.4,
+      "narration": "Five of them teared up. Some eyes even frothed and bubbled.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_face",
+        "start": 4.5,
+        "zoom": 1.15,
+        "label": "Illustrative: crocodiles, not the study animals"
+      },
+      "on_screen_text": "5 OF 7"
+    },
+    {
+      "id": "s06",
+      "duration": 5.4,
+      "narration": "The researcher thinks the hissing and huffing they do while feeding may push the tears out.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_nile",
+        "start": 6.0,
+        "label": "Illustrative: crocodiles, not the study animals"
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 3.9,
+      "narration": "And that bite? A saltwater crocodile set the record:",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_salt2",
+        "start": 0.0,
+        "crop_x": 0.55
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 5.9,
+      "narration": "the strongest bite ever measured in any animal, about thirty-seven hundred pounds.",
+      "visual": {
+        "kind": "stock",
+        "asset": "croc_salt_aerial",
+        "start": 0.5,
+        "crop_x": 0.35
+      },
+      "on_screen_text": "3,700 LB"
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_river",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}
