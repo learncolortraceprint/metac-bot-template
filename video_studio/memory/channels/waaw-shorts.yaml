@@ -25,14 +25,14 @@ evidence:
   traffic: 95% Shorts feed; subscribers ~1.1 per 1K views (low)
 do:
   - 8 s (6 s search + 2 s reveal, no end card), one odd item, difficulty rising
-  - "Level N" numbering belongs to the main series (other session); digit puzzles use the localized "Number Hunt N" series (batch 6 = 1-2, batch 7 = 3-4)
+  - "Level N" numbering belongs to the main series (other session); digit puzzles use the localized "Number Hunt N" series (batch 6 = 1-2 ... batch 10 = 9-10)
   - end on the answer so the loop restarts the puzzle
   - ask a real question in the title ("Can you find...?")
   - publish the Spanish twin of every winner
 dont:
   - invented statistics in titles ("Only 1% can find..." is not measured: deceptive per standards)
   - long intros, narration, music
-  - Gumroad link (owner name); use the Etsy shop only
+  - Gumroad link (owner name); use the Etsy shop + Amazon publisher link only (see shop_links)
   - phonics, worksheets, mazes, shape quizzes, anything 17 s+
   - women, pigs, holiday/Santa content; Spot It emoji in FR/IT/HI (other session's series)
 tiktok:
@@ -42,3 +42,6 @@ tiktok:
   musicUsageConfirmed: true          # owner accepted TikTok Music Usage Confirmation 2026-12-07
 instagram:
   account_id: "29034009119625681"    # @waawshorts
+shop_links:   # end every description with both (owner approved 2026-12-08)
+  etsy: https://learncolortraceprint.etsy.com
+  amazon_kdp: https://www.amazon.com/s?i=stripbooks&rh=p_27%3ALearnColorTracePrint%2BPress   # publisher filter, own books only; the plain ?k= search shows competitors
