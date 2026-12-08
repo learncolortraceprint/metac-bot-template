@@ -164,7 +164,9 @@
   "upload": "ready",
   "postId": "87c496e5-0eaa-4033-b771-fbafe99a3f51",
   "revision": "1f30eb29-6e66ac61-74b41535",
-  "yt_pub": "239af95a-71b3-4593-b580-49e5ec102880"
+  "yt_pub": "239af95a-71b3-4593-b580-49e5ec102880",
+  "status": "published",
+  "youtube_id": "Fp0lplt7lfI"
  },
  {
   "project": "20261208-ar-number-hunt-12-find-2-b11",
@@ -175,7 +177,9 @@
   "upload": "ready",
   "postId": "eb52947c-1d48-4860-98c9-250e86042336",
   "revision": "33c7da15-6f1bc964-a5d6b9e7",
-  "yt_pub": "4198cbe4-05c3-4c07-8de0-24284e6164b5"
+  "yt_pub": "4198cbe4-05c3-4c07-8de0-24284e6164b5",
+  "status": "published",
+  "youtube_id": "7WGmLP8Ck4Q"
  },
  {
   "project": "20261208-fr-number-hunt-12-find-2-b11",
@@ -186,7 +190,9 @@
   "upload": "ready",
   "postId": "03cdbb71-bd43-4da4-b124-0de5710547c7",
   "revision": "831ddddf-ca7e832b-d740bb74",
-  "yt_pub": "bb2be48e-98fb-47d9-ba87-c0caa1839023"
+  "yt_pub": "bb2be48e-98fb-47d9-ba87-c0caa1839023",
+  "status": "published",
+  "youtube_id": "7v0R6a4shMg"
  },
  {
   "project": "20261208-id-number-hunt-12-find-2-b11",
@@ -197,6 +203,8 @@
   "upload": "ready",
   "postId": "05679646-0d5e-49f1-86cf-afeee64c722e",
   "revision": "2bdd75b6-74815522-8c844e0f",
-  "yt_pub": "0038add5-3796-4da3-bfa2-e7367b9d8e14"
+  "yt_pub": "0038add5-3796-4da3-bfa2-e7367b9d8e14",
+  "status": "published",
+  "youtube_id": "IxY2EHxlIEQ"
  }
 ]
