@@ -1,0 +1,113 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.5,
+      "narration": "Killer whales aren't whales. They're the biggest dolphins on Earth.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 6.0,
+        "crop_x": 0.8
+      },
+      "on_screen_text": "NOT A\nWHALE"
+    },
+    {
+      "id": "s02",
+      "duration": 2.8,
+      "narration": "And some of them hunt great white sharks.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 1.5,
+        "crop_x": 0.75
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 5.7,
+      "narration": "In 2022, a drone off South Africa filmed five orcas killing one.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 9.0,
+        "crop_x": 0.7,
+        "label": "Illustrative: wild orcas, Norway"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 2.8,
+      "narration": "They bit in just behind its front fins.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 3.5,
+        "crop_x": 0.8,
+        "zoom": 1.15,
+        "label": "Illustrative: wild orcas, Norway"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 3.5,
+      "narration": "Sharks killed like this are found with their livers missing.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 14.0,
+        "crop_x": 0.55,
+        "label": "Illustrative: wild orcas, Norway"
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 5.1,
+      "narration": "Afterwards, white sharks stayed away from the area for at least seven weeks.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 15.5,
+        "crop_x": 0.5,
+        "label": "Illustrative: wild orcas, Norway"
+      },
+      "on_screen_text": "7+ WEEKS"
+    },
+    {
+      "id": "s07",
+      "duration": 7.4,
+      "narration": "In 2023, one orca, called Starboard, killed a young white shark alone, in about two minutes.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 0.0,
+        "crop_x": 0.75,
+        "label": "Illustrative: wild orcas, Norway"
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 2.6,
+      "narration": "Even great whites have something to fear.",
+      "visual": {
+        "kind": "stock",
+        "asset": "orca_norway",
+        "start": 10.5,
+        "crop_x": 0.7,
+        "zoom": 1.2
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_underwater",
+      "start": 0,
+      "end": null,
+      "volume": 0.25
+    }
+  ]
+}

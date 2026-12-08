@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "id": "orca_norway",
+      "path": "assets/orca_norway.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/killer-whales-swimming-underwater-5607993/",
+      "creator": "Zlatin Georgiev",
+      "attribution": "Video by Zlatin Georgiev on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:18:33+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/MizF1U3jf7snyx1hsg4d/xxAoou4RmvWCzIaxVr16/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=vujTREzbiZ9pnFZLrZPGr4q5I6w=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:20:24+00:00"
+    },
+    {
+      "id": "amb_underwater",
+      "path": "audio/amb_underwater.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/nuXXRRx9ZFkjWcBsWS5V/MOPc1vmnQahM4LA74BYP/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=Dl8s2CYmkN7MTzy2MoX_-LeipWA=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:20:24+00:00"
+    }
+  ]
+}
