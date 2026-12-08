@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-08T19:30:02+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by Aniestla✨ ‎ on Pexels",
+    "Video by Brixiv on Pexels",
+    "Video by György Lakatos on Pexels",
+    "Video by Kirkwood Blvd (by @ShareAllen) on Pexels",
+    "Video by lemapuche breton on Pexels",
+    "Video by peri ✨ on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.4 LUFS, peak -1.0 dBFS, 30.70s"
+    }
+  ]
+}

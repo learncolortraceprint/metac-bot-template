@@ -1,0 +1,79 @@
+{
+  "claims": [
+    {
+      "claim": "Flamingo chicks hatch with white-grey downy feathers and straight bills",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "title": "Why Are Flamingos Pink? And Other Flamingo Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Flamingos get their pink colour from carotenoid pigments in algae and brine shrimp they eat",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "title": "Why Are Flamingos Pink? And Other Flamingo Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Carotenoids are the pigments that make carrots orange",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "title": "Why Are Flamingos Pink? And Other Flamingo Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "It takes several years for flamingos to acquire full pink colour",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "title": "Why Are Flamingos Pink? And Other Flamingo Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary: 'several years'.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Flamingos feed with their head upside down, filtering food from water",
+      "sources": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "title": "Why Are Flamingos Pink? And Other Flamingo Facts",
+          "publisher": "Smithsonian's National Zoo",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-08T19:29:56+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by Gabriele Brancati on Pexels",
+    "Video by Joolsmagools  ®️ on Pexels",
+    "Video by ROMAN ODINTSOV on Pexels",
+    "Video by Richard Lathrop on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.5 LUFS, peak -1.2 dBFS, 34.00s"
+    }
+  ]
+}
