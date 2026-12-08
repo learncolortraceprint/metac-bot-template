@@ -6,7 +6,7 @@ youtube_channel_id: UCOblTb4z4HcxaJbIs0Tj10g
 handle: "@apexexoticwild"
 stats_at_setup: {subscribers: 0, views: 3, videos: 2}
 stats_2026-12-07: {subscribers: 0, uploads: 3, note: "2 long (2:31, 4:00) + 1 Short; single-digit views"}
-channel_verified: false   # phone-verify in YouTube Studio; until then schedule uploads with allowDeferral
+channel_verified: true  # owner confirmed 2026-12-08
 niche: apex predators + strange/exotic animals (orca, honey badger, komodo dragon, shoebill, cassowary, sperm whale...)
 formats: [short, long]
 format_plan: >
