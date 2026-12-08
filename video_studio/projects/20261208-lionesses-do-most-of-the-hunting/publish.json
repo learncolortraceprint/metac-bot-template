@@ -28,5 +28,7 @@
   "vidiq_upload_id": "cfd28252-7e0f-4b73-a613-0d712cb8d282",
   "vidiq_thumbnail_image_id": "70e8c1f3-3a59-4d46-a7f5-14459e258a8f",
   "scheduled_public": "2026-12-26T15:00:00Z",
-  "status": "draft - awaiting owner publish yes"
+  "status": "uploaded to YouTube; private until scheduled_public",
+  "youtube_id": "FZZMBdjd02g",
+  "youtube_url": "https://www.youtube.com/watch?v=FZZMBdjd02g"
 }
