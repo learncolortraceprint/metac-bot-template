@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-08T04:07:27+00:00",
+  "video": "build/final.mp4",
+  "passed": true,
+  "ai_used": false,
+  "attributions": [
+    "Video by Connor kane on Pexels",
+    "Video by Magda Ehlers on Pexels",
+    "Video by Stephen (Why Steve) Jacobs on Pexels",
+    "Video by Steven HAuse on Pexels",
+    "Video by Vladimir Srajber on Pexels"
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "check": "technical",
+      "message": "loudness -14.4 LUFS, peak -1.1 dBFS, 37.00s"
+    }
+  ]
+}

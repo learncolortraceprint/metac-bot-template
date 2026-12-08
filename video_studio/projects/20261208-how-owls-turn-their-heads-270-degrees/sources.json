@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "claim": "Owls can rotate their heads by as much as 270 degrees in either direction",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/",
+          "title": "Solving the Mystery of Owls' Head-Turning Abilities",
+          "publisher": "Smithsonian Magazine",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "JHM release; Smithsonian mag.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "A 2013 Johns Hopkins team studied owls that had died of natural causes, using dye injections, CT scans and angiography",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury/",
+          "title": "How owls rotate their heads without injury",
+          "publisher": "Johns Hopkins University (Hub)",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "JHM release: snowy, barred, great horned owls; died of natural causes.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "They found four major adaptations that prevent injury from head rotation",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury/",
+          "title": "How owls rotate their heads without injury",
+          "publisher": "Johns Hopkins University (Hub)",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "JHM release: 'four major biological adaptations'.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Blood vessels at the base of the head, under the jaw, enlarge and pool blood like reservoirs as the head turns",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/",
+          "title": "Solving the Mystery of Owls' Head-Turning Abilities",
+          "publisher": "Smithsonian Magazine",
+          "accessed": "2026-12-08",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "JHM release + Smithsonian.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "The owl's vertebral artery enters the neck higher up than in other birds (12th vs 14th vertebra), leaving more slack",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "JHM release.",
+      "at": "2026-12-08T03:56:15+00:00"
+    },
+    {
+      "claim": "Small connections between the carotid and vertebral arteries let blood keep flowing to the brain if one route is blocked",
+      "sources": [
+        {
+          "url": "https://www.eurekalert.org/news-releases/469762",
+          "title": "Owl mystery unravelled: scientists explain how bird can rotate its head without cutting off blood supply to brain",
+          "publisher": "Johns Hopkins Medicine via EurekAlert!",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "JHM release: anastomoses allow uninterrupted blood flow.",
+      "at": "2026-12-08T03:56:15+00:00"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 5.8,
+      "narration": "An owl can turn its head up to 270 degrees, in either direction.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_turn",
+        "start": 0.6,
+        "crop_x": 0.58
+      },
+      "on_screen_text": "270\u00b0"
+    },
+    {
+      "id": "s02",
+      "duration": 3.0,
+      "narration": "So why doesn't it cut off the blood to its brain?",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_head",
+        "start": 0.0,
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 7.4,
+      "narration": "In 2013, a Johns Hopkins team studied owls that had died naturally, using dye and CT scans.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_eagle",
+        "start": 2.0
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 3.0,
+      "narration": "They found four special adaptations.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_burrowing",
+        "start": 2.0,
+        "crop_x": 0.5
+      },
+      "on_screen_text": "4 ADAPTATIONS"
+    },
+    {
+      "id": "s05",
+      "duration": 6.4,
+      "narration": "Blood vessels under the jaw swell into little reservoirs that keep blood flowing while the head turns.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_burrowing",
+        "start": 9.0,
+        "crop_x": 0.5,
+        "zoom": 1.15
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 5.8,
+      "narration": "The main neck artery enters higher up the spine than in other birds, leaving extra slack.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_eagle",
+        "start": 16.0
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 5.6,
+      "narration": "And tiny links between arteries keep blood moving even if one route gets pinched.",
+      "visual": {
+        "kind": "stock",
+        "asset": "owl_forest",
+        "start": 10.0,
+        "crop_x": 0.4
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_forest",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

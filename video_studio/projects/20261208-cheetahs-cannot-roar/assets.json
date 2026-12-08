@@ -1,0 +1,102 @@
+{
+  "assets": [
+    {
+      "id": "cheetah_plains",
+      "path": "assets/cheetah_plains.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/majestic-cheetah-in-african-plains-30333087/",
+      "creator": "Bharath Kumar Venkatesh",
+      "attribution": "Video by Bharath Kumar Venkatesh on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:51+00:00"
+    },
+    {
+      "id": "cheetah_savanna",
+      "path": "assets/cheetah_savanna.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/majestic-cheetahs-in-african-savanna-34833591/",
+      "creator": "Gabriele Brancati",
+      "attribution": "Video by Gabriele Brancati on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:52+00:00"
+    },
+    {
+      "id": "cheetah_relax",
+      "path": "assets/cheetah_relax.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/relaxing-cheetahs-in-a-natural-habitat-37122823/",
+      "creator": "Magda Ehlers",
+      "attribution": "Video by Magda Ehlers on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:53+00:00"
+    },
+    {
+      "id": "cheetah_stroll",
+      "path": "assets/cheetah_stroll.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/cheetah-strolling-in-african-savanna-39157028/",
+      "creator": "Magda Ehlers",
+      "attribution": "Video by Magda Ehlers on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:54+00:00"
+    },
+    {
+      "id": "cheetah_enclosure",
+      "path": "assets/cheetah_enclosure.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/cheetah-roaming-in-natural-enclosure-34656700/",
+      "creator": "Irina Fedotova",
+      "attribution": "Video by Irina Fedotova on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:56+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/wFhMp2aSzuNli19xhZdL/UqoctvEzzvlvxGV40NMp/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=kq0xnNY6z2CprMbKj95_zEwS9WE=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:58:31+00:00"
+    },
+    {
+      "id": "amb_savanna",
+      "path": "audio/amb_savanna.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/fWsNuhIG07SiRvwjIZOH/0mOuqASZKnD2zdJIvSup/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=6jYz92HFB0hN6saBXCfCR5sllek=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:58:31+00:00"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "assets": [
+    {
+      "id": "cham_forest",
+      "path": "assets/cham_forest.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/chameleon-blending-seamlessly-in-green-forest-34918005/",
+      "creator": "Magda Ehlers",
+      "attribution": "Video by Magda Ehlers on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:51+00:00"
+    },
+    {
+      "id": "cham_dwarf",
+      "path": "assets/cham_dwarf.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/green-chameleon-amidst-lush-foliage-34649798/",
+      "creator": "Ingrid Anderson",
+      "attribution": "Video by Ingrid Anderson on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:52+00:00"
+    },
+    {
+      "id": "cham_branch",
+      "path": "assets/cham_branch.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/chameleon-on-a-branch-5088506/",
+      "creator": "Samuel Gitahi",
+      "attribution": "Video by Samuel Gitahi on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:53+00:00"
+    },
+    {
+      "id": "cham_walk",
+      "path": "assets/cham_walk.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/chameleon-walking-on-a-plant-5092474/",
+      "creator": "Samuel Gitahi",
+      "attribution": "Video by Samuel Gitahi on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:55+00:00"
+    },
+    {
+      "id": "cham_wood",
+      "path": "assets/cham_wood.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/a-chameleon-resting-on-a-piece-of-wood-3191354/",
+      "creator": "Pressmaster",
+      "attribution": "Video by Pressmaster on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:56:56+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/ROktVnWc3ZQ4GAqm8tap/SHCyGuBM8w1JCqsyVaZY/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=C-uQE77qgq2PzfQxDavFZeSjYaQ=",
+      "creator": "ElevenLabs voice 'Magellan - Deep Documentary Narrator' (CJlEMfhTiz6ruIfdcWB8), eleven_v4",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:58:29+00:00"
+    },
+    {
+      "id": "amb_rainforest",
+      "path": "audio/amb_rainforest.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/esrMpaHyDNjiQnVxP8MB/0OozwwlLeaiGFQ14R8XP/content.mp3?Expires=1796709600&KeyName=assets-cdn-key-1&Signature=dbZvKGHsZ6NbYEJqQeam7E3DRkU=",
+      "creator": "ElevenLabs sound effects v3",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-08T03:58:30+00:00"
+    }
+  ]
+}
