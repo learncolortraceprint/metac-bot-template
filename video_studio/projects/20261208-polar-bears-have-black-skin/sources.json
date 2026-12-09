@@ -1,0 +1,136 @@
+{
+  "claims": [
+    {
+      "claim": "Polar bear skin is black",
+      "sources": [
+        {
+          "url": "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/",
+          "title": "Why do polar bears have white fur? And 10 other polar bear facts",
+          "publisher": "World Wildlife Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+          "title": "Animals 101: Polar Bears",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Both state black skin.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Polar bear fur has no white pigment",
+      "sources": [
+        {
+          "url": "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/",
+          "title": "Why do polar bears have white fur? And 10 other polar bear facts",
+          "publisher": "World Wildlife Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+          "title": "Animals 101: Polar Bears",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "WWF: no white pigment; NG: fur is transparent, not white.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Polar bear outer (guard) hairs are transparent and hollow",
+      "sources": [
+        {
+          "url": "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+          "title": "Animals 101: Polar Bears",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/",
+          "title": "Why do polar bears have white fur? And 10 other polar bear facts",
+          "publisher": "World Wildlife Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://bear.org/bear-facts/myth-polar-bears-are-solar/",
+          "title": "Myth: Polar Bears Are Solar",
+          "publisher": "North American Bear Center (cites Koon 1998, Applied Optics 37:3198)",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NG: hollow transparent guard hairs; WWF: hairs hollow; NABC: translucent with hollow centres.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "The fur looks white because air spaces in the hairs scatter light",
+      "sources": [
+        {
+          "url": "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+          "title": "Animals 101: Polar Bears",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/",
+          "title": "Why Do Polar Bears Have White Fur?",
+          "publisher": "Ocean Conservancy",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NG: air spaces scatter all visible wavelengths.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "The idea that polar bear hairs act as fibre-optic cables piping light to the skin was tested and is a myth",
+      "sources": [
+        {
+          "url": "https://bear.org/bear-facts/myth-polar-bears-are-solar/",
+          "title": "Myth: Polar Bears Are Solar",
+          "publisher": "North American Bear Center (cites Koon 1998, Applied Optics 37:3198)",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Koon 1998 measured <0.001% of red light travelling an inch down a hair. NG still repeats a looser 'sunlight reaches the skin' line; script only calls the fibre-optic idea a myth.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Polar bears have a double coat and a fat layer up to about 10 cm (2-4 inches)",
+      "sources": [
+        {
+          "url": "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts/",
+          "title": "Why do polar bears have white fur? And 10 other polar bear facts",
+          "publisher": "World Wildlife Fund",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/animals-101-polar-bears/",
+          "title": "Animals 101: Polar Bears",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "WWF: double-layered coat, thick fat; NG: two layers, 2-4 inch fat.",
+      "at": "2026-12-08T19:16:48+00:00"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "claim": "Lionesses do most of the hunting in a pride",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "title": "Lion",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/kicked-out-pride/",
+          "title": "Kicked Out of the Pride",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/lion",
+          "title": "Lion",
+          "publisher": "National Geographic Kids",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "All three.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Male lions hunt less than 10% of the time",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "title": "Lion",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ verbatim: 'they hunt less than 10% of the time'. Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Lionesses hunt cooperatively: smaller faster females chase prey toward the group, heavier females ambush it",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "title": "Lion",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/lion",
+          "title": "Lion",
+          "publisher": "National Geographic Kids",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "SDZ describes roles; NGK: teamwork to stalk, surround, kill.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Lions hunt mostly at night, especially dusk and dawn",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "title": "Lion",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Lionesses often need several tries for one kill",
+      "sources": [
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/lion",
+          "title": "Lion",
+          "publisher": "National Geographic Kids",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "NGK: 'usually score only one kill out of several tries'. NatGeo primary.",
+      "at": "2026-12-08T19:16:48+00:00"
+    },
+    {
+      "claim": "Males patrol and defend territory and guard cubs while lionesses hunt",
+      "sources": [
+        {
+          "url": "https://animals.sandiegozoo.org/animals/lion",
+          "title": "Lion",
+          "publisher": "San Diego Zoo Wildlife Alliance",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://kids.nationalgeographic.com/animals/mammals/facts/lion",
+          "title": "Lion",
+          "publisher": "National Geographic Kids",
+          "accessed": "2026-12-08",
+          "primary": true
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/kicked-out-pride/",
+          "title": "Kicked Out of the Pride",
+          "publisher": "National Geographic Education",
+          "accessed": "2026-12-08",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "All three on territory; SDZ on guarding cubs.",
+      "at": "2026-12-08T19:16:48+00:00"
+    }
+  ]
+}

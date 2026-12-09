@@ -1,0 +1,107 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 2.45,
+      "narration": "Polar bears aren't really white.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_swim2",
+        "start": 0.0,
+        "label": "Shown: polar bears in a zoo"
+      },
+      "on_screen_text": "NOT\nWHITE"
+    },
+    {
+      "id": "s02",
+      "duration": 2.85,
+      "narration": "Under all that fur, their skin is black.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_swim2",
+        "start": 3.0
+      },
+      "on_screen_text": "BLACK\nSKIN"
+    },
+    {
+      "id": "s03",
+      "duration": 2.9,
+      "narration": "And the fur itself has no white pigment.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_play",
+        "start": 60.0
+      },
+      "on_screen_text": "NO WHITE\nPIGMENT"
+    },
+    {
+      "id": "s04",
+      "duration": 2.9,
+      "narration": "Each outer hair is transparent and hollow.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_rest",
+        "start": 5.0,
+        "zoom": 1.6
+      },
+      "on_screen_text": "HOLLOW\nHAIRS"
+    },
+    {
+      "id": "s05",
+      "duration": 3.9,
+      "narration": "It only looks white because the air inside scatters light.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_cub",
+        "start": 10.0
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 5.3,
+      "narration": "You may have heard the hairs pipe sunlight down to the skin, like fibre-optic cables.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_pair",
+        "start": 10.0
+      },
+      "on_screen_text": "FIBRE\nOPTIC?"
+    },
+    {
+      "id": "s07",
+      "duration": 2.65,
+      "narration": "Scientists tested that. It's a myth.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_cub",
+        "start": 25.0,
+        "zoom": 1.5,
+        "crop_y": 0.6
+      },
+      "on_screen_text": "MYTH"
+    },
+    {
+      "id": "s08",
+      "duration": 7.45,
+      "narration": "What really keeps a polar bear warm is a double coat, and a layer of fat up to ten centimetres thick.",
+      "visual": {
+        "kind": "stock",
+        "asset": "pb_swim",
+        "start": 2.0
+      },
+      "on_screen_text": "FAT UP\nTO 10 CM"
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_arctic",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

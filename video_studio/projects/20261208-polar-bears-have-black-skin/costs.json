@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "tool": "vidiq",
+      "action": "find_broll+keyword_research share",
+      "credits": 8,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "score_title",
+      "credits": 5,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    },
+    {
+      "tool": "vidiq",
+      "action": "thumbnail attached to draft (free)",
+      "credits": 0,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "tts narration",
+      "credits": 441,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "sfx ambience",
+      "credits": 17,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    },
+    {
+      "tool": "firecrawl",
+      "action": "search+scrape share",
+      "credits": 3,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-08T19:30:11+00:00"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.45,
+      "narration": "In a lion pride, it's the lionesses that do most of the hunting.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_savanna",
+        "start": 2.0
+      },
+      "on_screen_text": "LIONESSES\nHUNT"
+    },
+    {
+      "id": "s02",
+      "duration": 3.6,
+      "narration": "Male lions hunt less than ten percent of the time.",
+      "visual": {
+        "kind": "stock",
+        "asset": "male_roar",
+        "start": 0.0
+      },
+      "on_screen_text": "MALES:\n<10%"
+    },
+    {
+      "id": "s03",
+      "duration": 2.4,
+      "narration": "Lionesses work as a team.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_cubs",
+        "start": 20.0
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 4.0,
+      "narration": "Smaller, faster females chase the prey toward the group.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_savanna",
+        "start": 20.0,
+        "label": "Illustrative: not an actual hunt"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 2.8,
+      "narration": "Then heavier lionesses ambush it.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_savanna",
+        "start": 38.0,
+        "label": "Illustrative: not an actual hunt"
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 4.2,
+      "narration": "They hunt mostly at night, especially around dusk and dawn.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_field",
+        "start": 10.0
+      },
+      "on_screen_text": "DUSK &\nDAWN"
+    },
+    {
+      "id": "s07",
+      "duration": 4.5,
+      "narration": "And they often fail. A kill can take several tries.",
+      "visual": {
+        "kind": "stock",
+        "asset": "li_tree",
+        "start": 3.0
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 2.0,
+      "narration": "So what do the males do?",
+      "visual": {
+        "kind": "stock",
+        "asset": "male_roar",
+        "start": 8.0
+      },
+      "on_screen_text": "THE\nMALES?"
+    },
+    {
+      "id": "s09",
+      "duration": 6.05,
+      "narration": "They patrol and defend the territory, and they guard the cubs while the lionesses hunt.",
+      "visual": {
+        "kind": "stock",
+        "asset": "male_lion",
+        "start": 20.0
+      }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_savanna",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

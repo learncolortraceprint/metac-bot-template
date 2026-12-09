@@ -1,0 +1,103 @@
+{
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 2.55,
+      "narration": "Flamingos aren't born pink.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_wild",
+        "start": 2.0
+      },
+      "on_screen_text": "NOT BORN\nPINK"
+    },
+    {
+      "id": "s02",
+      "duration": 4.4,
+      "narration": "Chicks hatch with fluffy, white-grey feathers and straight bills.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_white",
+        "start": 5.0,
+        "label": "Shown: adult flamingos"
+      },
+      "on_screen_text": "GREY\nCHICKS"
+    },
+    {
+      "id": "s03",
+      "duration": 2.1,
+      "narration": "The pink comes from their food.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_cyprus",
+        "start": 3.0
+      },
+      "on_screen_text": "FROM\nFOOD"
+    },
+    {
+      "id": "s04",
+      "duration": 5.1,
+      "narration": "Algae and tiny brine shrimp contain natural pigments called carotenoids.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_stand",
+        "start": 10.0
+      },
+      "on_screen_text": "CAROTENOIDS"
+    },
+    {
+      "id": "s05",
+      "duration": 2.7,
+      "narration": "The same kind that make carrots orange.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_wade",
+        "start": 0.0
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 4.4,
+      "narration": "As a flamingo digests them, those pigments turn its feathers pink.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_wild",
+        "start": 10.0
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 3.1,
+      "narration": "It takes several years to reach full colour.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_sunset",
+        "start": 0.0
+      },
+      "on_screen_text": "SEVERAL\nYEARS"
+    },
+    {
+      "id": "s08",
+      "duration": 6.35,
+      "narration": "And to eat, a flamingo turns its head upside down, and filters food out of the water.",
+      "visual": {
+        "kind": "stock",
+        "asset": "fl_cyprus",
+        "start": 8.0
+      },
+      "on_screen_text": "UPSIDE-DOWN\nFEEDING"
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.15
+  },
+  "ambience": [
+    {
+      "asset": "amb_lagoon",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
+    }
+  ]
+}

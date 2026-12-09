@@ -6,7 +6,7 @@ youtube_channel_id: UCOblTb4z4HcxaJbIs0Tj10g
 handle: "@apexexoticwild"
 stats_at_setup: {subscribers: 0, views: 3, videos: 2}
 stats_2026-12-07: {subscribers: 0, uploads: 3, note: "2 long (2:31, 4:00) + 1 Short; single-digit views"}
-channel_verified: false   # phone-verify in YouTube Studio; until then schedule uploads with allowDeferral
+channel_verified: true  # owner confirmed 2026-12-08
 niche: apex predators + strange/exotic animals (orca, honey badger, komodo dragon, shoebill, cassowary, sperm whale...)
 formats: [short, long]
 format_plan: >
@@ -29,5 +29,5 @@ sound: ambience of the animal's habitat + subtle foley; NO music
 hooks_that_fit: ["Why you shouldn't ... (myth vs fact)", "Why is X so dangerous?", "This animal ... (one surprising verified fact)"]
 do: [cite species facts from primary sources, name the species and region accurately, correct a popular myth with evidence]
 dont: [show a different species as if it were the subject, exaggerate danger, gore, invented "vs" fight outcomes presented as fact]
-cadence: one Short every 2 days at 15:00 UTC, scheduled via vidIQ with allowDeferral (queue as of 2026-12-08 runs to Dec 22)
+cadence: one Short every 2 days at 15:00 UTC, scheduled via vidIQ with allowDeferral (queue as of 2026-12-08 runs to Dec 28)
 budget_note: vidIQ credits are shared with WaaW (2,198 left on 2026-12-08, reset 2027-01-07); keep Apex near 300/cycle without asking
