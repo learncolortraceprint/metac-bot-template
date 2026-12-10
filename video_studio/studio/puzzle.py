@@ -55,6 +55,7 @@ class PuzzleSpec:
     fmt: str = "short"             # "short" (1080x1920) or "long" (1920x1080)
     end_card: list[str] = field(default_factory=list)   # lines shown after the reveal, e.g. ["Level 30 tomorrow", "🔔 Subscribe"]
     end_seconds: float = 1.2
+    ink: str = "#222222"          # colour of letter/digit symbols (emoji keep their own colours)
 
     @property
     def seconds(self) -> float:
@@ -154,7 +155,7 @@ def render_frames(spec: PuzzleSpec):
     gx = (W - cell * spec.cols) // 2
     gy = top + ((bottom - top) - cell * spec.rows) // 2
     pad = int(cell * 0.12)
-    crowd_t, odd_t = _glyph(spec.crowd, cell - 2 * pad), _glyph(spec.odd, cell - 2 * pad)
+    crowd_t, odd_t = _glyph(spec.crowd, cell - 2 * pad, spec.ink), _glyph(spec.odd, cell - 2 * pad, spec.ink)
 
     base = Image.new("RGB", (W, H), spec.bg)
     _rich_text(base, spec.title, L["title_y"], L["title_px"], spec.lang)

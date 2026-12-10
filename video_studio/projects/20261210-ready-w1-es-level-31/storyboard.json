@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 8.0,
+      "narration": "",
+      "on_screen_text": "Nivel 31: Encuentra la e",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

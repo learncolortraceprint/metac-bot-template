@@ -1,0 +1,12 @@
+topic: ready w1 es level 34
+channel: waaw-shorts
+format: short
+created_at: '2026-12-10T00:09:40+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: V
+  crowd: U
+  seed: 9112
+updated_at: '2026-12-10T00:10:11+00:00'

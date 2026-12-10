@@ -1,0 +1,12 @@
+topic: ready w1 en level 122
+channel: waaw-shorts
+format: short
+created_at: '2026-12-10T00:09:12+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '9'
+  crowd: g
+  seed: 9102
+updated_at: '2026-12-10T00:10:05+00:00'

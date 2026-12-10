@@ -1,3 +1,10 @@
+# OWNER RULE 2026-12-09 (binding, overrides older publishing notes below):
+#   This studio does NOT upload, schedule or edit anything on YouTube any more. Make only EN/ES/PT Shorts,
+#   ~20 a week, mostly 8 s Level (look-alike letters/digits) and Spot It (emoji) puzzles, each truly different
+#   (own pair, colours, grid, answer position; no translated copies). Deliver each as NAME.mp4 + NAME.txt
+#   (title, tags, description) to Google Drive folder WaaW_Ready (id 1ME65HHypAIMW22K9sXdAGtTz02vEBrIt).
+#   Script: batches/waaw_ready_w1.py (week 1). Numbering after w1: EN Level 126+, EN Spot It 26+,
+#   ES Nivel 37+, PT Nível 67+ (check the channel for higher numbers first).
 # Updated 2026-12-06 from vidIQ channel audit (period 2026-11-04..12-03) + channel_videos.
 name: WaaW Shorts
 slug: waaw-shorts

@@ -1,0 +1,12 @@
+topic: ready w1 es level 32
+channel: waaw-shorts
+format: short
+created_at: '2026-12-10T00:09:34+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: t
+  crowd: f
+  seed: 9110
+updated_at: '2026-12-10T00:10:10+00:00'
