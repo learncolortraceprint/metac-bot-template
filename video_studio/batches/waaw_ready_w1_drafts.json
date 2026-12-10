@@ -4,139 +4,259 @@
   "project": "20261210-ready-w1-en-level-121",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_Level-121.mp4",
   "size": 127801,
-  "publish_at": "2026-12-11T01:00:00Z"
+  "publish_at": "2026-12-11T01:00:00Z",
+  "uploadId": "58626df6-e4eb-4ea6-8e10-1d3624cba130",
+  "postId": "28119d5d-90b3-4ec1-ad5b-0244e972d2e4",
+  "revision": "78b5b9c6-cac4b064-fb59985b",
+  "yt_pub": "a2618b84-be8b-45c3-9264-1d9ed717d1db",
+  "status": "done",
+  "youtube_id": "4HjD-o_HnXU"
  },
  {
   "name": "ES_Nivel-31",
   "project": "20261210-ready-w1-es-level-31",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_Nivel-31.mp4",
   "size": 200492,
-  "publish_at": "2026-12-11T13:00:00Z"
+  "publish_at": "2026-12-11T13:00:00Z",
+  "uploadId": "8477fbec-14c7-4e54-9cbf-00dd1efef3dd",
+  "postId": "ef807abb-992e-41b0-bde7-5ed6227cfb7b",
+  "revision": "38a5e604-9b990489-d1f09e93",
+  "yt_pub": "7393ff99-4009-41d0-b0ee-7eabdfd75910",
+  "status": "done",
+  "youtube_id": "wciwcwv3E9I"
  },
  {
   "name": "PT_Nivel-61",
   "project": "20261210-ready-w1-pt-level-61",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_Nivel-61.mp4",
   "size": 152851,
-  "publish_at": "2026-12-11T21:00:00Z"
+  "publish_at": "2026-12-11T21:00:00Z",
+  "uploadId": "89597341-eb2c-4e45-8082-7fb8712c5c9e",
+  "postId": "f7af9fa1-f1ac-4be5-b4ad-989a333f6138",
+  "revision": "22b7d3b6-4c8c1496-f1f4fbb1",
+  "yt_pub": "61cae630-d390-41b6-81e3-d046ee4a7044",
+  "status": "done",
+  "youtube_id": "flYWqJdB0T4"
  },
  {
   "name": "EN_SpotIt-23",
   "project": "20261210-ready-w1-en-spot-23",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_SpotIt-23.mp4",
   "size": 280698,
-  "publish_at": "2026-12-12T01:00:00Z"
+  "publish_at": "2026-12-12T01:00:00Z",
+  "uploadId": "cbb1a542-2fe8-42d6-97f4-6aec507570d8",
+  "postId": "ca418eb1-4746-4b82-ace6-1f2aff2c9f16",
+  "revision": "596a11fd-82837597-dec9ab94",
+  "yt_pub": "0b403b6e-6b46-43ee-9ca7-6bf1a9536aa9",
+  "status": "done",
+  "youtube_id": "ei1druUm_yM"
  },
  {
   "name": "ES_Nivel-32",
   "project": "20261210-ready-w1-es-level-32",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_Nivel-32.mp4",
   "size": 125113,
-  "publish_at": "2026-12-12T13:00:00Z"
+  "publish_at": "2026-12-12T13:00:00Z",
+  "uploadId": "58397c06-a9d9-483e-9856-79426185b449",
+  "postId": "bf6a6d13-80c1-4e10-bd64-5c92141583a8",
+  "revision": "3e62999d-52234d61-a9f5304d",
+  "yt_pub": "d5d02a57-446f-40d6-92fa-dc838b6d2ad0",
+  "status": "done",
+  "youtube_id": "jb7RYkqeQJE"
  },
  {
   "name": "PT_Nivel-62",
   "project": "20261210-ready-w1-pt-level-62",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_Nivel-62.mp4",
   "size": 116503,
-  "publish_at": "2026-12-12T21:00:00Z"
+  "publish_at": "2026-12-12T21:00:00Z",
+  "uploadId": "9d1752c0-ef69-451b-8d1e-a42af0c8e234",
+  "postId": "8ed03fae-21a2-4ef7-9baf-597e1132705c",
+  "revision": "18bce9e1-3fe29668-994d9a34",
+  "yt_pub": "cc3c1915-aca4-4619-a552-7c161f0bf0de",
+  "status": "done",
+  "youtube_id": "bqZ_mlRAKE8"
  },
  {
   "name": "EN_Level-122",
   "project": "20261210-ready-w1-en-level-122",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_Level-122.mp4",
   "size": 175670,
-  "publish_at": "2026-12-13T01:00:00Z"
+  "publish_at": "2026-12-13T01:00:00Z",
+  "uploadId": "66c1eeb4-5ffc-4e4f-ba9d-3d336f34d7a8",
+  "postId": "f27ed9a3-4f19-430f-a0c0-7b82e16aa027",
+  "revision": "668a1b94-b6541d5f-fb61dbfa",
+  "yt_pub": "21f8df6e-9175-49c8-9456-6ee91fd4be37",
+  "status": "done",
+  "youtube_id": "Z_NjIMVFCB0"
  },
  {
   "name": "ES_SpotIt-35",
   "project": "20261210-ready-w1-es-spot-35",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_SpotIt-35.mp4",
   "size": 311148,
-  "publish_at": "2026-12-13T13:00:00Z"
+  "publish_at": "2026-12-13T13:00:00Z",
+  "uploadId": "389e3958-6fff-403e-93e5-6f6d0209ee4a",
+  "postId": "ef408b2d-5496-4a11-aed6-2cf1af563113",
+  "revision": "1695deff-1b118e92-9b73be2a",
+  "yt_pub": "133aec8a-f1cb-4377-8c5c-5e326c51ad34",
+  "status": "done",
+  "youtube_id": "DMd2hhgpdWE"
  },
  {
   "name": "PT_SpotIt-65",
   "project": "20261210-ready-w1-pt-spot-65",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_SpotIt-65.mp4",
   "size": 226561,
-  "publish_at": "2026-12-13T21:00:00Z"
+  "publish_at": "2026-12-13T21:00:00Z",
+  "uploadId": "3d7f9be1-5542-4312-abb9-35334f4d4d08",
+  "postId": "1011ef1f-e18e-4379-a764-e7c6c8aeb60d",
+  "revision": "43cd23da-e0e82a25-e80544cf",
+  "yt_pub": "8307504f-91a7-4ec0-9628-3a94312f4bf8",
+  "status": "done",
+  "youtube_id": "OApnppeohZo"
  },
  {
   "name": "EN_Level-123",
   "project": "20261210-ready-w1-en-level-123",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_Level-123.mp4",
   "size": 160963,
-  "publish_at": "2026-12-14T01:00:00Z"
+  "publish_at": "2026-12-14T01:00:00Z",
+  "uploadId": "cf3af565-20a3-4359-9e6b-5abc7dbb0fdc",
+  "postId": "d8ed2840-dd50-4c56-aec6-d5db075e5e50",
+  "revision": "b368458e-d12d2aa8-da586457",
+  "yt_pub": "c687d0bf-cd97-47da-a188-c3055f318e40",
+  "status": "done",
+  "youtube_id": "Y4dMX11MPHk"
  },
  {
   "name": "ES_Nivel-33",
   "project": "20261210-ready-w1-es-level-33",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_Nivel-33.mp4",
   "size": 155411,
-  "publish_at": "2026-12-14T13:00:00Z"
+  "publish_at": "2026-12-14T13:00:00Z",
+  "uploadId": "455b34ba-66b6-481f-a136-8cdac79b5ee7",
+  "postId": "c69b06dd-ec09-4e4e-aa98-5f087ef5f617",
+  "revision": "46441d24-5ed3c4d3-e250678a",
+  "yt_pub": "73f34fae-b52e-4949-866c-a55155eaf181",
+  "status": "done",
+  "youtube_id": "oqYEQy-WVLk"
  },
  {
   "name": "PT_Nivel-63",
   "project": "20261210-ready-w1-pt-level-63",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_Nivel-63.mp4",
   "size": 115697,
-  "publish_at": "2026-12-14T21:00:00Z"
+  "publish_at": "2026-12-14T21:00:00Z",
+  "uploadId": "3f043964-f757-4bcc-a269-40d7484a0af4",
+  "postId": "c9d3b970-7b63-44a0-8dd6-58efe43ef911",
+  "revision": "1d37e417-78e35389-fd14cca0",
+  "yt_pub": "73bcf54c-85ae-44ee-be18-9c7fad427582",
+  "status": "done",
+  "youtube_id": "jIaudkmU9rU"
  },
  {
   "name": "EN_SpotIt-24",
   "project": "20261210-ready-w1-en-spot-24",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_SpotIt-24.mp4",
   "size": 229211,
-  "publish_at": "2026-12-15T01:00:00Z"
+  "publish_at": "2026-12-15T01:00:00Z",
+  "uploadId": "65257811-4e65-4945-88e0-f0cd0d98105b",
+  "postId": "e32c7b63-0d00-4b8f-a893-6dba31133480",
+  "revision": "03bc5c1a-7b0ea318-8e5df3ab",
+  "yt_pub": "ac21c55b-dab7-43ae-8d62-0a2043530bfa",
+  "status": "done",
+  "youtube_id": "2IGnrgn6vIM"
  },
  {
   "name": "ES_Nivel-34",
   "project": "20261210-ready-w1-es-level-34",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_Nivel-34.mp4",
   "size": 147308,
-  "publish_at": "2026-12-15T13:00:00Z"
+  "publish_at": "2026-12-15T13:00:00Z",
+  "uploadId": "b974f213-3141-4906-b39a-d1d3bfb35d75",
+  "postId": "a1dfbd61-a2da-4673-84b7-251a4bfc0ae6",
+  "revision": "31251b7f-bab7b007-ff26c08e",
+  "yt_pub": "ed116438-ce24-4db1-a3c1-5d33f6034636",
+  "status": "done",
+  "youtube_id": "2BRdsKRgyy4"
  },
  {
   "name": "PT_Nivel-64",
   "project": "20261210-ready-w1-pt-level-64",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_Nivel-64.mp4",
   "size": 195425,
-  "publish_at": "2026-12-15T21:00:00Z"
+  "publish_at": "2026-12-15T21:00:00Z",
+  "uploadId": "cb4be9b3-149b-4fe4-ba19-6fbabcd38354",
+  "postId": "a7128f63-45b7-4aae-a7d6-d1f4e826ea6a",
+  "revision": "c30e19d6-c41288ce-cef90767",
+  "yt_pub": "dcc41840-a691-4504-a8f5-83f8fc398531",
+  "status": "done",
+  "youtube_id": "PEPDC802D-0"
  },
  {
   "name": "EN_Level-124",
   "project": "20261210-ready-w1-en-level-124",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_Level-124.mp4",
   "size": 110371,
-  "publish_at": "2026-12-16T01:00:00Z"
+  "publish_at": "2026-12-16T01:00:00Z",
+  "uploadId": "51a200c7-e3fe-4274-b831-f4a0cfe94185",
+  "postId": "4bc46999-ac2a-4655-a939-1f73298b242c",
+  "revision": "4c5b005d-79e67c7e-a05f8ea1",
+  "yt_pub": "b173e3ac-0fbe-4330-9bcf-ad66c69adac0",
+  "status": "done",
+  "youtube_id": "LdgtjuGdIbo"
  },
  {
   "name": "ES_SpotIt-36",
   "project": "20261210-ready-w1-es-spot-36",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/ES_SpotIt-36.mp4",
   "size": 225260,
-  "publish_at": "2026-12-16T13:00:00Z"
+  "publish_at": "2026-12-16T13:00:00Z",
+  "uploadId": "aa78237c-bc06-4d56-ae08-f565e297b522",
+  "postId": "8a58cb31-63f3-474a-85aa-2bfb7c540b28",
+  "revision": "17aec0ad-833111a7-c68da122",
+  "yt_pub": "1cbbb512-ee40-456d-9f3d-417a3c815016",
+  "status": "done",
+  "youtube_id": "9rXnRm3OLbo"
  },
  {
   "name": "PT_SpotIt-66",
   "project": "20261210-ready-w1-pt-spot-66",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/PT_SpotIt-66.mp4",
   "size": 291342,
-  "publish_at": "2026-12-16T21:00:00Z"
+  "publish_at": "2026-12-16T21:00:00Z",
+  "uploadId": "315f92ed-3d3c-45d8-bf95-3011b1a637ea",
+  "postId": "5525c374-f886-472f-9ac9-f10460614bfd",
+  "revision": "018da936-6f599037-98b31f53",
+  "yt_pub": "8018cd1f-e222-468c-86a8-427f7bfb5a68",
+  "status": "done",
+  "youtube_id": "dmCqY03ZpeQ"
  },
  {
   "name": "EN_Level-125",
   "project": "20261210-ready-w1-en-level-125",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_Level-125.mp4",
   "size": 195305,
-  "publish_at": "2026-12-17T01:00:00Z"
+  "publish_at": "2026-12-17T01:00:00Z",
+  "uploadId": "936cd698-5031-472e-8e97-216f7bbd0efb",
+  "postId": "6ea0ce2e-755e-4c0a-9314-57caa496c493",
+  "revision": "7ea5f1b8-81d2ef4f-9c861e6c",
+  "yt_pub": "f057b9b3-4155-47df-ba2e-769917e561c0",
+  "status": "done",
+  "youtube_id": "1t1iBvee6cw"
  },
  {
   "name": "EN_SpotIt-25",
   "project": "20261210-ready-w1-en-spot-25",
   "path": "/home/user/metac-bot-template/video_studio/ready/w1/EN_SpotIt-25.mp4",
   "size": 264620,
-  "publish_at": "2026-12-17T13:00:00Z"
+  "publish_at": "2026-12-17T13:00:00Z",
+  "uploadId": "65056594-c2cd-439c-be8c-8f942e5f1327",
+  "postId": "b781cb50-5b41-4fc7-9dcc-9a1d807f280b",
+  "revision": "8b7a8fac-dcba27c5-e60b0d58",
+  "yt_pub": "c0e73e77-df32-4bac-aebd-00bcda2eb0f8",
+  "status": "done",
+  "youtube_id": "vCxLWjdGHTI"
  }
 ]
