@@ -34,3 +34,22 @@
 | rising: "why so dangerous" | 601K | 69 | +224% |
 | rising: "why do animals" | 400K | 62 | +158% |
 Top markets are mostly VN, PK, IN, US.
+
+## Review 2026-12-10 (48h)
+
+| Video | Length | Hook type | Views | Avg view % | Engagement |
+|---|---|---|---|---|---|
+| This Cat Hunts Bears (LHHkQoti7sM) | 25 s | predator vs predator | 1,494 | 106% | 2.9% (2 subs) |
+| Komodo: Venom, Not Bacteria (c85hTJ_3hYQ) | 46 s | myth-bust | 1,456 (stalled after ~6 h) | n/a yet | 2.2% |
+| Sperm whales sleep upright (C4_roJ7TUno) | 39 s | calm fact | 546 | 52% | 2.2% |
+| Tiger long-form (34aQ8M0hyn4) | 4 min | documentary | 16 | 14% | - |
+| Orca vs great white (3wTsmVRu7hk) | 35 s | predator vs predator | live 15:00Z Dec 10, no data | - | - |
+
+Takeaways (tentative, small sample): predator-vs-predator hooks and shorter cuts hold viewers best; stay Shorts-first.
+
+### Batch 5 direction (after the Jan 7 vidIQ reset, or sooner if the owner approves going over budget)
+Favour "X hunts Y" / predator-vs-predator angles at 25-32 s, each needing a stock-footage check first:
+- Jaguars kill caimans (bite through the skull)
+- Harpy eagles hunt monkeys and sloths
+- Leopard seals hunt penguins
+- Crocodiles vs big cats at river crossings (only if verified, non-gory footage exists)

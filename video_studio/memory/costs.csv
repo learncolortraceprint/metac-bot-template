@@ -14,3 +14,4 @@ date,project,channel,format,seconds,vidiq_credits,elevenlabs_credits,firecrawl_c
 2026-12-08,20261208-polar-bears-have-black-skin,apex-exotic,short,30.4,13.0,458.0,3,0,"stock-first, real footage; awaiting owner approval"
 2026-12-08,20261208-lionesses-do-most-of-the-hunting,apex-exotic,short,34.0,13.0,474.0,3,0,"stock-first, real footage; awaiting owner approval"
 2026-12-08,20261208-flamingos-are-not-born-pink,apex-exotic,short,30.7,13.0,453.0,3,0,"stock-first, real footage; awaiting owner approval"
+2026-12-10,apex-review-48h,apex-exotic,short,0,25.0,0,0,0.0,"48h stats review: channel_analytics + 2x video_stats + get_videos_by_ids"
