@@ -7,6 +7,30 @@
       "usd": 0,
       "note": "",
       "at": "2026-12-12T22:50:23+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "seedance-v2.5 AI caiman clip s04 (owner approved 2026-12-12)",
+      "credits": 5255,
+      "usd": 0.867,
+      "note": "",
+      "at": "2026-12-12T23:00:44+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "seedance-v2.5 AI caiman clip s05 (owner approved 2026-12-12)",
+      "credits": 5255,
+      "usd": 0.867,
+      "note": "",
+      "at": "2026-12-12T23:00:44+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "narration eleven_v4 Magellan, 33.0 s",
+      "credits": 230,
+      "usd": 0.038,
+      "note": "",
+      "at": "2026-12-12T23:00:44+00:00"
     }
   ]
 }
