@@ -1,3 +1,88 @@
 {
-  "scenes": []
+  "scenes": [
+    {
+      "id": "s01",
+      "duration": 4.0,
+      "narration": "Most big cats kill with a bite to the throat. Jaguars go for the skull.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_rest_a"
+      },
+      "on_screen_text": "SKULL\nBITER"
+    },
+    {
+      "id": "s02",
+      "duration": 2.6,
+      "narration": "Pound for pound, no big cat bites harder.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_rest_b",
+        "zoom": 1.15
+      }
+    },
+    {
+      "id": "s03",
+      "duration": 3.8,
+      "narration": "And jaguars love the water. They swim into rivers after caimans.",
+      "visual": {
+        "kind": "stock",
+        "asset": "river_aerial",
+        "label": "Illustrative: river habitat"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 2.4,
+      "narration": "Thick-skinned cousins of crocodiles.",
+      "visual": {
+        "kind": "ai",
+        "asset": "caiman_ai_a",
+        "label": "AI visualisation",
+        "fallback_stock": "river_aerial"
+      }
+    },
+    {
+      "id": "s05",
+      "duration": 4.0,
+      "narration": "A caiman has no clear neck, so the jaguar bites straight into its head.",
+      "visual": {
+        "kind": "ai",
+        "asset": "caiman_ai_b",
+        "label": "AI visualisation",
+        "fallback_stock": "jaguar_sleep"
+      }
+    },
+    {
+      "id": "s06",
+      "duration": 3.8,
+      "narration": "In one Pantanal study, caimans made up a quarter of jaguar kills.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_sleep",
+        "crop_x": 0.5
+      },
+      "on_screen_text": "1 IN 4\nKILLS"
+    },
+    {
+      "id": "s07",
+      "duration": 3.0,
+      "narration": "In the wet season, they were the number one prey.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_rest_a",
+        "start": 3.0
+      }
+    },
+    {
+      "id": "s08",
+      "duration": 3.4,
+      "narration": "This is the cat that hunts crocodile cousins, headfirst.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_rest_b",
+        "start": 2.0,
+        "zoom": 1.25
+      }
+    }
+  ]
 }

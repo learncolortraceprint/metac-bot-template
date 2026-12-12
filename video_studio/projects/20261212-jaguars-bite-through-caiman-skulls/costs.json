@@ -1,3 +1,12 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "tool": "vidiq",
+      "action": "find_broll x4 (jaguar caiman, harpy eagle, leopard seal, caiman river)",
+      "credits": 4,
+      "usd": 0,
+      "note": "",
+      "at": "2026-12-12T22:50:23+00:00"
+    }
+  ]
 }
