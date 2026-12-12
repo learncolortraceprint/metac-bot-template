@@ -1,0 +1,166 @@
+{
+  "claims": [
+    {
+      "claim": "Most big cats kill with a throat/neck-underside bite; jaguars often bite through the skull or back of the neck",
+      "sources": [
+        {
+          "url": "https://www.worldwildlife.org/our-work/wildlife/wildlife-cafe/this-cat-bites-through-skulls-jaguar-facts-answered-by-a-wildlife-expert/",
+          "title": "This cat bites through skulls: jaguar facts answered by a wildlife expert",
+          "publisher": "WWF",
+          "accessed": "2026-12-12",
+          "primary": false
+        },
+        {
+          "url": "https://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle",
+          "title": "For jaguars, armored prey is no obstacle",
+          "publisher": "Science News",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "WWF: 'While many big cats go for the throat, jaguars often bite straight through the skull'. Science News: other big cats bite the underside of the neck and suffocate prey.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "Relative to body size, the jaguar has the strongest bite of any big cat",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1564077",
+          "title": "Bite club: comparative bite force in big biting mammals (Wroe et al. 2005)",
+          "publisher": "Proc. R. Soc. B",
+          "accessed": "2026-12-12",
+          "primary": true
+        },
+        {
+          "url": "https://www.worldwildlife.org/our-work/wildlife/wildlife-cafe/this-cat-bites-through-skulls-jaguar-facts-answered-by-a-wildlife-expert/",
+          "title": "This cat bites through skulls: jaguar facts answered by a wildlife expert",
+          "publisher": "WWF",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Wroe 2005 BFQ: jaguar 137 > tiger 127, lion 112 (dry-skull method; tied with clouded leopard, not a big cat in Panthera). WWF: strongest bite of any cat relative to size. Script says 'big cat' and 'pound for pound'.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "Caimans are crocodilians, relatives of crocodiles and alligators (family Alligatoridae)",
+      "sources": [
+        {
+          "url": "https://www.gbif.org/species/5220210",
+          "title": "Caiman yacare (Daudin, 1801)",
+          "publisher": "GBIF",
+          "accessed": "2026-12-12",
+          "primary": true
+        },
+        {
+          "url": "https://www.animaldiversity.org/accounts/Caiman_yacare/",
+          "title": "Caiman yacare",
+          "publisher": "Animal Diversity Web, University of Michigan",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "GBIF taxonomy: Crocodylia > Alligatoridae.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "Caimans have thick, tough hides",
+      "sources": [
+        {
+          "url": "https://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle",
+          "title": "For jaguars, armored prey is no obstacle",
+          "publisher": "Science News",
+          "accessed": "2026-12-12",
+          "primary": false
+        },
+        {
+          "url": "https://www.worldwildlife.org/our-work/wildlife/wildlife-cafe/this-cat-bites-through-skulls-jaguar-facts-answered-by-a-wildlife-expert/",
+          "title": "This cat bites through skulls: jaguar facts answered by a wildlife expert",
+          "publisher": "WWF",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "Science News: 'thick hides of caimans'; WWF: bite pierces 'crocodile hide'.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "Jaguars are strong swimmers and hunt caimans in rivers",
+      "sources": [
+        {
+          "url": "https://www.worldwildlife.org/our-work/wildlife/wildlife-cafe/this-cat-bites-through-skulls-jaguar-facts-answered-by-a-wildlife-expert/",
+          "title": "This cat bites through skulls: jaguar facts answered by a wildlife expert",
+          "publisher": "WWF",
+          "accessed": "2026-12-12",
+          "primary": false
+        },
+        {
+          "url": "https://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle",
+          "title": "For jaguars, armored prey is no obstacle",
+          "publisher": "Science News",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "WWF: excellent swimmers, hunt caimans in rivers. Science News: jaguar dives into river to catch caiman.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "A caiman has no clear neck, so a jaguar bites into its head/skull",
+      "sources": [
+        {
+          "url": "https://www.nationalgeographic.com/animals/article/130925-caiman-jaguar-animals-science-video-brazil-attack",
+          "title": "Exclusive Video: Jaguar Kills Caiman",
+          "publisher": "National Geographic",
+          "accessed": "2026-12-12",
+          "primary": false
+        },
+        {
+          "url": "https://www.worldwildlife.org/our-work/wildlife/wildlife-cafe/this-cat-bites-through-skulls-jaguar-facts-answered-by-a-wildlife-expert/",
+          "title": "This cat bites through skulls: jaguar facts answered by a wildlife expert",
+          "publisher": "WWF",
+          "accessed": "2026-12-12",
+          "primary": false
+        }
+      ],
+      "verified": true,
+      "note": "NatGeo: 'caimans don't have a discernable neck. So the jaguar ... went right for the skull.'",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "In a southern Pantanal study, caimans were about a quarter of jaguar kills",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4803351",
+          "title": "Jaguar feeding ecology in the southern Pantanal (PLoS ONE 2016)",
+          "publisher": "PLoS ONE",
+          "accessed": "2026-12-12",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Table 1: caiman 107 of 431 kills = 24.83%. One ranch, 2001-2004, 10 collared jaguars.",
+      "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "In the wet season, caimans were the jaguars' most common kill in that study",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4803351",
+          "title": "Jaguar feeding ecology in the southern Pantanal (PLoS ONE 2016)",
+          "publisher": "PLoS ONE",
+          "accessed": "2026-12-12",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "Table 2 wet-season kills: caiman 30.99%, highest.",
+      "at": "2026-12-12T22:49:31+00:00"
+    }
+  ]
+}
