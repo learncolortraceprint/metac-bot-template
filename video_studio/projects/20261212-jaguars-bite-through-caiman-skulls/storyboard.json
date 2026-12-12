@@ -2,41 +2,19 @@
   "scenes": [
     {
       "id": "s01",
-      "duration": 5.5,
-      "narration": "Most big cats kill with a bite to the throat. Jaguars go for the skull.",
+      "duration": 4.4,
+      "narration": "This big cat swims into rivers to hunt crocodile cousins.",
       "visual": {
         "kind": "stock",
         "asset": "jaguar_rest_b",
         "start": 0.0
       },
-      "on_screen_text": "SKULL\nBITER"
+      "on_screen_text": "CAIMAN\nHUNTER"
     },
     {
       "id": "s02",
-      "duration": 3.4,
-      "narration": "Pound for pound, no big cat bites harder.",
-      "visual": {
-        "kind": "stock",
-        "asset": "jaguar_rest_a",
-        "start": 0.0,
-        "zoom": 1.15
-      }
-    },
-    {
-      "id": "s03",
       "duration": 4.7,
-      "narration": "And jaguars love the water. They swim into rivers after caimans.",
-      "visual": {
-        "kind": "stock",
-        "asset": "river_aerial",
-        "start": 2.0,
-        "label": "Illustrative: wetland river, Brazil"
-      }
-    },
-    {
-      "id": "s04",
-      "duration": 2.5,
-      "narration": "Thick-skinned cousins of crocodiles.",
+      "narration": "Caimans. Thick-skinned relatives of crocodiles and alligators.",
       "visual": {
         "kind": "ai",
         "asset": "caiman_ai_a",
@@ -46,8 +24,19 @@
       }
     },
     {
-      "id": "s05",
-      "duration": 4.9,
+      "id": "s03",
+      "duration": 3.7,
+      "narration": "Jaguars love the water, and they go right in after them.",
+      "visual": {
+        "kind": "stock",
+        "asset": "river_aerial",
+        "start": 2.0,
+        "label": "Illustrative: wetland river, Brazil"
+      }
+    },
+    {
+      "id": "s04",
+      "duration": 5.1,
       "narration": "A caiman has no clear neck, so the jaguar bites straight into its head.",
       "visual": {
         "kind": "ai",
@@ -58,8 +47,8 @@
       }
     },
     {
-      "id": "s06",
-      "duration": 4.8,
+      "id": "s05",
+      "duration": 4.7,
       "narration": "In one Pantanal study, caimans made up a quarter of jaguar kills.",
       "visual": {
         "kind": "stock",
@@ -70,9 +59,20 @@
       "on_screen_text": "1 IN 4\nKILLS"
     },
     {
-      "id": "s07",
+      "id": "s06",
       "duration": 3.4,
       "narration": "In the wet season, they were the number one prey.",
+      "visual": {
+        "kind": "stock",
+        "asset": "jaguar_rest_a",
+        "start": 0.0,
+        "zoom": 1.15
+      }
+    },
+    {
+      "id": "s07",
+      "duration": 3.3,
+      "narration": "Pound for pound, no big cat bites harder.",
       "visual": {
         "kind": "stock",
         "asset": "jaguar_rest_b",
@@ -82,18 +82,18 @@
     },
     {
       "id": "s08",
-      "duration": 4.1,
-      "narration": "This is the cat that hunts crocodile cousins, headfirst.",
+      "duration": 2.0,
+      "narration": "Not even the lion.",
       "visual": {
         "kind": "stock",
         "asset": "jaguar_rest_a",
-        "start": 2.0,
+        "start": 3.5,
         "zoom": 1.3
       }
     }
   ],
   "narration": {
-    "asset": "narration",
+    "asset": "narration_v2",
     "start": 0.0
   },
   "ambience": [

@@ -161,6 +161,21 @@
       "verified": true,
       "note": "Table 2 wet-season kills: caiman 30.99%, highest.",
       "at": "2026-12-12T22:49:31+00:00"
+    },
+    {
+      "claim": "The jaguar's bite force quotient is higher than the lion's",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1564077",
+          "title": "Bite club (Wroe et al. 2005)",
+          "publisher": "Proc. R. Soc. B",
+          "accessed": "2026-12-12",
+          "primary": true
+        }
+      ],
+      "verified": true,
+      "note": "BFQ jaguar 137 vs lion 112 (dry-skull method).",
+      "at": "2026-12-12T23:15:24+00:00"
     }
   ]
 }

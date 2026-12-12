@@ -39,6 +39,14 @@
       "usd": 0.001,
       "note": "",
       "at": "2026-12-12T23:05:00+00:00"
+    },
+    {
+      "tool": "elevenlabs",
+      "action": "narration v2 (caiman-first opening, owner chose re-cut)",
+      "credits": 213,
+      "usd": 0.035,
+      "note": "",
+      "at": "2026-12-12T23:15:24+00:00"
     }
   ]
 }

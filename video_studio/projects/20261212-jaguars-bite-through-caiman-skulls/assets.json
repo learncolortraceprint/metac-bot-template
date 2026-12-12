@@ -111,6 +111,20 @@
       "is_music": false,
       "notes": "",
       "added_at": "2026-12-12T23:04:55+00:00"
+    },
+    {
+      "id": "narration_v2",
+      "path": "audio/narration_v2.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/WuSe6j6qBrcKUKb1LryL/0toMxaed29h8EM6gHVmy/content.mp3?Expires=1797127200&KeyName=assets-cdn-key-1&Signature=jgEH7iEsZ5XdRHY3wZ-wR23sGkE=",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:15:24+00:00"
     }
   ]
 }

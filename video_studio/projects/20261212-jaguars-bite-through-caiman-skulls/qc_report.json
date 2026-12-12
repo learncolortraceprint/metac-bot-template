@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T23:09:35+00:00",
+  "at": "2026-12-12T23:17:55+00:00",
   "video": "build/final.mp4",
   "passed": true,
   "ai_used": true,
@@ -10,14 +10,9 @@
   ],
   "findings": [
     {
-      "severity": "warn",
-      "check": "technical",
-      "message": "true peak -0.8 dBFS (should be <= -1.0)"
-    },
-    {
       "severity": "info",
       "check": "technical",
-      "message": "loudness -14.6 LUFS, peak -0.8 dBFS, 33.30s"
+      "message": "loudness -14.5 LUFS, peak -1.2 dBFS, 31.30s"
     }
   ]
 }
