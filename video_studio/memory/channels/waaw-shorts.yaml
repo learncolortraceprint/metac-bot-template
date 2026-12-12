@@ -15,6 +15,10 @@
 #   5. Re-make the 31 old videos that show "ONLY 1% CAN FIND IT!" on screen, without it, same titles (pending:
 #      need their list; none of this studio's renders or the Drive clips checked contain that text).
 #   No music, no women, no pigs, no holiday content, no "1%" hooks.
+#   Renderer v2 (2026-12-12): Shorts safe zone (nothing key in the bottom ~380 px or right ~150 px), zoom/pan reveal,
+#   fairness check (pair must differ in >= 18 clear pixels at its drawn size, else render refuses). Subtle pairs
+#   (O/Q, l/I, 😀/😃) fit only grids up to ~13x22; use 15x26 / 16x28 for bold pairs (b/d, p/q, 8/B, 5/S).
+#   Each .txt ends with a "PINNED COMMENT" block for the owner to post and pin.
 # Older (2026-12-09): ~20 a week, mostly 8 s Level and Spot It, each truly different. Week 1 script:
 #   batches/waaw_ready_w1.py. Regular numbering after w1: EN Level 126+, EN Spot It 26+, ES Nivel 37+, PT Nível 67+.
 # Updated 2026-12-06 from vidIQ channel audit (period 2026-11-04..12-03) + channel_videos.
