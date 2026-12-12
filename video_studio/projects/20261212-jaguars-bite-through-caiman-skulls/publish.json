@@ -22,8 +22,13 @@
   "categoryId": 15,
   "thumbnail": "build/thumbnail.jpg",
   "ai_disclosure": true,
-  "ai_disclosure_note": "Two caiman shots (s04, s05) are AI-generated (Seedance 2.5) and labelled 'AI visualisation'. Tick YouTube's altered or synthetic content box.",
+  "ai_disclosure_note": "Caiman shots s04/s05 AI-generated, labelled on screen and in description. vidIQ's YouTube draft has no altered-content field: owner to tick it in YouTube Studio before 15:00Z Dec 13.",
   "made_for_kids": false,
   "privacy": "public (scheduled) after owner approval",
-  "status": "awaiting_owner_approval"
+  "status": "uploaded private, scheduled public via vidIQ (owner approved 2026-12-12)",
+  "youtube_id": "kx9bWot5OMI",
+  "vidiq_post_id": "cad06933-8485-4a82-aafc-16b8958a86de",
+  "vidiq_upload_id": "acf9781b-f6d4-4cc3-ac9f-37810c444196",
+  "thumbnail_image_id": "eb145bc5-c708-4fe1-8849-a9504aaa22c2",
+  "scheduled_public": "2026-12-13T15:00:00Z"
 }
