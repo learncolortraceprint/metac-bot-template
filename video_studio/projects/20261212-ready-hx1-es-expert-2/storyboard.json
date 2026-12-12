@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 6.0,
+      "narration": "",
+      "on_screen_text": "Nivel 2: Encuentra los 2 \"5\"",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

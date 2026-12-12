@@ -1,0 +1,222 @@
+[
+ {
+  "file": "EN_HARD-1",
+  "project": "20261212-ready-hx1-en-hard-1",
+  "title": "HARD Level 1: Find the \"Q\" among the \"O\"s #shorts",
+  "odd": "Q",
+  "crowd": "O",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "12x20",
+  "seed": 9201
+ },
+ {
+  "file": "EN_HARD-2",
+  "project": "20261212-ready-hx1-en-hard-2",
+  "title": "HARD Level 2: Find the \"B\" among the \"8\"s #shorts",
+  "odd": "B",
+  "crowd": "8",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "13x22",
+  "seed": 9202
+ },
+ {
+  "file": "EN_HARD-3",
+  "project": "20261212-ready-hx1-en-hard-3",
+  "title": "HARD Level 3: Find the \"d\" among the \"b\"s #shorts",
+  "odd": "d",
+  "crowd": "b",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "14x24",
+  "seed": 9203
+ },
+ {
+  "file": "EN_HARD-4",
+  "project": "20261212-ready-hx1-en-hard-4",
+  "title": "HARD Level 4: Find the Koala 🐨 among the Bears 🐻 #shorts",
+  "odd": "🐨",
+  "crowd": "🐻",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "12x20",
+  "seed": 9204
+ },
+ {
+  "file": "EN_HARD-5",
+  "project": "20261212-ready-hx1-en-hard-5",
+  "title": "HARD Level 5: Find the \"S\" among the \"5\"s #shorts",
+  "odd": "S",
+  "crowd": "5",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "14x24",
+  "seed": 9205
+ },
+ {
+  "file": "EN_EXPERT-1",
+  "project": "20261212-ready-hx1-en-expert-1",
+  "title": "EXPERT Level 1: Find the 2 \"q\"s among the \"p\"s #shorts",
+  "odd": "q",
+  "crowd": "p",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "15x26",
+  "seed": 9206
+ },
+ {
+  "file": "EN_EXPERT-2",
+  "project": "20261212-ready-hx1-en-expert-2",
+  "title": "EXPERT Level 2: Find the 2 capital \"I\"s among the \"l\"s #shorts",
+  "odd": "I",
+  "crowd": "l",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "14x24",
+  "seed": 9207
+ },
+ {
+  "file": "EN_EXPERT-3",
+  "project": "20261212-ready-hx1-en-expert-3",
+  "title": "EXPERT Level 3: Find the 2 Oncoming Police Cars 🚔 among the 🚓 #shorts",
+  "odd": "🚔",
+  "crowd": "🚓",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "13x22",
+  "seed": 9208
+ },
+ {
+  "file": "EN_EXPERT-4",
+  "project": "20261212-ready-hx1-en-expert-4",
+  "title": "EXPERT Level 4: Find the 2 Big-Eyed Faces 😃 among the 😀 #shorts",
+  "odd": "😃",
+  "crowd": "😀",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "12x20",
+  "seed": 9209
+ },
+ {
+  "file": "EN_EXPERT-5",
+  "project": "20261212-ready-hx1-en-expert-5",
+  "title": "EXPERT Level 5: Find the 2 \"8\"s among the \"B\"s #shorts",
+  "odd": "8",
+  "crowd": "B",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "16x28",
+  "seed": 9210
+ },
+ {
+  "file": "ES_DIFICIL-1",
+  "project": "20261212-ready-hx1-es-hard-1",
+  "title": "DIFÍCIL Nivel 1: Encuentra la \"O\" entre las \"Q\" #shorts",
+  "odd": "O",
+  "crowd": "Q",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "13x22",
+  "seed": 9211
+ },
+ {
+  "file": "ES_DIFICIL-2",
+  "project": "20261212-ready-hx1-es-hard-2",
+  "title": "DIFÍCIL Nivel 2: Encuentra la \"p\" entre las \"q\" #shorts",
+  "odd": "p",
+  "crowd": "q",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "12x20",
+  "seed": 9212
+ },
+ {
+  "file": "ES_DIFICIL-3",
+  "project": "20261212-ready-hx1-es-hard-3",
+  "title": "DIFÍCIL Nivel 3: Encuentra el oso 🐻 entre los koalas 🐨 #shorts",
+  "odd": "🐻",
+  "crowd": "🐨",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "13x22",
+  "seed": 9213
+ },
+ {
+  "file": "ES_EXPERTO-1",
+  "project": "20261212-ready-hx1-es-expert-1",
+  "title": "EXPERTO Nivel 1: Encuentra las 2 \"b\" entre las \"d\" #shorts",
+  "odd": "b",
+  "crowd": "d",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "15x26",
+  "seed": 9214
+ },
+ {
+  "file": "ES_EXPERTO-2",
+  "project": "20261212-ready-hx1-es-expert-2",
+  "title": "EXPERTO Nivel 2: Encuentra los 2 \"5\" entre las \"S\" #shorts",
+  "odd": "5",
+  "crowd": "S",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "16x28",
+  "seed": 9215
+ },
+ {
+  "file": "PT_DIFICIL-1",
+  "project": "20261212-ready-hx1-pt-hard-1",
+  "title": "DIFÍCIL Nível 1: Ache o \"l\" minúsculo entre os \"I\" #shorts",
+  "odd": "l",
+  "crowd": "I",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "13x22",
+  "seed": 9216
+ },
+ {
+  "file": "PT_DIFICIL-2",
+  "project": "20261212-ready-hx1-pt-hard-2",
+  "title": "DIFÍCIL Nível 2: Ache a viatura de lado 🚓 entre as 🚔 #shorts",
+  "odd": "🚓",
+  "crowd": "🚔",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "12x20",
+  "seed": 9217
+ },
+ {
+  "file": "PT_DIFICIL-3",
+  "project": "20261212-ready-hx1-pt-hard-3",
+  "title": "DIFÍCIL Nível 3: Ache o 😀 entre os 😃 #shorts",
+  "odd": "😀",
+  "crowd": "😃",
+  "odd_count": 1,
+  "timer": 5,
+  "grid": "13x22",
+  "seed": 9218
+ },
+ {
+  "file": "PT_EXPERT-1",
+  "project": "20261212-ready-hx1-pt-expert-1",
+  "title": "EXPERT Nível 1: Ache os 2 \"Q\" entre os \"O\" #shorts",
+  "odd": "Q",
+  "crowd": "O",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "15x26",
+  "seed": 9219
+ },
+ {
+  "file": "PT_EXPERT-2",
+  "project": "20261212-ready-hx1-pt-expert-2",
+  "title": "EXPERT Nível 2: Ache os 2 \"d\" entre os \"b\" #shorts",
+  "odd": "d",
+  "crowd": "b",
+  "odd_count": 2,
+  "timer": 3,
+  "grid": "16x28",
+  "seed": 9220
+ }
+]

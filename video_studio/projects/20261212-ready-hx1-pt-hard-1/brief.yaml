@@ -1,0 +1,12 @@
+topic: ready hx1 pt hard 1
+channel: waaw-shorts
+format: short
+created_at: '2026-12-12T22:58:49+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: l
+  crowd: I
+  seed: 9216
+updated_at: '2026-12-12T22:59:11+00:00'

@@ -56,6 +56,10 @@ class PuzzleSpec:
     end_card: list[str] = field(default_factory=list)   # lines shown after the reveal, e.g. ["Level 30 tomorrow", "🔔 Subscribe"]
     end_seconds: float = 1.2
     ink: str = "#222222"          # colour of letter/digit symbols (emoji keep their own colours)
+    odd_count: int = 1             # EXPERT levels hide 2 odd ones; all are circled at the reveal
+    badge: str = ""                # e.g. "HARD" / "EXPERT", drawn as a pill above the title
+    badge_color: str = "#e8423f"
+    glyph_font: str = ""           # optional font for letter/digit symbols (e.g. a serif font so l and I differ)
 
     @property
     def seconds(self) -> float:
@@ -84,6 +88,29 @@ def _glyph(sym: str, size: int, color: str = "#222222") -> Image.Image:
     tile = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     tile.paste(tmp, ((size - tmp.width) // 2, (size - tmp.height) // 2), tmp)
     return tile
+
+
+def _glyph_pair(a: str, b: str, size: int, color: str, font: str = "") -> tuple[Image.Image, Image.Image]:
+    """Two symbols at ONE shared scale, so pairs that differ in height (l/I) or width keep that difference."""
+    if _is_emoji(a) or _is_emoji(b):
+        return _glyph(a, size, color), _glyph(b, size, color)
+    f = ImageFont.truetype(font or GLYPH_FONT, 200)
+    ims = []
+    for sym in (a, b):
+        tmp = Image.new("RGBA", (420, 300), (0, 0, 0, 0))
+        ImageDraw.Draw(tmp).text((210, 150), sym, font=f, anchor="mm", fill=color)
+        ims.append(tmp)
+    boxes = [im.getbbox() or (0, 0, 420, 300) for im in ims]
+    box = (min(x[0] for x in boxes), min(x[1] for x in boxes), max(x[2] for x in boxes), max(x[3] for x in boxes))
+    target = int(size * 0.78)
+    out = []
+    for im in ims:
+        im = im.crop(box)
+        im.thumbnail((target, target), Image.LANCZOS)
+        tile = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        tile.paste(im, ((size - im.width) // 2, (size - im.height) // 2), im)
+        out.append(tile)
+    return out[0], out[1]
 
 
 def _runs(text: str, lang: str = "en") -> list[tuple[str, str]]:
@@ -149,25 +176,38 @@ def render_frames(spec: PuzzleSpec):
     L = _layout(spec)
     W, H = L["W"], L["H"]
     rng = random.Random(spec.seed)
-    odd_idx = rng.randrange(spec.cols * spec.rows)
+    n_cells = spec.cols * spec.rows
+    odd_ids: list[int] = []
+    while len(odd_ids) < spec.odd_count:   # odd ones far apart, never touching
+        i = rng.randrange(n_cells)
+        if all(abs(i // spec.cols - j // spec.cols) + abs(i % spec.cols - j % spec.cols) > 4 for j in odd_ids):
+            odd_ids.append(i)
     top, bottom, margin = L["top"], L["bottom"], L["margin"]
     cell = min((W - 2 * margin) // spec.cols, (bottom - top) // spec.rows)
     gx = (W - cell * spec.cols) // 2
     gy = top + ((bottom - top) - cell * spec.rows) // 2
     pad = int(cell * 0.12)
-    crowd_t, odd_t = _glyph(spec.crowd, cell - 2 * pad, spec.ink), _glyph(spec.odd, cell - 2 * pad, spec.ink)
+    crowd_t, odd_t = _glyph_pair(spec.crowd, spec.odd, cell - 2 * pad, spec.ink, spec.glyph_font)
 
     base = Image.new("RGB", (W, H), spec.bg)
     _rich_text(base, spec.title, L["title_y"], L["title_px"], spec.lang)
-    for i in range(spec.cols * spec.rows):
+    if spec.badge:
+        bf = ImageFont.truetype(DEFAULT_TEXT_FONT, int(L["title_px"] * 0.75))
+        bd = ImageDraw.Draw(base)
+        tw = int(bd.textlength(spec.badge, font=bf))
+        by = L["title_y"] - int(L["title_px"] * 1.35)
+        bh = int(L["title_px"] * 0.95)
+        bd.rounded_rectangle((W // 2 - tw // 2 - 36, by - bh // 2, W // 2 + tw // 2 + 36, by + bh // 2), bh // 2,
+                             fill=spec.badge_color)
+        bd.text((W // 2, by), spec.badge, font=bf, anchor="mm", fill="#ffffff")
+    for i in range(n_cells):
         r, c = divmod(i, spec.cols)
-        t = odd_t if i == odd_idx else crowd_t
+        t = odd_t if i in odd_ids else crowd_t
         base.paste(t, (gx + c * cell + pad, gy + r * cell + pad), t)
     if spec.footer:
         _rich_text(base, spec.footer, L["footer_y"], L["footer_px"], spec.lang)
 
-    orow, ocol = divmod(odd_idx, spec.cols)
-    ox, oy = gx + ocol * cell + cell // 2, gy + orow * cell + cell // 2
+    centres = [(gx + (i % spec.cols) * cell + cell // 2, gy + (i // spec.cols) * cell + cell // 2) for i in odd_ids]
     n_search = int(spec.search_seconds * FPS)
     n_reveal = int(spec.reveal_seconds * FPS)
     bar_y, bar_h, bx = L["bar_y"], L["bar_h"], L["bar_x"]
@@ -186,8 +226,9 @@ def render_frames(spec: PuzzleSpec):
                     font=count_font, anchor="mm", fill="#1b1b1b")
         else:
             k = min(1.0, (f - n_search) / (0.25 * FPS))     # circle grows in over 0.25 s
-            rad = int(cell * (0.4 + 0.35 * k))
-            dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=max(6, cell // 10))
+            rad = int(cell * (0.4 + 0.35 * k)) if cell >= 70 else int(cell * (0.6 + 0.5 * k))
+            for ox, oy in centres:
+                dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=max(6, cell // 10))
             _rich_text(im, spec.reveal_text, bar_y + bar_h // 2, L["reveal_px"], spec.lang, fill="#e8423f")
         last = im
         yield im

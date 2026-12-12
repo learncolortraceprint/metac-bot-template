@@ -1,0 +1,12 @@
+topic: ready hx1 pt expert 1
+channel: waaw-shorts
+format: short
+created_at: '2026-12-12T22:58:57+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: Q
+  crowd: O
+  seed: 9219
+updated_at: '2026-12-12T22:59:13+00:00'

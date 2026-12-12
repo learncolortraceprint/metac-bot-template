@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 6.0,
+      "narration": "",
+      "on_screen_text": "Nível 1: Ache os 2 \"Q\"",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}
