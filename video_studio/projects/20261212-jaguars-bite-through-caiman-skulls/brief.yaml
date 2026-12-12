@@ -2,7 +2,7 @@ topic: Jaguars bite through caiman skulls
 channel: apex-exotic
 format: short
 created_at: '2026-12-12T22:49:12+00:00'
-status: awaiting_owner_approval
+status: ready_for_owner_review
 title_working: Jaguars Bite Through Caiman Skulls
 factual: true
 why_this_topic: 'Batch 5 direction (Dec 10 review): ''X hunts Y'' hooks at 25-32 s
@@ -22,14 +22,14 @@ footage:
     harpy eagle search: only Philippine/bald eagles, no harpy
     leopard seal search: aquarium penguins only
     caiman river search: no caiman in any result
-  frame_check: pending, after download
+  frame_check: 'done 2026-12-12: all 3 jaguar clips are real jaguars (captive); river
+    aerial is a wetland, labelled illustrative; AI caiman clips look like caimans,
+    labelled'
 ai_shots_option: 2 labelled 'AI visualisation' caiman shots (s04, s05) via ElevenLabs
   Seedance 2.5; estimate 10,509 credits each full price, ~5,250 with the 50% MCP discount
 blockers:
-- vidIQ credits at 0 until 2027-01-07
-- This thread runs in the Default cloud environment, which blocks videos.pexels.com
-  and elevenlabsusercontent.com; the saved 'metac-bot-template video studio' environment
-  allows both. Ayman's Mac VM is blocked too.
+- 'vidIQ credits at 0 until 2027-01-07: title scoring and vidIQ scheduling may be
+  unavailable'
 elevenlabs_flow:
   flow_id: Q1AUxzJkozqnCFad5ZzV
   narration_generation: hBhTYZATdx002RmxoxxT (session hM7KMPzOIMjvroyL0BHd, 32.96
@@ -39,3 +39,6 @@ elevenlabs_flow:
 narration_timing_note: 'Narration runs 33.0 s, so the Short is ~33 s, not 27 s. Beat
   starts (s): s01 0.0, s02 5.5, s03 8.9, s04 13.6, s05 16.1, s06 21.0, s07 25.8, s08
   29.2, end 33.0'
+updated_at: '2026-12-12T23:09:36+00:00'
+network_note: Default environment now allows videos.pexels.com, images.pexels.com,
+  elevenlabsusercontent.com (added 2026-12-12 with owner's ok)

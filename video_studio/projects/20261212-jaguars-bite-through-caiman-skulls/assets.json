@@ -1,3 +1,116 @@
 {
-  "assets": []
+  "assets": [
+    {
+      "id": "jaguar_rest_a",
+      "path": "assets/jaguar_rest_a.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/majestic-jaguar-resting-in-lush-jungle-habitat-30835589/",
+      "creator": "Fotis Michalainas",
+      "attribution": "Video by Fotis Michalainas on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:15+00:00"
+    },
+    {
+      "id": "jaguar_rest_b",
+      "path": "assets/jaguar_rest_b.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/majestic-jaguar-resting-in-lush-jungle-habitat-30835588/",
+      "creator": "Fotis Michalainas",
+      "attribution": "Video by Fotis Michalainas on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:16+00:00"
+    },
+    {
+      "id": "jaguar_sleep",
+      "path": "assets/jaguar_sleep.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/jaguar-sleeping-19210129/",
+      "creator": "Jari Lobo",
+      "attribution": "Video by Jari Lobo on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:16+00:00"
+    },
+    {
+      "id": "river_aerial",
+      "path": "assets/river_aerial.mp4",
+      "kind": "video",
+      "source": "pexels",
+      "license": "Pexels License",
+      "origin_url": "https://www.pexels.com/video/aerial-view-of-lush-countryside-and-rivers-35065518/",
+      "creator": "MELQUIZEDEQUE ALMEIDA",
+      "attribution": "Video by MELQUIZEDEQUE ALMEIDA on Pexels",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:18+00:00"
+    },
+    {
+      "id": "narration",
+      "path": "audio/narration.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/hM7KMPzOIMjvroyL0BHd/hBhTYZATdx002RmxoxxT/content.mp3?Expires=1797123600&KeyName=assets-cdn-key-1&Signature=AlyLM3-6-OQi2qZMLolnEPxphpU=",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:19+00:00"
+    },
+    {
+      "id": "caiman_ai_a",
+      "path": "assets/caiman_ai_a.mp4",
+      "kind": "video",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/yizUoJClgrOsYSKCS26M/LzczUfstZxbpv5AbbZsx/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_seedance-2-5_Vertical%209%3A16%20w_2026-12-12T23%3A01%3A20.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_seedance-2-5_Vertical%25209%253A16%2520w_2026-12-12T23%253A01%253A20.mp4&Expires=1797127200&KeyName=assets-cdn-key-1&Signature=50YxBVPfy_NZniDi1w75NpFrcP8=",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:47+00:00"
+    },
+    {
+      "id": "caiman_ai_b",
+      "path": "assets/caiman_ai_b.mp4",
+      "kind": "video",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/PuJhhfEyTPH6o9W5Tplh/xpyIN60I00GJsKwHLBj5/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_seedance-2-5_Vertical%209%3A16%20w_2026-12-12T23%3A01%3A12.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_seedance-2-5_Vertical%25209%253A16%2520w_2026-12-12T23%253A01%253A12.mp4&Expires=1797127200&KeyName=assets-cdn-key-1&Signature=6TyGluwWyfhrO9xyC3W2dHWU-nA=",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": true,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:03:48+00:00"
+    },
+    {
+      "id": "amb_wetland",
+      "path": "audio/amb_wetland.mp3",
+      "kind": "audio",
+      "source": "elevenlabs",
+      "license": "Generated (paid plan, commercial use)",
+      "origin_url": "https://elevenlabsusercontent.com/database/workspace/88d979dbb8f645fdbe57489d9a2ab31f/content_generation/nEz1RzcnSrpoFHETeYsH/GKENbV7jm9UVkW9t7CiT/content.mp3?Expires=1797127200&KeyName=assets-cdn-key-1&Signature=VagndPac_IC_JEMAiRWOdnLkWKc=",
+      "creator": "",
+      "attribution": "",
+      "ai_generated": false,
+      "is_music": false,
+      "notes": "",
+      "added_at": "2026-12-12T23:04:55+00:00"
+    }
+  ]
 }

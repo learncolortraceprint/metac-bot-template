@@ -2,87 +2,106 @@
   "scenes": [
     {
       "id": "s01",
-      "duration": 4.0,
+      "duration": 5.5,
       "narration": "Most big cats kill with a bite to the throat. Jaguars go for the skull.",
       "visual": {
         "kind": "stock",
-        "asset": "jaguar_rest_a"
+        "asset": "jaguar_rest_b",
+        "start": 0.0
       },
       "on_screen_text": "SKULL\nBITER"
     },
     {
       "id": "s02",
-      "duration": 2.6,
+      "duration": 3.4,
       "narration": "Pound for pound, no big cat bites harder.",
       "visual": {
         "kind": "stock",
-        "asset": "jaguar_rest_b",
+        "asset": "jaguar_rest_a",
+        "start": 0.0,
         "zoom": 1.15
       }
     },
     {
       "id": "s03",
-      "duration": 3.8,
+      "duration": 4.7,
       "narration": "And jaguars love the water. They swim into rivers after caimans.",
       "visual": {
         "kind": "stock",
         "asset": "river_aerial",
-        "label": "Illustrative: river habitat"
+        "start": 2.0,
+        "label": "Illustrative: wetland river, Brazil"
       }
     },
     {
       "id": "s04",
-      "duration": 2.4,
+      "duration": 2.5,
       "narration": "Thick-skinned cousins of crocodiles.",
       "visual": {
         "kind": "ai",
         "asset": "caiman_ai_a",
-        "label": "AI visualisation",
-        "fallback_stock": "river_aerial"
+        "start": 0.0,
+        "crop_x": 0.3,
+        "label": "AI visualisation"
       }
     },
     {
       "id": "s05",
-      "duration": 4.0,
+      "duration": 4.9,
       "narration": "A caiman has no clear neck, so the jaguar bites straight into its head.",
       "visual": {
         "kind": "ai",
         "asset": "caiman_ai_b",
-        "label": "AI visualisation",
-        "fallback_stock": "jaguar_sleep"
+        "start": 0.0,
+        "crop_x": 0.55,
+        "label": "AI visualisation"
       }
     },
     {
       "id": "s06",
-      "duration": 3.8,
+      "duration": 4.8,
       "narration": "In one Pantanal study, caimans made up a quarter of jaguar kills.",
       "visual": {
         "kind": "stock",
         "asset": "jaguar_sleep",
-        "crop_x": 0.5
+        "start": 4.0,
+        "crop_x": 0.55
       },
       "on_screen_text": "1 IN 4\nKILLS"
     },
     {
       "id": "s07",
-      "duration": 3.0,
+      "duration": 3.4,
       "narration": "In the wet season, they were the number one prey.",
       "visual": {
         "kind": "stock",
-        "asset": "jaguar_rest_a",
-        "start": 3.0
+        "asset": "jaguar_rest_b",
+        "start": 3.0,
+        "zoom": 1.2
       }
     },
     {
       "id": "s08",
-      "duration": 3.4,
+      "duration": 4.1,
       "narration": "This is the cat that hunts crocodile cousins, headfirst.",
       "visual": {
         "kind": "stock",
-        "asset": "jaguar_rest_b",
+        "asset": "jaguar_rest_a",
         "start": 2.0,
-        "zoom": 1.25
+        "zoom": 1.3
       }
+    }
+  ],
+  "narration": {
+    "asset": "narration",
+    "start": 0.0
+  },
+  "ambience": [
+    {
+      "asset": "amb_wetland",
+      "start": 0,
+      "end": null,
+      "volume": 0.22
     }
   ]
 }
