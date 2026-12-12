@@ -194,7 +194,7 @@
   "crowd": "😃",
   "odd_count": 1,
   "timer": 5,
-  "grid": "13x22",
+  "grid": "12x20",
   "seed": 9218
  },
  {
@@ -205,7 +205,7 @@
   "crowd": "O",
   "odd_count": 2,
   "timer": 3,
-  "grid": "15x26",
+  "grid": "13x22",
   "seed": 9219
  },
  {

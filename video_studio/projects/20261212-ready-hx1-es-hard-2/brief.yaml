@@ -1,7 +1,7 @@
 topic: ready hx1 es hard 2
 channel: waaw-shorts
 format: short
-created_at: '2026-12-12T22:58:39+00:00'
+created_at: '2026-12-12T23:14:02+00:00'
 status: qc_passed
 factual: false
 kind: puzzle
@@ -9,4 +9,4 @@ puzzle:
   odd: p
   crowd: q
   seed: 9212
-updated_at: '2026-12-12T22:59:09+00:00'
+updated_at: '2026-12-12T23:14:39+00:00'

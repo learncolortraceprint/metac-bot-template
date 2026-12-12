@@ -59,6 +59,8 @@ class PuzzleSpec:
     odd_count: int = 1             # EXPERT levels hide 2 odd ones; all are circled at the reveal
     badge: str = ""                # e.g. "HARD" / "EXPERT", drawn as a pill above the title
     badge_color: str = "#e8423f"
+    min_diff_px: int = 18          # fairness: pair must differ in at least this many clearly different pixels
+    zoom_reveal: bool = True       # zoom in on the answer(s) during the reveal
     glyph_font: str = ""           # optional font for letter/digit symbols (e.g. a serif font so l and I differ)
 
     @property
@@ -111,6 +113,18 @@ def _glyph_pair(a: str, b: str, size: int, color: str, font: str = "") -> tuple[
         tile.paste(im, ((size - im.width) // 2, (size - im.height) // 2), im)
         out.append(tile)
     return out[0], out[1]
+
+
+def pair_difference(a: str, b: str, size: int, font: str = "") -> int:
+    """Count of clearly different pixels between two symbols drawn at `size` (premultiplied RGBA, diff > 0.5).
+    Calibrated 2026-12-12: sans l/I 6 (unsolvable), serif l/I 18-26, O/Q 17-25, 8/B 56-84, b/d 124-190."""
+    import numpy as np
+    x, y = _glyph_pair(a, b, size, "#000000", font)
+    x = np.asarray(x).astype(float) / 255
+    y = np.asarray(y).astype(float) / 255
+    px = np.concatenate([x[..., :3] * x[..., 3:], x[..., 3:]], -1)
+    py = np.concatenate([y[..., :3] * y[..., 3:], y[..., 3:]], -1)
+    return int((np.abs(px - py).max(-1) > 0.5).sum())
 
 
 def _runs(text: str, lang: str = "en") -> list[tuple[str, str]]:
@@ -166,8 +180,11 @@ def _rich_text(base: Image.Image, text: str, cy: int, size: int, lang: str = "en
 def _layout(spec: PuzzleSpec) -> dict:
     W, H = FORMATS[spec.fmt].width, FORMATS[spec.fmt].height
     if H > W:   # portrait Short
-        return dict(W=W, H=H, title_y=190, title_px=78, top=320, bottom=1600, margin=60,
-                    bar_y=1720, bar_h=34, bar_x=80, count_px=64, reveal_px=70, footer_y=1830, footer_px=54)
+        # Shorts safe zone (2026-12-12): YouTube covers ~the bottom 380 px (caption, channel) and the right
+        # ~140 px from mid-height down (like/comment/share). Grid, timer and answer stay out of both.
+        return dict(W=W, H=H, title_y=235, title_px=74, top=330, bottom=1430, margin=60, right=150,
+                    bar_y=1500, bar_h=30, bar_x=80, bar_right=150, count_px=56, reveal_px=64, footer_y=1572,
+                    footer_px=46)
     return dict(W=W, H=H, title_y=75, title_px=58, top=140, bottom=900, margin=200,
                 bar_y=975, bar_h=28, bar_x=260, count_px=50, reveal_px=56, footer_y=1040, footer_px=38)
 
@@ -183,11 +200,16 @@ def render_frames(spec: PuzzleSpec):
         if all(abs(i // spec.cols - j // spec.cols) + abs(i % spec.cols - j % spec.cols) > 4 for j in odd_ids):
             odd_ids.append(i)
     top, bottom, margin = L["top"], L["bottom"], L["margin"]
-    cell = min((W - 2 * margin) // spec.cols, (bottom - top) // spec.rows)
-    gx = (W - cell * spec.cols) // 2
+    right = L.get("right", margin)
+    cell = min((W - margin - right) // spec.cols, (bottom - top) // spec.rows)
+    gx = margin + ((W - margin - right) - cell * spec.cols) // 2
     gy = top + ((bottom - top) - cell * spec.rows) // 2
     pad = int(cell * 0.12)
     crowd_t, odd_t = _glyph_pair(spec.crowd, spec.odd, cell - 2 * pad, spec.ink, spec.glyph_font)
+    diff = pair_difference(spec.crowd, spec.odd, cell - 2 * pad, spec.glyph_font)
+    if diff < spec.min_diff_px:
+        raise ValueError(f"unfair pair {spec.odd!r}/{spec.crowd!r} at {cell - 2 * pad}px: {diff} px differ "
+                         f"(< {spec.min_diff_px}); use a bigger cell or a font that separates them")
 
     base = Image.new("RGB", (W, H), spec.bg)
     _rich_text(base, spec.title, L["title_y"], L["title_px"], spec.lang)
@@ -211,6 +233,10 @@ def render_frames(spec: PuzzleSpec):
     n_search = int(spec.search_seconds * FPS)
     n_reveal = int(spec.reveal_seconds * FPS)
     bar_y, bar_h, bx = L["bar_y"], L["bar_h"], L["bar_x"]
+    bxr = L.get("bar_right", bx)
+    # zoom: one answer -> ease in on it; several -> ease in on the first, then pan to the next (each held ~0.5 s)
+    gw_, gh_ = W - L["margin"] - L.get("right", L["margin"]), bottom - top
+    zs = max(1.0, min(2.2, 0.7 * gw_ / (4 * cell), 0.7 * gh_ / (4 * cell)))
     count_font = ImageFont.truetype(DEFAULT_TEXT_FONT, L["count_px"])
     last = None
     for f in range(n_search + n_reveal):
@@ -218,17 +244,36 @@ def render_frames(spec: PuzzleSpec):
         dr = ImageDraw.Draw(im)
         if f < n_search:
             left = 1 - f / n_search
-            dr.rounded_rectangle((bx, bar_y, W - bx, bar_y + bar_h), bar_h // 2, fill="#e6dcc3")
+            dr.rounded_rectangle((bx, bar_y, W - bxr, bar_y + bar_h), bar_h // 2, fill="#e6dcc3")
             colr = "#2bb673" if left > 0.5 else "#f5a623" if left > 0.2 else "#e8423f"
-            dr.rounded_rectangle((bx, bar_y, bx + int((W - 2 * bx) * left), bar_y + bar_h), bar_h // 2, fill=colr)
+            dr.rounded_rectangle((bx, bar_y, bx + int((W - bx - bxr) * left), bar_y + bar_h), bar_h // 2, fill=colr)
             secs = int(spec.search_seconds - f / FPS) + 1
-            dr.text((W // 2, bar_y - int(L["count_px"] * 0.8)), str(min(secs, int(spec.search_seconds))),
+            dr.text(((bx + W - bxr) // 2, bar_y - int(L["count_px"] * 0.75)), str(min(secs, int(spec.search_seconds))),
                     font=count_font, anchor="mm", fill="#1b1b1b")
         else:
             k = min(1.0, (f - n_search) / (0.25 * FPS))     # circle grows in over 0.25 s
             rad = int(cell * (0.4 + 0.35 * k)) if cell >= 70 else int(cell * (0.6 + 0.5 * k))
             for ox, oy in centres:
                 dr.ellipse((ox - rad, oy - rad, ox + rad, oy + rad), outline="#e8423f", width=max(6, cell // 10))
+            t = (f - n_search) / FPS
+            if spec.zoom_reveal and zs > 1.05 and t > 0.35:
+                e = min(1.0, (t - 0.35) / 0.45)
+                e = e * e * (3 - 2 * e)                    # smoothstep ease over 0.45 s
+                z = 1 + (zs - 1) * e
+                hold = (spec.reveal_seconds - 0.8) / len(centres)       # time per answer after the zoom-in
+                k_i = min(len(centres) - 1, int(max(0.0, t - 0.8) // hold))
+                zcx, zcy = centres[k_i]
+                if k_i > 0:                                              # pan from the previous answer
+                    q = min(1.0, (t - 0.8 - k_i * hold) / 0.3)
+                    q = q * q * (3 - 2 * q)
+                    px, py = centres[k_i - 1]
+                    zcx, zcy = px + (zcx - px) * q, py + (zcy - py) * q
+                gw, gh = W - L["margin"] - L.get("right", L["margin"]), bottom - top
+                cw, ch = gw / z, gh / z                    # zoom only the grid area; title and text stay put
+                cx = min(max(zcx, L["margin"] + cw / 2), L["margin"] + gw - cw / 2)
+                cy = min(max(zcy, top + ch / 2), bottom - ch / 2)
+                box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
+                im.paste(im.crop(box).resize((gw, gh), Image.LANCZOS), (L["margin"], top))
             _rich_text(im, spec.reveal_text, bar_y + bar_h // 2, L["reveal_px"], spec.lang, fill="#e8423f")
         last = im
         yield im
@@ -314,6 +359,8 @@ def make_project(spec: PuzzleSpec | list[PuzzleSpec], channel: str, topic: str |
     """Create a project, render the puzzle(s) into build/final.mp4 and register it so `qc` can run."""
     specs = spec if isinstance(spec, list) else [spec]
     first = specs[0]
+    for s in specs:          # fail fast (fairness check etc.) before any project folder is created
+        next(render_frames(s))
     proj = Project.create(topic or first.title, channel=channel, fmt=first.fmt, factual=False, kind="puzzle",
                           puzzle=[{"odd": s.odd, "crowd": s.crowd, "seed": s.seed} for s in specs]
                           if len(specs) > 1 else {"odd": first.odd, "crowd": first.crowd, "seed": first.seed})

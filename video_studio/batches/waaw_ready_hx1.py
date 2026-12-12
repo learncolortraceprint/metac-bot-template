@@ -9,6 +9,7 @@ Owner's rules (2026-12-12, from the publishing chat):
 - EN/ES/PT only. No music, no women, no pigs, no holiday content, no "1%" hooks, no AI labels.
 Each tier/language has its own numbering, starting at 1. Every Short has its own pair direction, grid, colours
 and answer positions. Letter pairs are drawn at one shared scale, so l stays taller than I.
+2026-12-12 v2: Shorts safe zone, zoom-in reveal, pair fairness check, pinned-comment line in each .txt.
 Run from video_studio/:  python batches/waaw_ready_hx1.py
 """
 
@@ -28,14 +29,14 @@ HARD_C, EXPERT_C = "#f08c00", "#d62828"
 
 L = {
     "en": dict(hard="HARD", expert="EXPERT", lvl="Level", footer="Comment your time ⏱️", reveal="Found it?",
-               end="SUBSCRIBE for Level {n} 👆", file={"hard": "EN_HARD", "expert": "EN_EXPERT"},
+               end="SUBSCRIBE for Level {n} 👆", pin="What was your time? ⏱️ Level {n} is next.", file={"hard": "EN_HARD", "expert": "EN_EXPERT"},
                tags="find the odd one out, hard puzzle, expert level, odd one out, spot the odd one out, "
                     "visual puzzle, observation test, brain test, shorts",
                desc=("{secs}-second challenge: can you find {what} before the timer runs out? The answer is circled "
                      "at the end. Comment your time!\n\nNew HARD and EXPERT levels every week. Subscribe for the next "
                      f"level.\n\nPrintable puzzle books for kids: {SHOP}\nActivity books on Amazon: {AMZ_URL}")),
     "es": dict(hard="DIFÍCIL", expert="EXPERTO", lvl="Nivel", footer="Comenta tu tiempo ⏱️", reveal="¿Lo encontraste?",
-               end="SUSCRÍBETE para el Nivel {n} 👆", file={"hard": "ES_DIFICIL", "expert": "ES_EXPERTO"},
+               end="SUSCRÍBETE para el Nivel {n} 👆", pin="¿Cuál fue tu tiempo? ⏱️ El Nivel {n} viene después.", file={"hard": "ES_DIFICIL", "expert": "ES_EXPERTO"},
                tags="encuentra el diferente, reto difícil, nivel experto, encuentra el intruso, reto visual, "
                     "test de observación, acertijos, shorts",
                desc=("Reto de {secs} segundos: ¿puedes encontrar {what} antes de que se acabe el tiempo? La respuesta "
@@ -43,7 +44,7 @@ L = {
                      f"Suscríbete para el siguiente nivel.\n\nLibros de acertijos para imprimir: {SHOP}\n"
                      f"Libros de actividades en Amazon (en inglés): {AMZ_URL}")),
     "pt": dict(hard="DIFÍCIL", expert="EXPERT", lvl="Nível", footer="Comente seu tempo ⏱️", reveal="Achou?",
-               end="INSCREVA-SE para o Nível {n} 👆", file={"hard": "PT_DIFICIL", "expert": "PT_EXPERT"},
+               end="INSCREVA-SE para o Nível {n} 👆", pin="Qual foi o seu tempo? ⏱️ O Nível {n} vem a seguir.", file={"hard": "PT_DIFICIL", "expert": "PT_EXPERT"},
                tags="ache o diferente, desafio difícil, nível expert, encontre o diferente, desafio visual, "
                     "teste de observação, quebra-cabeça, shorts",
                desc=("Desafio de {secs} segundos: você consegue achar {what} antes do tempo acabar? A resposta aparece "
@@ -72,8 +73,8 @@ B = [
     ("es", "expert", 2, "5", "S", 'Encuentra los 2 "5"', 'Encuentra los 2 "5" entre las "S"', 'los 2 "5"', 16, 28, "#fffbe6", "#6a040f", 9215),
     ("pt", "hard", 1, "l", "I", 'Ache o "l"', 'Ache o "l" minúsculo entre os "I"', 'o "l" minúsculo', 13, 22, "#f1fbef", "#081c15", 9216),
     ("pt", "hard", 2, "🚓", "🚔", "Ache o 🚓", "Ache a viatura de lado 🚓 entre as 🚔", "a viatura de lado", 12, 20, "#eef6ff", "#222222", 9217),
-    ("pt", "hard", 3, "😀", "😃", "Ache o 😀", "Ache o 😀 entre os 😃", "o rosto de olhos pequenos", 13, 22, "#fdf0f5", "#222222", 9218),
-    ("pt", "expert", 1, "Q", "O", 'Ache os 2 "Q"', 'Ache os 2 "Q" entre os "O"', 'os 2 "Q"', 15, 26, "#fff4e0", "#370617", 9219),
+    ("pt", "hard", 3, "😀", "😃", "Ache o 😀", "Ache o 😀 entre os 😃", "o rosto de olhos pequenos", 12, 20, "#fdf0f5", "#222222", 9218),
+    ("pt", "expert", 1, "Q", "O", 'Ache os 2 "Q"', 'Ache os 2 "Q" entre os "O"', 'os 2 "Q"', 13, 22, "#fff4e0", "#370617", 9219),
     ("pt", "expert", 2, "d", "b", 'Ache os 2 "d"', 'Ache os 2 "d" entre os "b"', 'os 2 "d"', 16, 28, "#f3efff", "#240046", 9220),
 ]
 
@@ -98,7 +99,10 @@ def main() -> None:
         assert len(title) <= 100, (name, len(title))
         shutil.copy(proj.path("build/final.mp4"), OUT / f"{name}.mp4")
         desc = t["desc"].format(secs=secs, what=what)
-        (OUT / f"{name}.txt").write_text(f"{title}\n{t['tags']}\n{desc}\n", encoding="utf-8")
+        pin = t["pin"].format(n=n + 1)
+        (OUT / f"{name}.txt").write_text(
+            f"{title}\n{t['tags']}\n{desc}\n\n---\nPINNED COMMENT (post it as a comment, then pin it):\n{pin}\n",
+            encoding="utf-8")
         index.append(dict(file=name, project=proj.path("").name, title=title, odd=odd, crowd=crowd,
                           odd_count=spec.odd_count, timer=secs, grid=f"{cols}x{rows}", seed=seed))
         print(name, "|", title)
