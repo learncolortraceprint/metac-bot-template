@@ -2,4 +2,29 @@ topic: Jaguars bite through caiman skulls
 channel: apex-exotic
 format: short
 created_at: '2026-12-12T22:49:12+00:00'
-status: brief
+status: awaiting_owner_approval
+title_working: Jaguars Bite Through Caiman Skulls
+factual: true
+why_this_topic: 'Batch 5 direction (Dec 10 review): ''X hunts Y'' hooks at 25-32 s
+  held viewers best (''This Cat Hunts Bears'' 106% avg view). The Thursday idea scan
+  has not produced results yet, so the batch 5 shortlist was used. Of jaguar/caiman,
+  harpy eagle and leopard seal, only jaguar has real Pexels footage.'
+footage:
+  use:
+  - pexels 30835589 jaguar resting, vertical 6 s (Fotis Michalainas)
+  - pexels 30835588 jaguar resting, vertical 7 s (Fotis Michalainas)
+  - pexels 19210129 jaguar sleeping, 30 s landscape (Jari Lobo)
+  maybe:
+  - 'pexels 35065518 aerial Brazilian rivers, vertical 20 s (Melquizedeque Almeida),
+    label ''Illustrative: river habitat'''
+  rejected:
+    pexels 30835585: '''black panther'', melanistic jaguar or leopard unclear'
+    harpy eagle search: only Philippine/bald eagles, no harpy
+    leopard seal search: aquarium penguins only
+    caiman river search: no caiman in any result
+  frame_check: pending, after download
+ai_shots_option: 2 labelled 'AI visualisation' caiman shots (s04, s05) via ElevenLabs
+  Seedance 2.5; estimate 10,509 credits each full price, ~5,250 with the 50% MCP discount
+blockers:
+- vidIQ credits at 0 until 2027-01-07
+- videos.pexels.com blocked by this cloud environment's network policy
