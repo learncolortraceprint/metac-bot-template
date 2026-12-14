@@ -10,10 +10,10 @@
 #      EN EXPERT 6+, ES DIFÍCIL 4+, ES EXPERTO 3+, PT DIFÍCIL 4+, PT EXPERT 3+.
 #   3. Every video ends with a 1 s card "SUBSCRIBE for Level N+1 👆" in its language
 #      (PuzzleSpec end_card, end_seconds=1.0).
-#   4. Only the winners: Spot It odd-emoji and Level hidden-letter videos. EN/ES/PT only. No Indonesian, Arabic,
+#   4. Only the winners: Spot It odd-emoji, Level hidden-letter and (owner OK 2026-12-14) Number Hunt
+#      ("Find the Different Number", code: batches/waaw_batch13.py, next number 17+). EN/ES/PT only. No Indonesian, Arabic,
 #      French, Italian or Hindi (another chat makes FR/IT/HI), no flags, phonics, mazes or worksheets.
-#   5. Re-make the 31 old videos that show "ONLY 1% CAN FIND IT!" on screen, without it, same titles (pending:
-#      need their list; none of this studio's renders or the Drive clips checked contain that text).
+#   5. DONE 2026-12-12: 30 "1%" videos re-made (ready/onepct, Drive CanYouFindIt-01..30). #31 not found.
 #   No music, no women, no pigs, no holiday content, no "1%" hooks.
 #   Renderer v2 (2026-12-12): Shorts safe zone (nothing key in the bottom ~380 px or right ~150 px), zoom/pan reveal,
 #   fairness check (pair must differ in >= 18 clear pixels at its drawn size, else render refuses). Subtle pairs
