@@ -15,4 +15,12 @@ Nothing here builds, launches, buys or advertises anything: research only, pendi
 | `deliverables/` | `RESEARCH_DATABASE.sqlite` and the Phase 8 reports |
 | `dashboard/` | Interactive local dashboard (Phase 8) |
 
-Rebuild the database at any time: `python3 -I scripts/build_db.py`
+## Start here
+1. `deliverables/EXECUTIVE_SUMMARY.md`
+2. `deliverables/FINAL_RECOMMENDATION.md`
+3. `deliverables/VALIDATION_PLAN.md`
+4. `dashboard/index.html`: open it in a browser; it works offline.
+
+Other deliverables: `TOP_10_DEEP_ANALYSIS.md`, `COMPETITOR_INTELLIGENCE.md`, `AUTOMATION_ARCHITECTURE.md`, `FINANCIAL_MODELS.xlsx`, `MASTER_OPPORTUNITIES.csv`, `TOP_50_OPPORTUNITIES.csv`, `MASTER_BUSINESS_EVIDENCE.csv`, `NICHES.csv`, `RESEARCH_DATABASE.sqlite`.
+
+Rebuild everything: `bash scripts/rebuild_all.sh && python3 -I scripts/export.py && python3 -I scripts/build_dashboard.py`
