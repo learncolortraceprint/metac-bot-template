@@ -16,3 +16,4 @@ agent_platforms (Shopify/WP/Chrome/mobile/API ecosystems), agent_b2b (boring B2B
 agent_content (newsletters, memberships, affiliate, pSEO, YouTube, KDP, POD, templates, stock),
 agent_baserates (failures + benchmark numbers + Puerto Rico specifics).
 - agent_marketplaces done: 185 businesses, 20 niches, 10 sources; 23 Firecrawl scrapes. Raw copied to raw/marketplaces/.
+- agent_trustmrr done: 275 businesses (13 categories + 9 startup .md pages); 23 scrapes. Low-touch clusters: paperwork/legal-form services, niche exam prep, niche job boards, small dev APIs, Chrome extensions, WP maintenance retainers.
