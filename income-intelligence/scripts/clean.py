@@ -67,6 +67,11 @@ print("unique (primary) businesses:", q("SELECT COUNT(*) FROM v_businesses"),
       "| with profit:", q("SELECT COUNT(*) FROM v_businesses WHERE monthly_profit_usd IS NOT NULL"),
       "| failed/shut:", q("SELECT COUNT(*) FROM v_businesses WHERE status IN ('failed','shut_down')"))
 
+# 4b. Records whose figure came from a TrustMRR 'recommended startups' panel on ANOTHER startup's page (skeptic_B audit)
+for nm in ["Nostalgiebuch","Setup Ai - Chart Analysis","Stealth Company (ai-photo-editor-app)","Karmable, Inc."]:
+    con.execute("""UPDATE businesses SET confidence='medium', notes=COALESCE(notes,'')||'; figure read from the recommended-startups panel on the source page (a different startup''s page); verify on the business''s own TrustMRR page' WHERE name=?""", (nm,))
+con.commit()
+
 # 5. Apply skeptic verdicts (Phase 7) if present: analysis/skeptic_verdicts.json = [{name, verdict, notes, extra_penalty, extra_penalty_reason}]
 import json
 SV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "analysis", "skeptic_verdicts.json")

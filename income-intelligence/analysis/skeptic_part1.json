@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Immigration language-test prep (TCF/TEF Canada, CELPIP)",
+  "verdict": "weakened",
+  "notes": "Single evidence record (663). Re-scrape of trustmrr.com/startup/freetcf.md: it is a Flutter MOBILE APP billed via RevenueCat (app-store fees 15%), not an SEO site; founded 2025-07; revenue peaked Sep-2026 $25.5k, then Oct $23.4k, Nov $20.2k, MRR -10.8%/30d; 1,042 subs (~$19.5 ARPU). App Store search shows 8+ TCF prep apps (TCFgo, OuiTCF, AceTCF, TCF Exam Hero, SmartPrep...), most launched 2025-26 at $10-20/mo: copycat saturation underway. Canada trimmed 2026/27 francophone targets (9.5->9%, 10->9.5%). Omitted: LLM+speech-scoring costs, native-French content and rubric calibration, exam-format changes, question-bank IP risk (France Education International), store refunds, very short lifetimes (users leave after the exam). First 100 customers need Apple Search Ads/ASO, not SEO. <2h/wk not credible in year 1 (content QA, support, review replies, ad tuning).",
+  "extra_penalty": 8,
+  "extra_penalty_reason": "Single outlier example; channel misattributed (app store, not SEO); evidence trending down; 8+ new copycat apps; AI-scoring cost/accuracy ignored.",
+  "fin_inputs": {
+   "price": "$19.99/mo or $49.99/3 mo (FreeTCF App Store listing via WebSearch); TCF Exam Hero CAD 14.99/mo",
+   "monthly_churn": "35-50% (assumption: exam-driven lifetimes of 2-3 months; ChartMogul AI <$50 GRR 23%/yr; RevenueCat AI monthly-plan 12-mo retention 6.1%)",
+   "new_customers_m1_6": "0, 5, 10, 20, 30, 40 (assumption: new app with ~$300/mo search ads; FreeTCF took ~6 months to reach ~$10k/mo)",
+   "cac": "$15-40 per paid sub via Apple Search Ads (assumption; no niche data found)",
+   "gross_margin": "~65-70% (15% store fee + est. $1-3/user/mo LLM+speech API)",
+   "fixed_costs": "$100-200/mo (hosting, APIs minimums, dev accounts) assumption",
+   "startup_cost": "$1,000-2,500 incl. native-French question writing (assumption; exceeds budget unless owner writes content)"
+  },
+  "better_alternative": "Same compulsory-exam pattern in a language test with fewer apps (e.g., TEF Canada-only or a Spanish/German citizenship test), or a one-time-purchase web course to avoid store fees; or buy a small existing TCF app on TrustMRR/Flippa."
+ },
+ {
+  "name": "Exam-prep course for a certification with weak incumbents (Tree Nerd pattern)",
+  "verdict": "weakened",
+  "notes": "Evidence audit: 561 Tree Nerd verified $40k/30d but founded 2025-12 (outlier), profit 95% is owner-entered, domain rating 6 with 10.6k visitors/mo -> traffic is NOT SEO (likely ads/social/community; channel unknown); founder appears to be an arborist (SME). 98 Spanish food-handler course (trustmrr startup-a66a92db7a72): verified but uses Google Ads+Instagram, revenue fell from $39.6k (Sep) to $26.2k (Nov), -28.5%/30d; market prices EUR15-50, so margin after ads unknown. 663 is a TCF subscription app (different model). 107 is a failed LinkedIn SaaS - irrelevant, should not be evidence. No specific certification chosen, so nothing is validated. Omitted: SME content cost, pass-guarantee refunds/chargebacks, exam-blueprint updates, ad spend (one-off sales need constant new buyers). ISA itself sells a practice exam; Mometrix, Udemy and 4+ apps compete in arborist prep.",
+  "extra_penalty": 7,
+  "extra_penalty_reason": "Unspecified niche; 1 of 4 evidence IDs irrelevant, 1 a different model; best example is a <12-month outlier with unknown (likely paid) acquisition; profit founder-entered.",
+  "fin_inputs": {
+   "price": "$99-199 one-time (Tree Nerd $60/$199/$229 per TrustMRR)",
+   "monthly_churn": "n/a one-time; assume 0-10% repeat/upsell revenue",
+   "new_customers_m1_6": "0, 3, 8, 15, 25, 35 (assumption, new site DR~0 relying on paid search + Reddit/Facebook trade groups)",
+   "cac": "$25-60 (assumption: Google CPC $5.42, ~10-20% landing-to-sale for high-intent exam terms; WordStream 2026)",
+   "gross_margin": "~90% before ads; 50-70% after ads (assumption)",
+   "fixed_costs": "$50-150/mo (LMS/hosting, email)",
+   "startup_cost": "$1,500-4,000 if SME content is bought (assumption); <$800 only if owner is the SME or uses rev-share SME"
+  },
+  "better_alternative": "Partner with a certified practitioner on rev-share for a mandatory exam with no app/course leader, sold as one-time web purchase; validate with a $300 search-ads test before building."
+ },
+ {
+  "name": "UK gas safety & EICR certificate app for sole-trader engineers (SEO)",
+  "verdict": "weakened",
+  "notes": "Only evidence is FireCert (9), a UK FIRE-alarm/emergency-lighting tool. Re-scrape confirms $5,403/30d, MRR $5,510, 46 subs (~$118 ARPU at GBP79-129), 882 visitors/mo, DR 26, growth flattening (Sep $4.7k, Oct $4.6k, Nov $5.5k); margin owner-entered. The gas/EICR market is a different price tier: Gas Engineer Software GBP18-32/mo, Tradecert GBP18, TestFast GBP15, SparkCerts GBP12, RhinoCert GBP14.99, iCertifi ~GBP80/yr, plus free cert apps. At the proposed GBP15-39 a new entrant needs ~4x FireCert's customer count for the same revenue. Omitted: BS 7671 amendment and Gas Safe form updates, accuracy liability, offline mobile app build cost (> $1k), UK GDPR, a PR-based owner with no UK trade network. New DR-0 site faces incumbents ranking for 'CP12 app'/'EICR software'. <2h/wk unlikely: reg updates, onboarding support, app-store releases.",
+  "extra_penalty": 10,
+  "extra_penalty_reason": "No direct evidence; analogue's price point does not transfer (commodity GBP12-32 market with 6+ tools); offline mobile build exceeds budget.",
+  "fin_inputs": {
+   "price": "GBP15-20/mo (~$20-25) to compete with Tradecert/TestFast (WebSearch)",
+   "monthly_churn": "3-5% (Recurly B2B 3.5%; sole traders churn more - assumption)",
+   "new_customers_m1_6": "0, 1, 2, 4, 6, 8 (assumption; FireCert went $234 -> $1.2k revenue in months 1-2 at 4x price)",
+   "cac": "$80-150 via Google Ads (assumption: CPC ~$5, 3-5% trial-to-paid)",
+   "gross_margin": "85-90% (hosting, PDF, SMS reminders)",
+   "fixed_costs": "$80-150/mo incl. Apple/Google dev accounts",
+   "startup_cost": "$1,500-5,000 for a usable offline app (assumption) unless owner builds it"
+  },
+  "better_alternative": "Copy FireCert's actual higher-priced niche shape (low-competition, multi-system compliance records at GBP79+) in a US/UK trade where no cheap cert app exists, rather than the crowded gas/EICR tier."
+ },
+ {
+  "name": "Niche B2B trade directory + job board (property-preservation pattern)",
+  "verdict": "weakened",
+  "notes": "Evidence shows decade-long ramps, not new-entrant outcomes. 64 Property Vendors (cached .md): founded 2018, 12-month revenue $35k (~$2.9k/mo), MRR $404, 26 subs - DB uses a peak 30d $3.8k. 81 country job board (re-scraped): founded 2011, 304k visitors/mo, $0.04/visitor, 70% margin, 12m avg $7.8k/mo - 15-year SEO asset. 443 Quiet Light fitness directory: 13 years old, $1M revenue, SDE (includes owner pay) - irrelevant scale. 760 JobBoardSearch (re-scraped): meta-directory whose founder has 10.9k X followers (founder-brand channel), MRR $499 from 1 sub, ~$2.6k/mo. Property preservation is already served (PropertyVendors claims largest board; Craigslist; servicer vendor-management depts). Omitted: two-sided cold start, spam/scam moderation, Google AI Overviews cutting directory clicks, payment disputes on job posts. First 100 paying listers require manual outreach/calls.",
+  "extra_penalty": 8,
+  "extra_penalty_reason": "Evidence is 8-15-year-old survivors; revenue mostly one-off posts; time-to-revenue and cold-start badly understated.",
+  "fin_inputs": {
+   "price": "$49-99 per job post; $29/mo featured listing (PropertyVendors-style; assumption)",
+   "monthly_churn": "8-12% on listing subs (assumption, SMB trades)",
+   "new_customers_m1_6": "0, 0, 1, 2, 3, 4 paying (assumption; Property Vendors averaged ~$2.9k/mo after 8 years)",
+   "cac": "~$0 cash, 5-10 h owner outreach per paying customer early (assumption)",
+   "gross_margin": "~90%",
+   "fixed_costs": "$30-80/mo (job-board SaaS/hosting)",
+   "startup_cost": "$300-800 (domain, job-board script, seed content)"
+  },
+  "better_alternative": "Acquire an existing small niche job board with traffic (Flippa/TrustMRR, often ~1.5-2.5x profit) instead of building from zero, or skip directories."
+ },
+ {
+  "name": "OSHA 300/300A/301 injury-log SaaS for small US contractors (SEO)",
+  "verdict": "eliminated",
+  "notes": "Zero direct evidence: the only cited ID is FireCert (9), a UK fire-certificate tool. Willingness to pay is weak: OSHA forms and the ITA submission portal are free; SafetyCulture is free up to 10 users; OSHA 300 Cloud ~$99/yr; LogStead $39+/mo; IncidentLog, Paperform templates. Price ceiling $99-299/yr means ~100-240 customers for $2k/mo. Demand is seasonal (Jan-Apr) so monthly plans churn after the 300A posting; most employers with <=10 staff are exempt and many <20 do not submit electronically. SEO for 'OSHA 300 log' is held by osha.gov, SafetyCulture and EHS suites; new pages rarely reach top 10 within a year (Ahrefs 1.74%). Rule risk: OSHA tried to roll back electronic submission in 2018 and is again in deregulatory mode (2025 proposals). Recordability guidance risks legal-advice framing and liability. Seasonal support spike conflicts with <2h/wk.",
+  "extra_penalty": 12,
+  "extra_penalty_reason": "No direct revenue evidence, free government alternative, low seasonal price ceiling, authority-dominated SEO, deregulation risk.",
+  "fin_inputs": {
+   "price": "$99-149/yr (OSHA 300 Cloud anchor)",
+   "monthly_churn": "annual plans; 30-45% non-renewal/yr (assumption, seasonal use)",
+   "new_customers_m1_6": "0, 1, 2, 3, 3, 4 outside Jan-Mar season (assumption)",
+   "cac": "$60-120 via Google Ads in season (assumption)",
+   "gross_margin": "~90%",
+   "fixed_costs": "$30-80/mo",
+   "startup_cost": "$300-1,000"
+  },
+  "better_alternative": "If US safety compliance is wanted, a niche where the regulation forces recurring paid records with a third party (e.g., backflow-test reporting) and verified revenue examples exist; otherwise drop."
+ },
+ {
+  "name": "Atlassian Forge app filling a Jira/Confluence gap",
+  "verdict": "weakened",
+  "notes": "Evidence is stale and unverified. 541 Agile Docs: re-scrape shows the IH post is dated 2020-11-07 (DB says 2026-12-15 - dating error), founder-reported, $4,149 MRR after 18 months, no profit data. 542 FE International $25k MRR is a search-result title only. No verified record. Positives checked: Atlassian's 2026 terms give 0% revenue share on the first $1M lifetime Forge revenue (Connect apps go to 20-25%); B2B per-user billing handled by Atlassian. Risks: Atlassian/Rovo AI shipping native features; discoverability tilted to apps with installs/reviews; required EULA, privacy policy, service desk, security SLAs; small teams pay $10-50/mo; Forge limits and API deprecations. ~18 months to $4k MRR = slow ramp. <2h/wk plausible only after maturity; security patching and B2B tickets remain.",
+  "extra_penalty": 5,
+  "extra_penalty_reason": "Only evidence is a 6-year-old founder post (misdated) and a title; native-feature/AI absorption risk. Partly offset by verified 0% rev-share on first $1M.",
+  "fin_inputs": {
+   "price": "~$3-5/user/mo tiered; avg paying install $30-60/mo (assumption from Atlassian tier pricing)",
+   "monthly_churn": "2-3% (B2B; Recurly B2B 3.5%; ChartMogul B2B NRR 82%)",
+   "new_customers_m1_6": "0, 1, 2, 3, 4, 5 paying installs (assumption; Agile Docs averaged ~$230 MRR growth/month)",
+   "cac": "~$0 (marketplace search); optional $0-200/mo marketplace promo",
+   "gross_margin": "~90-95% (0% rev share to $1M; Forge hosting; possible Forge usage charges - assumption)",
+   "fixed_costs": "$30-100/mo",
+   "startup_cost": "$300-1,000 if owner codes; $5-15k contractor otherwise (assumption)"
+  },
+  "better_alternative": "Among the list this is one of the better fits; prefer a Forge app for a compliance/export gap left by retiring Server/Connect apps, priced to hit $500+/mo per customer bands."
+ },
+ {
+  "name": "Shopify ops app (bulk price/catalogue editing or order consolidation)",
+  "verdict": "weakened",
+  "notes": "861 Rubix (re-scraped): verified $5.05k/30d but MRR $3.86k from 592 subs at $7.99-11.99 (~$6.5 ARPU), founded 2020 (6 years), 30d +47.7% is BFCM seasonality; owner selling 3-app portfolio for $180k. 402 Mergify (re-scraped Flippa): verified listing, $12.1k/mo profit, 2,243 subs, 4% churn, but seller states support takes 'less than 20 hours weekly' and growth uses Shopify App Store ads + Google Ads (CAC $10) - contradicts the <2h/wk claim. 490 Rush and 537 Zigpoll are founder-reported, different niches; Zigpoll figures conflict ($68k-142k). Bulk price editing has 15-19 listings, many free tiers (Easy Bulk Price Edit ~1,950 reviews), plus AI bulk editors and Shopify's native bulk editor. Omitted: Built-for-Shopify requirements, quarterly API versions, live-chat expectations, review management, refunds on bad bulk edits (data-loss liability).",
+  "extra_penalty": 7,
+  "extra_penalty_reason": "Low ARPU in a saturated category; the best example needs ~20 h/wk support and paid ads; growth figure seasonal.",
+  "fin_inputs": {
+   "price": "$9.99/mo (Rubix $7.99-11.99; Hyper $9.99)",
+   "monthly_churn": "4-6% (Mergify 4% per Flippa; assumption higher for new app)",
+   "new_customers_m1_6": "0, 3, 8, 12, 18, 25 paying (assumption; organic App Store search, many free competitors)",
+   "cac": "$0 organic; ~$10 with App Store ads (Mergify listing)",
+   "gross_margin": "~85-90% (0% Shopify share on first $1M; hosting)",
+   "fixed_costs": "$50-150/mo",
+   "startup_cost": "$300-1,500 if owner codes"
+  },
+  "better_alternative": "Pick a Shopify ops niche with fewer than 5 serious listings and higher ARPU (B2B/wholesale, compliance labels, market-specific tax/shipping), not bulk price editing."
+ },
+ {
+  "name": "Productized WordPress/WooCommerce maintenance for US small businesses",
+  "verdict": "weakened",
+  "notes": "Evidence double-counted: business_ids 75 and 562 are the same TrustMRR profile (anonymous-startup-28) - one example, not two. Re-read: established 2021, 23 clients via word of mouth, billing on Stripe only since June 2024, 12m revenue $50k (~$4.2k/mo incl. one-off projects), 96% margin owner-entered, ~12 h/month (~3 h/wk) - already above the 2 h target. Market low end is $29-39/mo (Seahawk, Hostinger-listed plans) vs WP Buffs $79+. Acquisition is outbound/referrals; from PR with no local network, the first 20 clients need cold email/calls (reply rates ~3.4%). Omitted: on-call emergencies (hacked sites, broken updates), liability for downtime/data loss, plugin licence costs, contractor costs if outsourced (kills 96% margin), key-person risk. Service work scales with clients; not low-involvement.",
+  "extra_penalty": 8,
+  "extra_penalty_reason": "Single example counted twice; owner time 3 h/wk in the only example; acquisition requires sales.",
+  "fin_inputs": {
+   "price": "$79-149/mo per site (between WP Buffs $79 and agency tiers; assumption)",
+   "monthly_churn": "2-3% (assumption; example retained 20-23 clients)",
+   "new_customers_m1_6": "0, 1, 1, 2, 2, 2 (assumption; outbound at ~3.4% reply rate, Instantly 2026)",
+   "cac": "$100-300 equivalent in owner time/outreach tools (assumption)",
+   "gross_margin": "90% self-delivered; 40-60% with contractor (assumption)",
+   "fixed_costs": "$50-150/mo (ManageWP/MainWP, backups, security plugins)",
+   "startup_cost": "$200-500"
+  },
+  "better_alternative": "Buy an existing WP maintenance client book (services sell ~1.2-1.5x profit) with a contractor attached, or avoid services given the 2 h/wk constraint."
+ },
+ {
+  "name": "NFPA 10 fire-extinguisher inspection app for small fire-protection contractors",
+  "verdict": "weakened",
+  "notes": "Only evidence is FireCert (9), a UK tool; three of the top-10 opportunities lean on this single record. The US niche is crowded with priced incumbents: InspectExtinguishers CAD 29-249/mo (unlimited users, free trial), FireInspected ~$49 with free tier, InspectNTrack (~$84/mo), Fire Inspect Hub $69/user, InspectOps $29-149, SafetyCulture $24/seat, plus suites (InspectPoint, ServiceTrade). Many AHJs require deficiency reporting through third-party portals (e.g., The Compliance Engine), adding integration work. Omitted: customer/asset import onboarding, tag/hydrotest rules by state, barcode hardware support, data-accuracy liability. Association/Capterra channels mean sales calls or paid listings; a DR-0 site will not rank quickly. <2h/wk not credible during onboarding of field-service customers.",
+  "extra_penalty": 9,
+  "extra_penalty_reason": "No direct evidence; at least 6 priced competitors incl. free tiers; onboarding-heavy B2B field service.",
+  "fin_inputs": {
+   "price": "$39-59/mo flat (assumption, under InspectExtinguishers Professional)",
+   "monthly_churn": "3-4% (Recurly B2B 3.5%)",
+   "new_customers_m1_6": "0, 0, 1, 2, 3, 3 (assumption)",
+   "cac": "$150-400 via Capterra PPC/Google Ads (assumption)",
+   "gross_margin": "~85-90%",
+   "fixed_costs": "$80-200/mo incl. listing fees",
+   "startup_cost": "$1,000-3,000 (mobile scanning app) assumption"
+  },
+  "better_alternative": "Pick one FireCert-like UK/US compliance-record niche only after finding a verified example in that exact trade; do not fan one analogue into three opportunities."
+ },
+ {
+  "name": "Google Workspace add-on: niche Sheets/Docs integration",
+  "verdict": "weakened",
+  "notes": "Verified examples are teams and shrinking. 787 Superjoin (re-scraped): VC-backed, 2-5 people, SOC 2 Type II, HubSpot-certified, 116 accounts; revenue fell from $16.6k (Jan-2026) to $10.5k (Nov); listed for sale at 2.3x. 582 Data Bloo (re-scraped): 2-5 people, Looker Studio connectors, revenue fell from $18.4k (Mar) to $7.6k (Nov), MRR -3.9%. 514 YAMM is a pre-2024 founder claim (DB lacks the year); 496 Sync2Sheets founder-reported via Starter Story. Omitted: annual CASA Tier 2 assessment for restricted scopes (~$540-720/yr, self-scan no longer accepted), OAuth verification, upstream API breakage, sync-error support, Gemini/native connectors and Coefficient/Supermetrics-type competitors. Integration glue requires monitoring two APIs; support tickets are where sync fails, so <2h/wk is optimistic.",
+  "extra_penalty": 7,
+  "extra_penalty_reason": "Both verified examples are multi-person, one VC-backed, both declining; YAMM data is old; security assessment and API-maintenance costs omitted.",
+  "fin_inputs": {
+   "price": "$10-30/mo per user (assumption, Sync2Sheets-style)",
+   "monthly_churn": "4-6% (assumption; SMB tools)",
+   "new_customers_m1_6": "0, 2, 4, 6, 8, 10 (assumption; marketplace search)",
+   "cac": "~$0 organic; $30-80 if ads",
+   "gross_margin": "~85% after hosting and CASA amortised",
+   "fixed_costs": "$80-150/mo incl. ~$45-60/mo CASA amortised",
+   "startup_cost": "$700-1,500 incl. first CASA assessment if restricted scopes"
+  },
+  "better_alternative": "Use non-restricted scopes only and target an app whose vendor has no native Sheets export; or prefer the Atlassian Forge route with 0% rev share."
+ }
+]
