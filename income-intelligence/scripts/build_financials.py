@@ -4,7 +4,7 @@ Every number the owner may change is a blue input cell on the finalist's sheet w
 in column G (and as a cell comment). Everything else is a live formula, so the workbook recalculates.
 
 Model per scenario (monthly, 36 months):
-  new_t      = 0 before launch, then new_per_month * (1+new_growth)^(t-launch-1)
+  new_t      = 0 before launch, then MIN(new_cap, new_per_month * (1+new_growth)^(t-launch-1))
   churned_t  = active_{t-1} * churn            (churn = 1 for one-off products: each sale is a new customer)
   active_t   = active_{t-1} + new_t - churned_t
   revenue_t  = active_t * price
@@ -40,6 +40,7 @@ PARAMS = [  # key, label, number format, is_key_assumption
     ("churn", "Monthly churn (%) — 100% = one-off purchase", PCT, True),
     ("new_per_month", "New customers in first selling month", NUM, True),
     ("new_growth", "Monthly growth in new customers (%)", PCT, True),
+    ("new_cap", "Ceiling on new customers per month (market / channel capacity)", NUM, True),
     ("cac", "Blended acquisition cost per new customer ($)", CUR, True),
     ("fixed_opex", "Fixed operating costs per month ($)", CUR, False),
     ("startup_cost", "Startup / validation cost, month 0 ($)", CUR, False),
@@ -91,7 +92,7 @@ for f in inp["finalists"]:
         ("contrib", "Contribution per customer per month ($)", lambda j: f"={ref[('price',j)]}*({ref[('gross_margin',j)]}-{ref[('fee_pct',j)]})", CUR),
         ("life", "Expected customer lifetime (months) = 1/churn", lambda j: f"=IF({ref[('churn',j)]}>0,1/{ref[('churn',j)]},0)", '0.0'),
         ("ltv", "Customer lifetime value, LTV ($) = contribution / churn", lambda j: f"=IF({ref[('churn',j)]}>0,{{c}}/{ref[('churn',j)]},0)", CUR),
-        ("ltvcac", "LTV : CAC", lambda j: f"=IF({ref[('cac',j)]}>0,{{l}}/{ref[('cac',j)]},0)", MULT),
+        ("ltvcac", "LTV : CAC", lambda j: f'=IF({ref[("cac",j)]}>0,{{l}}/{ref[("cac",j)]},"no paid CAC")', MULT),
         ("payback", "CAC payback (months of contribution)", lambda j: f"=IF({{c}}>0,{ref[('cac',j)]}/{{c}},0)", '0.0'),
     ]
     for i, (key, label, fn, fmt) in enumerate(rows):
@@ -117,7 +118,7 @@ for f in inp["finalists"]:
     ws.cell(r + 2 + len(TARGETS), 1, "Read: active paying customers required; 'unreachable' = each customer's contribution doesn't cover the cost of replacing churn.").font = NOTE
     # ---- stress tests on Base (steady state at Base acquisition volume)
     r = r + 4 + len(TARGETS)
-    ws.cell(r, 1, "Stress tests on Base case (steady state: active = new per month / churn; profit = active × contribution − new × CAC − fixed)").font = BOLD
+    ws.cell(r, 1, "Stress tests on Base case (steady state: active = new_cap per month / churn; profit = active × contribution − new × CAC − fixed)").font = BOLD
     heads = ["Stress", "Price", "Churn", "New/mo", "CAC", "Fees", "Steady-state customers", "Steady-state monthly profit", "LTV:CAC"]
     for i, h in enumerate(heads): hdr(ws, r + 1, 1 + i, h)
     for col in "HI": ws.column_dimensions[col].width = 16
@@ -135,13 +136,13 @@ for f in inp["finalists"]:
         ws.cell(rr, 1, name)
         ws.cell(rr, 2, f"={ref[('price',1)]}*{pm}").number_format = CUR
         ws.cell(rr, 3, f"=MIN(1,{ref[('churn',1)]}*{cm})").number_format = PCT
-        ws.cell(rr, 4, f"={ref[('new_per_month',1)]}*{nm}").number_format = NUM
+        ws.cell(rr, 4, f"={ref[('new_cap',1)]}*{nm}").number_format = NUM
         ws.cell(rr, 5, f"={ref[('cac',1)]}*{am}").number_format = CUR
         ws.cell(rr, 6, f"={ref[('fee_pct',1)]}+{fadd}").number_format = PCT
         ws.cell(rr, 7, f"=IF(C{rr}>0,D{rr}/C{rr},0)").number_format = NUM
         ws.cell(rr, 8, f"=G{rr}*B{rr}*({ref[('gross_margin',1)]}-F{rr})-D{rr}*E{rr}-{ref[('fixed_opex',1)]}").number_format = CUR
-        ws.cell(rr, 9, f"=IF(AND(E{rr}>0,C{rr}>0),B{rr}*({ref[('gross_margin',1)]}-F{rr})/C{rr}/E{rr},0)").number_format = MULT
-    ws.cell(r + 2 + len(stresses), 1, "Steady state ignores growth in new customers; it shows where the business settles if acquisition volume stays at the first-month level.").font = NOTE
+        ws.cell(rr, 9, f'=IF(AND(E{rr}>0,C{rr}>0),B{rr}*({ref[("gross_margin",1)]}-F{rr})/C{rr}/E{rr},"no paid CAC")').number_format = MULT
+    ws.cell(r + 2 + len(stresses), 1, "Steady state assumes new customers settle at the Base ceiling (new_cap) per month; it shows where the business plateaus.").font = NOTE
     # ---- 36-month projections
     r = r + 4 + len(stresses)
     proj = {}
@@ -161,7 +162,7 @@ for f in inp["finalists"]:
             col, c = 2 + m, L(2 + m)
             prev = L(1 + m)
             t = m + 1
-            ws[f"{c}{R['New customers']}"] = f"=IF({t}<={ref[('launch_lag',j)]},0,{ref[('new_per_month',j)]}*(1+{ref[('new_growth',j)]})^({t}-{ref[('launch_lag',j)]}-1))"
+            ws[f"{c}{R['New customers']}"] = f"=IF({t}<={ref[('launch_lag',j)]},0,MIN({ref[('new_cap',j)]},{ref[('new_per_month',j)]}*(1+{ref[('new_growth',j)]})^({t}-{ref[('launch_lag',j)]}-1)))"
             ws[f"{c}{R['Churned customers']}"] = "=0" if m == 0 else f"={prev}{R['Active customers']}*{ref[('churn',j)]}"
             ws[f"{c}{R['Active customers']}"] = (f"={c}{R['New customers']}" if m == 0 else
                 f"={prev}{R['Active customers']}+{c}{R['New customers']}-{c}{R['Churned customers']}")

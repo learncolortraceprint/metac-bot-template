@@ -1,0 +1,1142 @@
+{
+ "finalists": [
+  {
+   "sheet": "F1 Lang-test prep",
+   "name": "Immigration language-test prep (TCF/TEF Canada, CELPIP)",
+   "description": "Subscription web/mobile practice app; AI-scored speaking/writing. Evidence: FreeTCF (TrustMRR verified ~$20k/30d, declining; app-store sold).",
+   "params": {
+    "price": {
+     "v": [
+      15,
+      20,
+      25
+     ],
+     "src": "FreeTCF $19.99/mo; TCF Exam Hero CAD 14.99/mo (skeptic_A web check)."
+    },
+    "gross_margin": {
+     "v": [
+      0.8,
+      0.85,
+      0.88
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.15,
+      0.15,
+      0.04
+     ],
+     "src": "15% App Store/Play small-business rate (Cons/Base); Optimistic sells on the web via Stripe ~4%."
+    },
+    "churn": {
+     "v": [
+      0.5,
+      0.4,
+      0.3
+     ],
+     "src": "Exam-driven lifetimes of 2-3 months (skeptic_A ASSUMPTION); RevenueCat AI monthly-plan 12-mo retention 6.1%."
+    },
+    "new_per_month": {
+     "v": [
+      2,
+      5,
+      8
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.15,
+      0.3,
+      0.35
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      30,
+      60,
+      150
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      40,
+      25,
+      15
+     ],
+     "src": "Apple Search Ads ASSUMPTION $15-40/sub (skeptic_A; no niche data)."
+    },
+    "fixed_opex": {
+     "v": [
+      200,
+      150,
+      150
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      2500,
+      1500,
+      1000
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      3,
+      2,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Content refresh when exam formats change; support; app updates."
+    }
+   }
+  },
+  {
+   "sheet": "F2 Exam-prep course",
+   "name": "Exam-prep course for a compulsory certification with weak incumbents (Tree Nerd pattern)",
+   "description": "One-time web course for a licence/certification exam. Evidence: Tree Nerd Academy (verified ~$40k/30d, $307k/12mo, one outlier); Spanish food-handler course (verified, declining).",
+   "params": {
+    "price": {
+     "v": [
+      99,
+      149,
+      199
+     ],
+     "src": "Tree Nerd $60/$199/$229 one-time (TrustMRR)."
+    },
+    "gross_margin": {
+     "v": [
+      0.9,
+      0.92,
+      0.95
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "One-time purchase: churn = 100% (each sale is a new customer). Upsells ignored."
+    },
+    "new_per_month": {
+     "v": [
+      2,
+      3,
+      5
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.2,
+      0.35,
+      0.4
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      15,
+      40,
+      120
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      60,
+      40,
+      25
+     ],
+     "src": "Paid search CPC ~$5.42, 10-20% landing-to-sale on high-intent exam terms (skeptic_A ASSUMPTION)."
+    },
+    "fixed_opex": {
+     "v": [
+      100,
+      80,
+      80
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      4000,
+      2000,
+      1000
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      3,
+      2,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      3,
+      2,
+      1.5
+     ],
+     "src": "Answer learner questions, refresh when exam blueprint changes, ad account checks. SME on revenue share."
+    }
+   }
+  },
+  {
+   "sheet": "F3 Atlassian app",
+   "name": "Atlassian Forge app filling a Jira/Confluence gap",
+   "description": "Per-user tiered app sold and billed by Atlassian Marketplace. Evidence: Agile Docs (founder-reported $4.1k MRR, 2020), $25k-MRR Atlassian app sold via FE International (title only).",
+   "params": {
+    "price": {
+     "v": [
+      30,
+      45,
+      60
+     ],
+     "src": "Average paying install $30-60/mo from Atlassian per-user tiers (skeptic_A ASSUMPTION)."
+    },
+    "gross_margin": {
+     "v": [
+      0.9,
+      0.93,
+      0.95
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.16,
+      0.0,
+      0.0
+     ],
+     "src": "Atlassian: 0% revenue share on first $1M lifetime Forge revenue (2026 terms, agent_platforms); Conservative assumes the standard 16% share applies."
+    },
+    "churn": {
+     "v": [
+      0.03,
+      0.025,
+      0.02
+     ],
+     "src": "B2B 2-3%/mo (Recurly B2B 3.5%; skeptic_A)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      1,
+      2
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.05,
+      0.1,
+      0.12
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      4,
+      8,
+      15
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      20,
+      0,
+      0
+     ],
+     "src": "Marketplace search ≈ $0; Conservative adds marketplace promo spend."
+    },
+    "fixed_opex": {
+     "v": [
+      100,
+      60,
+      50
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      1000,
+      600,
+      300
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      3,
+      2,
+      1.5
+     ],
+     "src": "Marketplace support tickets, Atlassian API/Forge platform changes, security questionnaires."
+    }
+   }
+  },
+  {
+   "sheet": "F4 Shopify app",
+   "name": "Shopify ops app in a narrow, under-served sub-niche",
+   "description": "Utility app sold through the Shopify App Store. Evidence: Rubix Bulk Price Editor (verified ~$5k/30d), Mergify (Flippa, $12.1k/mo profit, seller says <20 h/wk support).",
+   "params": {
+    "price": {
+     "v": [
+      9.99,
+      12,
+      19
+     ],
+     "src": "Rubix $7.99-11.99; Hyper $9.99 (skeptic_A)."
+    },
+    "gross_margin": {
+     "v": [
+      0.85,
+      0.88,
+      0.9
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "src": "Shopify App Store: 0% revenue share on first $1M lifetime (BENCHMARKS)."
+    },
+    "churn": {
+     "v": [
+      0.07,
+      0.05,
+      0.04
+     ],
+     "src": "Mergify 4%/mo churn (Flippa listing); higher for a new app (skeptic_A)."
+    },
+    "new_per_month": {
+     "v": [
+      2,
+      3,
+      5
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.15,
+      0.25,
+      0.25
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      15,
+      30,
+      60
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      10,
+      5,
+      3
+     ],
+     "src": "Organic App Store search ~$0; App Store ads ~$10/install-to-paid (Mergify listing)."
+    },
+    "fixed_opex": {
+     "v": [
+      150,
+      100,
+      80
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      1500,
+      800,
+      300
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      3,
+      2,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      5,
+      3,
+      2
+     ],
+     "src": "Support tickets and 1-3 star reviews (billing disputes), Shopify API version upgrades."
+    }
+   }
+  },
+  {
+   "sheet": "F5 Trade directory",
+   "name": "Niche B2B trade directory + job board (property-preservation pattern)",
+   "description": "Paid listings and job posts in one trade. Evidence: Property Vendors (verified, ~$2.9k/mo over 12 months after 8 years).",
+   "params": {
+    "price": {
+     "v": [
+      49,
+      59,
+      79
+     ],
+     "src": "Average revenue per paying advertiser/poster per month (skeptic_A ASSUMPTION from $49-99 posts, $29/mo featured)."
+    },
+    "gross_margin": {
+     "v": [
+      0.9,
+      0.9,
+      0.92
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      0.12,
+      0.1,
+      0.08
+     ],
+     "src": "SMB trade listing subscriptions 8-12%/mo (skeptic_A ASSUMPTION)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      1,
+      2
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.1,
+      0.15,
+      0.15
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      3,
+      6,
+      12
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      80,
+      50,
+      30
+     ],
+     "src": "Cash + outreach-time equivalent per paying customer (skeptic_A ASSUMPTION)."
+    },
+    "fixed_opex": {
+     "v": [
+      80,
+      50,
+      50
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      800,
+      500,
+      300
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      5,
+      3,
+      2
+     ],
+     "src": "Moderating listings, data upkeep, early outreach; cold-start content seeding."
+    }
+   }
+  },
+  {
+   "sheet": "F6 UK gas-EICR app",
+   "name": "UK gas safety & EICR certificate app for sole-trader engineers",
+   "description": "Mobile/web certificate app. Evidence: FireCert (verified ~$5.5k MRR, 46 subs at ~£79-129, different trade).",
+   "params": {
+    "price": {
+     "v": [
+      20,
+      25,
+      32
+     ],
+     "src": "Gas Engineer Software £18-32/mo, Tradecert £18, TestFast £15 (skeptic_A web check)."
+    },
+    "gross_margin": {
+     "v": [
+      0.85,
+      0.87,
+      0.9
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      0.05,
+      0.04,
+      0.03
+     ],
+     "src": "B2B sole traders 3-5%/mo (skeptic_A)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      1,
+      2
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.15,
+      0.2,
+      0.25
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      6,
+      10,
+      20
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      150,
+      100,
+      80
+     ],
+     "src": "Google Ads, CPC ~$5, 3-5% trial-to-paid (skeptic_A ASSUMPTION)."
+    },
+    "fixed_opex": {
+     "v": [
+      150,
+      100,
+      100
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      5000,
+      2500,
+      1000
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Regulation/form updates (BS 7671, Gas Safe), support, certificate-accuracy liability."
+    }
+   }
+  },
+  {
+   "sheet": "F7 Patent drawings",
+   "name": "AI patent-drawing generator for solo patent agents",
+   "description": "AI SaaS for professional buyers. Evidence: PatentFig (verified ~$6k/30d, Stripe key stale since 2026-07).",
+   "params": {
+    "price": {
+     "v": [
+      40,
+      40,
+      49
+     ],
+     "src": "PatentFig Pro $40/mo (TrustMRR)."
+    },
+    "gross_margin": {
+     "v": [
+      0.55,
+      0.65,
+      0.7
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      0.11,
+      0.09,
+      0.07
+     ],
+     "src": "AI-native <$50/mo GRR 23%/yr ≈ 9-11%/mo (BENCHMARKS via skeptic_B)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      1,
+      2
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.15,
+      0.2,
+      0.25
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      5,
+      8,
+      15
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      60,
+      40,
+      30
+     ],
+     "src": "Some Google Ads on 'patent drawing' terms (skeptic_B ASSUMPTION)."
+    },
+    "fixed_opex": {
+     "v": [
+      150,
+      150,
+      120
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      1500,
+      900,
+      600
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      3,
+      2,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Model/prompt maintenance, output QA complaints, rule changes (USPTO drawing standards)."
+    }
+   }
+  },
+  {
+   "sheet": "F8 Workspace add-on",
+   "name": "Google Workspace add-on: niche Sheets/Docs integration",
+   "description": "Marketplace add-on, per-user subscription. Evidence: YAMM (pre-2024 founder claim), Sync2Sheets ($9k MRR solo, founder), Superjoin/Data Bloo (verified, declining, small teams).",
+   "params": {
+    "price": {
+     "v": [
+      10,
+      15,
+      25
+     ],
+     "src": "Sync2Sheets-style $10-30/user/mo (skeptic_A ASSUMPTION)."
+    },
+    "gross_margin": {
+     "v": [
+      0.8,
+      0.85,
+      0.88
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~4%; Google takes no marketplace share. Gross margin includes ~$45-60/mo amortised CASA security assessment."
+    },
+    "churn": {
+     "v": [
+      0.06,
+      0.05,
+      0.04
+     ],
+     "src": "SMB tools 4-6%/mo (skeptic_A ASSUMPTION)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      2,
+      3
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.15,
+      0.2,
+      0.2
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      8,
+      12,
+      25
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      20,
+      5,
+      0
+     ],
+     "src": "Marketplace search ~$0 organic; $30-80 with ads (skeptic_A)."
+    },
+    "fixed_opex": {
+     "v": [
+      150,
+      120,
+      100
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      1500,
+      1000,
+      700
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      4,
+      2,
+      1.5
+     ],
+     "src": "Google API/OAuth changes, annual security assessment, support."
+    }
+   }
+  },
+  {
+   "sheet": "F9 Chart API",
+   "name": "Chart/image rendering API for no-code automations",
+   "description": "Developer API sold by subscription. Evidence: Image-Charts (verified $6k MRR, 48 subs, 9 years, lumpy annual renewals).",
+   "params": {
+    "price": {
+     "v": [
+      29,
+      29,
+      39
+     ],
+     "src": "Below Image-Charts $89 and near QuickChart Pro $40 (skeptic_B)."
+    },
+    "gross_margin": {
+     "v": [
+      0.9,
+      0.9,
+      0.92
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      0.05,
+      0.04,
+      0.03
+     ],
+     "src": "B2B dev tool ~3.5-4%/mo (skeptic_B)."
+    },
+    "new_per_month": {
+     "v": [
+      0.5,
+      1,
+      1.5
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.1,
+      0.2,
+      0.2
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      2,
+      3,
+      6
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      0,
+      0,
+      0
+     ],
+     "src": "Organic only: Zapier/Make directories + long-tail SEO (skeptic_B)."
+    },
+    "fixed_opex": {
+     "v": [
+      80,
+      60,
+      60
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      600,
+      400,
+      300
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      2,
+      1.5,
+      1
+     ],
+     "src": "Uptime incidents, abuse/rate-limit handling, rare support."
+    }
+   }
+  },
+  {
+   "sheet": "F10 WP maintenance",
+   "name": "Productized WordPress/WooCommerce maintenance for US small businesses",
+   "description": "Monthly care plan per site. Evidence: one TrustMRR WP maintenance service (verified ~$3.2k MRR, 23 clients, owner ~3 h/wk; listed twice in sources).",
+   "params": {
+    "price": {
+     "v": [
+      79,
+      99,
+      149
+     ],
+     "src": "Between WP Buffs $79 and agency tiers (skeptic_A ASSUMPTION)."
+    },
+    "gross_margin": {
+     "v": [
+      0.85,
+      0.9,
+      0.9
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~2.9%+$0.30 ≈ 4% of revenue on web checkout (BENCHMARKS fees table); app-store/platform shares noted per finalist."
+    },
+    "churn": {
+     "v": [
+      0.04,
+      0.03,
+      0.02
+     ],
+     "src": "Example retained 20-23 clients (skeptic_A ASSUMPTION 2-3%/mo)."
+    },
+    "new_per_month": {
+     "v": [
+      0.5,
+      1,
+      1
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.05,
+      0.1,
+      0.15
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      1.5,
+      2,
+      4
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      300,
+      200,
+      100
+     ],
+     "src": "Outbound at ~3.4% cold-email reply rate; owner time valued as CAC (BENCHMARKS, skeptic_A)."
+    },
+    "fixed_opex": {
+     "v": [
+      100,
+      100,
+      80
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      500,
+      300,
+      200
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      3,
+      2,
+      1
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      5,
+      3,
+      2
+     ],
+     "src": "Hours scale with client count: updates, incident response, client emails. Founder-dependent service."
+    }
+   }
+  },
+  {
+   "sheet": "A1 Backup SaaS",
+   "name": "ALTERNATE: Backup SaaS for a growing no-code platform (Podio pattern)",
+   "description": "Scheduled backup/restore for one platform, sold via its marketplace. Evidence: Cloud Backup for Podio (verified $2.3k MRR, $366k lifetime, single example).",
+   "params": {
+    "price": {
+     "v": [
+      15,
+      25,
+      39
+     ],
+     "src": "ASSUMPTION: $10-50/mo range in opportunity record; Podio backup example pricing not captured."
+    },
+    "gross_margin": {
+     "v": [
+      0.8,
+      0.85,
+      0.88
+     ],
+     "src": "Hosting/API/LLM/content costs. ASSUMPTION calibrated to TrustMRR owner-entered margins (often 85-95%, owner-entered, so discounted)."
+    },
+    "fee_pct": {
+     "v": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "src": "Stripe ~4%; marketplace share depends on chosen platform (ASSUMPTION)."
+    },
+    "churn": {
+     "v": [
+      0.04,
+      0.03,
+      0.02
+     ],
+     "src": "Data-protection tools are sticky; B2B 2-4%/mo (ASSUMPTION, lead review)."
+    },
+    "new_per_month": {
+     "v": [
+      1,
+      2,
+      3
+     ],
+     "src": "ASSUMPTION for a brand-new entrant with no domain authority (skeptic review inputs); only ~1.74% of new pages reach Google top 10 within a year (Ahrefs via BENCHMARKS.md)."
+    },
+    "new_growth": {
+     "v": [
+      0.1,
+      0.15,
+      0.2
+     ],
+     "src": "ASSUMPTION: ramp from first-month volume toward the ceiling."
+    },
+    "new_cap": {
+     "v": [
+      5,
+      10,
+      20
+     ],
+     "src": "ASSUMPTION: plausible long-run monthly new customers from the channel for a solo operator; Optimistic approaches the cited evidence business."
+    },
+    "cac": {
+     "v": [
+      10,
+      0,
+      0
+     ],
+     "src": "Marketplace listing search ~$0 (ASSUMPTION)."
+    },
+    "fixed_opex": {
+     "v": [
+      100,
+      80,
+      80
+     ],
+     "src": "Hosting, email, tools, developer accounts. ASSUMPTION from skeptic review."
+    },
+    "startup_cost": {
+     "v": [
+      1200,
+      800,
+      500
+     ],
+     "src": "MVP + validation spend; Conservative includes paying a contractor or subject expert. ASSUMPTION from skeptic review."
+    },
+    "launch_lag": {
+     "v": [
+      4,
+      3,
+      2
+     ],
+     "src": "Months of build/validation before first sale. ASSUMPTION."
+    },
+    "owner_hours": {
+     "v": [
+      3,
+      2,
+      1
+     ],
+     "src": "Monitoring failed jobs, restore requests, platform API changes, security questionnaires."
+    }
+   }
+  }
+ ],
+ "method_notes": [
+  "Inputs and sources: analysis/finance_inputs.json (generated by scripts/finance_inputs.py).",
+  "Conservative sits near survivorship-adjusted base rates; Base follows the skeptic reviewers' realistic inputs; Optimistic approaches the cited evidence businesses.",
+  "Not modelled: income tax (Puerto Rico Act 60 eligibility unconfirmed), the owner's own time, refunds/chargebacks beyond gross margin, currency effects."
+ ]
+}

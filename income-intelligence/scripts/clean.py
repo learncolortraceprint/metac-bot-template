@@ -95,3 +95,13 @@ if os.path.exists(SV):
             (v["verdict"], v.get("notes"), pen, reasons, pen, v["name"]))
         n += 1
     con.commit(); print("skeptic verdicts applied:", n)
+
+# 6. Fairness: opportunities no skeptic reviewed get a provisional penalty = median skeptic extra penalty,
+#    so reviewed and unreviewed items rank on equal footing (Phase 7). Clearly labelled; replaced if later reviewed.
+if os.path.exists(SV):
+    import statistics
+    med = statistics.median([(x.get("extra_penalty") or 0) for x in json.load(open(SV))])
+    con.execute("""UPDATE opportunities SET skeptic_verdict='not reviewed (provisional penalty)', penalty=COALESCE(penalty,0)+?,
+        penalty_reasons=COALESCE(penalty_reasons,'')||?, total_score=total_score-? WHERE skeptic_verdict IS NULL""",
+        (med, f"; provisional -{med}: median skeptic penalty, not individually reviewed", med))
+    con.commit(); print("provisional penalty applied to unreviewed opportunities:", med)

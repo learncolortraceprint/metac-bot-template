@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Mobile B2B app for independent car dealers (inventory/profit tracker)",
+  "verdict": "weakened",
+  "notes": "[skeptic_C] Single example 837 (re-scraped trustmrr.com/startup/car-dealer-tracker.md): verified via RevenueCat but tiny and young. Founded 2025-07 (UAE); monthly revenue $142-586 Jan-Aug 2026, jumped to $1.8k Sep, $2.1k Nov; 30d $3.4k includes annual plans ($189/$490/yr), current MRR only $1,657 from 92 subs; 164 web visitors/mo; 85% margin owner-entered; listed for sale 2026-12-15 at $119k. Solo dev ships iOS+Android+Web, 17 languages, AI voice/photo, MCP server (194 GitHub contributions/30d): not low effort. Competitors: Loturn $99/mo, free Car Inventory To Go, FlipTrack, DMS suites (Frazer, DealerCenter). First 100 customers: ASO + dealer Facebook groups; took this founder ~14 months to reach 92. <2h/wk only after build; recurring tasks: app-store reviews/updates (2 stores), support, OS updates, VIN/auction integrations. Reasonable low-touch fit but small TAM per app.",
+  "extra_penalty": 8,
+  "extra_penalty_reason": "Single young verified example (MRR $1.7k), 30d revenue inflated by annual renewals, profit owner-entered, incumbent already multi-platform and for sale; clone race on ASO.",
+  "fin_inputs": {
+   "price": "$24.49/mo solo, $49/mo dealership; annual $189/$490 (Car Dealer Tracker pricing on TrustMRR page)",
+   "monthly_churn": "5-7% (assumption; SMB B2B app via app store; Recurly B2B avg 3.5% + small-dealer failure rate)",
+   "new_customers_m1_6": "0, 2, 4, 6, 8, 10 (assumption; 837 reached 92 paid subs in ~17 months)",
+   "cac": "$0-60 (organic ASO; Apple Search Ads assumption)",
+   "gross_margin": "~80% (15% store fee + Supabase/hosting; 837 claims 85%)",
+   "fixed_costs": "$60-120/mo (Apple/Google dev accounts, Supabase, RevenueCat free tier) assumption",
+   "startup_cost": "$300-1,000 (dev accounts, design; owner builds) assumption"
+  },
+  "better_alternative": "Buy Car Dealer Tracker itself only if price falls toward 1-1.5x revenue, or build a web-first version targeting US car flippers with SEO ('car flipping profit calculator') to avoid 15% store fee."
+ },
+ {
+  "name": "Multi-state commercial pesticide applicator exam prep",
+  "verdict": "weakened",
+  "notes": "[skeptic_C] No direct evidence: sole ID 561 Tree Nerd Academy is ISA arborist prep (one-time $60-229), founded 2025-12, founder is an SME, DR 6 (traffic not SEO), margin owner-entered (see skeptic_A). Pesticide market checks: Clemson commercial core prep $75; Illinois/Vermont/Utah/Texas extension courses; Univ. Nevada Reno free practice tests; Udemy tests; state core exam fees $26-50 (PA, FL). Content burden is large: every state has its own core + 10-20 categories, manuals updated by states; wrong answers create liability/refund claims. Buyers are often employers who pay for the cheapest extension course. One-off, seasonal (spring licensing). First 100: SEO on '[state] pesticide exam practice test' + pest-control company outreach; extension sites rank top. <2h/wk not credible while adding states; fine once 2-3 states are built. Spanish-language practice for TX/FL/CA is the one real gap.",
+  "extra_penalty": 9,
+  "extra_penalty_reason": "Zero direct revenue evidence (analogue is a different trade, single outlier); multi-state content upkeep; extension courses and free tests set a low price ceiling; one-off and seasonal.",
+  "fin_inputs": {
+   "price": "$39-69 one-time per state bundle (assumption anchored to Clemson $75, extension $25-119)",
+   "monthly_churn": "n/a one-time; optional $5/mo renewal plan with ~40% monthly churn (assumption)",
+   "new_customers_m1_6": "0, 3, 8, 12, 15, 20 (assumption; one state, Spanish+English, SEO only)",
+   "cac": "$0 SEO; $20-40 via Google Ads (assumption; WordStream CPL $66.69 all-industry)",
+   "gross_margin": "~90% (Stripe 2.9%+$0.30, hosting)",
+   "fixed_costs": "$30-60/mo hosting + quiz platform (assumption)",
+   "startup_cost": "$300-1,000 (question writing for one state core + 2 categories; owner time heavy) assumption"
+  },
+  "better_alternative": "Start with one large state in Spanish (TX or FL structural/lawn categories) and sell B2B seat packs to pest-control firms; or pick a single national exam (e.g., NRPP/ISA-type) with one syllabus."
+ },
+ {
+  "name": "Online certified-mail/letter sending for US small businesses",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence 675 (re-scraped trustmrr.com/startup/send-letters-online-uk.md) is a UK service (Royal Mail, from GBP2.99), founded 2026-05, MRR $0 (pay-per-letter, not recurring), revenue peaked Aug $5.8k then Oct $4.0k, Nov $4.4k; no margin data. Wrong country, and DB lists it under Legal without noting UK. US is crowded: LetterStream, The LetterPilot ($11 certified, $13 with e-return receipt), Certified Mail Labels ($6.99 self-print), SimpleCertifiedMail, Click2Mail, Mailform. API cost floor: Lob ~$0.90 letter + $6.70 certified + $2.62 e-RR = ~$10.2 before Stripe, so gross margin ~$1-3/letter at market prices. Omitted: USPS rate changes twice yearly, failed/returned pieces, legal-deadline liability (evictions, notices), refund disputes, PII handling. SEO for 'send certified mail online' is held by incumbents and USPS content. Not recurring; landlords mail sporadically.",
+  "extra_penalty": 11,
+  "extra_penalty_reason": "Evidence is a UK business with no margin data; US unit economics ~$1-3/letter after API+USPS fees; crowded SEO; non-recurring; deadline liability.",
+  "fin_inputs": {},
+  "better_alternative": "White-label certified-mail tracking/proof archive add-on for an existing vertical (property-management or HOA software) where volume is recurring, or skip."
+ },
+ {
+  "name": "Short-term-rental compliance/permit tracker for hosts",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence mismatch: 448 and 450 are Quiet Light broker cards for STR data/management SaaS (one 10 years old, $412k revenue), figures are SDE (adds back owner pay), not permit trackers; no direct example of a paid host permit tracker exists in the DB. Competition already arriving inside host PMS: HostReady (Hostfully/OwnerRez/Lodgify integrations, permit/tax change monitoring, renewal reminders), STR Comply via Hospitable (23 US markets), StayRule; cities' own portals (Accela, Cloudpermit, Granicus) send renewal notices. The product's value is rule accuracy per city, which needs continuous human research (NYC LL18, LA, Texas cities change yearly) and creates liability if a host is fined. Individual hosts are price sensitive and churn when they quit hosting. <2h/wk impossible at more than 2-3 cities. First 100: city SEO + BiggerPockets threads; slow.",
+  "extra_penalty": 12,
+  "extra_penalty_reason": "No direct evidence (analogues are SDE-based STR PMS listings); PMS-integrated competitors and government portals cover reminders; per-city rule upkeep is manual and liability-bearing.",
+  "fin_inputs": {},
+  "better_alternative": "Sell a data feed of permit rules to PMS platforms only if you have a regulatory data source; otherwise prefer a niche with one national rule set."
+ },
+ {
+  "name": "HACCP digital food-safety logs for independent restaurants",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence 101 (re-scraped starterstory.com/stories/fooddocs) is a Nov-2022 interview (DB dated 2026-12-15: dating error): $40k/mo REVENUE (not profit), 2 founders + 20 employees, grant/VC-style funding, began with direct sales, then 12 months of SEO to ~100k visits; staff reach out to every signup. Not a solo-operator analogue. Market now crowded and cheap: FoodDocs from $79/site/mo, PassMyKitchen $29 with free version, HACCP Nexus EUR12/mo, ChefComply $59.99, Kitchen HACCP Logs (free iOS), SafetyCulture free to 10 users, Jolt/ComplianceMate with sensors. Omitted: restaurant failure/churn, staff training, tablet setup, sensor hardware questions, Spanish support, health-dept rule variation by county. Opportunity itself lists onboarding calls: fails <2h/wk. First 100 restaurants need local sales or paid ads (CPL ~$67).",
+  "extra_penalty": 11,
+  "extra_penalty_reason": "Stale (2022) snippet evidence of a funded 22-person team; revenue not profit; crowded at $0-29; onboarding/churn make <2h/wk non-credible.",
+  "fin_inputs": {},
+  "better_alternative": "Template/printable HACCP plan packs (one-off digital product) or a narrow add-on for food trucks with commissary-required logs; lower support load."
+ },
+ {
+  "name": "Website uptime/SSL/cron monitoring for agencies",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence: 102 Oh Dear is founder-reported $1M ARR (revenue, not profit) after ~8 years by two founders with large Laravel/PHP audiences (open source, blogs, conferences); founders say growth was 'very slow for years' and Google Ads 'made no meaningful difference'. 158 Verelo is a pre-2024 shutdown with no figures. No example of a new entrant reaching even $1k MRR. Market is saturated with free tiers: UptimeRobot 50 free monitors (commercial use now allowed per 2026 reports), HetrixTools free 15 monitors, Better Stack, Uptime Kuma (self-host), Cronitor, Healthchecks.io (open source). Omitted: multi-region probe infrastructure, false-positive handling, 24/7 reliability of the monitor itself (an outage of the monitor = churn), SMS costs. White-label agency reports are already in ManageWP, MainWP, Oh Dear. Low support once built, but no free acquisition channel.",
+  "extra_penalty": 10,
+  "extra_penalty_reason": "Only evidence is a founder-reported 8-year outlier with distribution advantages plus a shutdown; free/open-source tiers saturate the market; no realistic path to first 100 customers.",
+  "fin_inputs": {},
+  "better_alternative": "Monitoring bundled into a niche you already serve (e.g., uptime + SSL alerts as part of a WordPress maintenance add-on) rather than a standalone product."
+ },
+ {
+  "name": "Acquire a profitable micro-SaaS ($5-15k/mo profit) with cash or interest-free earn-out",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Infeasible now. At Acquire.com median 3.9x profit (2024-25) or Flippa SaaS 2.5-2.7x, $5-15k/mo profit costs ~$150k-700k; the cited listings ask $119k (837, profit owner-entered), $180k (861 Rubix), $449k (383, 10% churn), $645k (402 Mergify, seller says <20 h/wk support). Budget is $500-1,000: 0.2-0.7% of price. Halal: seller notes 'usually carry a reasonable interest rate' (Flippa guidance); 0% notes exist only anecdotally and for 10-20% of price; SBA loans are interest-bearing; practitioners say earn-outs are unrealistic under $250k. A halal structure would need equity partners (musharaka) or a revenue-share payment schedule, with the risk that the owner is also running ops/support (Mergify 20 h/wk). Due diligence (churn, platform risk, SDE add-backs) costs $1-5k itself. Valid later as a use of profits.",
+  "extra_penalty": 15,
+  "extra_penalty_reason": "Capital required is 150-700x the validation budget; interest-free financing for small deals is rare; cited targets have high support loads or owner-entered profit.",
+  "fin_inputs": {},
+  "better_alternative": "After building cash flow, buy a sub-$30k verified micro-SaaS (e.g., TrustMRR listings at 1-2x revenue) with cash or a musharaka-style revenue share; now, build one of the surviving opportunities."
+ },
+ {
+  "name": "Port a proven Shopify app concept to Wix/BigCommerce/WooCommerce",
+  "verdict": "weakened",
+  "notes": "[skeptic_C] Evidence is weak and partly off-target. 555 Wheely Sales: founder-reported $600/mo after 4 months (Starter Story 2026-05). 638 CartBoss (re-scraped trustmrr.com/startup/cartboss.md): verified $67k/30d but pay-as-you-go SMS (MRR $0, profit margin 45% owner-entered, revenue swings $27-83k/mo), already on Shopify AND Woo, founded 2021, DR56 - not a port, not subscription. 524 Barn2: founder-reported FY2025 plugin portfolio, team, 28.5 owner h/wk, new sales -17.8% YoY, and their own new Shopify app earned $291 in 2025. Positives: Wix pays developers 100% in year 1 then 80% (dev.wix.com), app-market search intent is free; Woo marketplace review is slow and Woo users expect GPL/one-time pricing. Omitted: platform API churn, review delays, low ARPU ($5-15) so 300+ installs needed for $3k/mo, support from non-technical Wix users. <2h/wk plausible for one simple app after launch.",
+  "extra_penalty": 7,
+  "extra_penalty_reason": "Only one founder-reported small example of the actual pattern; other evidence is a different model (SMS pay-as-you-go) and a declining team portfolio.",
+  "fin_inputs": {
+   "price": "$5-15/mo (assumption; Wheely Sales and Wix app-market norms)",
+   "monthly_churn": "5-8% (assumption; SMB store apps, Mergify reported 4%)",
+   "new_customers_m1_6": "0, 5, 10, 15, 20, 25 paying (assumption; Wheely reached ~$600/mo in 4 months)",
+   "cac": "$0 (app-market search; reviews) assumption",
+   "gross_margin": "~78-85% (Wix 0% yr1 then 20% share + 2.5% fee; hosting)",
+   "fixed_costs": "$20-60/mo hosting (assumption)",
+   "startup_cost": "$100-500 (owner builds; developer accounts) assumption"
+  },
+  "better_alternative": "Pick one concept with a verified Shopify incumbent at >$5k MRR and no Wix equivalent; launch on Wix only (100% revenue year 1) before porting further."
+ },
+ {
+  "name": "EPA 608 HVAC technician certification prep",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] No direct evidence (analogue 561 Tree Nerd, different trade, single outlier). The market is saturated with free and cheap options: SkillCat (EPA-approved certifying org) released a free EPA 608 course and online proctored exam; open-exam-prep.com free study guide; ESCO open-book materials online; Kaplan $29; ACCA $84; Udemy practice tests; App Store search shows 12+ EPA 608 prep apps (EPA 608 Pro, EPA 608 Practice, EPA 608 Exam Prep 2026, etc.). The proposed differentiator (bundled proctoring) requires becoming or partnering with an EPA-approved certifying organization; SkillCat already gives that free. Pass bar 70%, Type I open-book, lifetime certificate: one-off, low price ($30-80 total per guides). Trade schools buy institutional bundles via sales. No recurring revenue; ranking against free apps and established sites is unlikely.",
+  "extra_penalty": 11,
+  "extra_penalty_reason": "No direct evidence; a certifying body gives course+proctored exam free; 12+ apps and free guides; one-off low price; differentiator not achievable without EPA approval.",
+  "fin_inputs": {},
+  "better_alternative": "Choose a licensing exam with no free certifying-body course and a higher price point (e.g., state-specific contractor/trade licence law exams), or B2B seat sales to HVAC employers."
+ },
+ {
+  "name": "Professional calculator SaaS for one trade (e.g. low-voltage quoting)",
+  "verdict": "weakened",
+  "notes": "[skeptic_C] Evidence mostly wrong or tiny. 25 NexVolt (re-scraped Starter Story, 2026-11-15): founder-reported ~$1k/mo; launched July 2026, first paying customer Oct 2026; growth via a weekly YouTube pricing show + Shorts, SEO articles, and hand-written cold emails - founder-time heavy. 683 IK-Generator (re-scraped .md) is a FRENCH mileage-allowance tool, not a trade calculator: EUR99/yr, 30d revenue $429, monthly revenue fell from $1.4k (Jan) to ~$110-430 (Aug-Nov), listed for sale at $30k. 11 ProTakeoff (re-scraped .md): Greek takeoff tool, $13/mo, 30d $753, 12m $4,976, Reddit channel. All examples < $1k/mo. Competitors: D-Tools ~$99/mo, Jetbuilt, McCormick, SimplyWise, plus Excel. Small TAM per trade; low support once rate tables are user-entered. <2h/wk credible after year 1 if users maintain their own prices.",
+  "extra_penalty": 7,
+  "extra_penalty_reason": "One example is a different niche/country; all examples <$1k/mo; the only fitting example grew through founder video content and cold email, contrary to the low-effort SEO assumption.",
+  "fin_inputs": {
+   "price": "$19-39/mo (assumption; ProTakeoff $13, D-Tools ~$99)",
+   "monthly_churn": "4-6% (assumption; SMB contractors, Recurly B2B 3.5%)",
+   "new_customers_m1_6": "0, 1, 2, 3, 4, 5 (assumption; NexVolt took ~3 months to first paying customer)",
+   "cac": "$50-150 (cold email/content time; assumption)",
+   "gross_margin": "~90% (Stripe + hosting)",
+   "fixed_costs": "$30-80/mo (assumption)",
+   "startup_cost": "$200-800 (domain, e-sign/payments integration; owner builds) assumption"
+  },
+  "better_alternative": "Free calculator pages for one trade as SEO lead magnets that upsell a paid quote/PDF tier; pick a trade with code-driven math (e.g., NEC conduit fill/voltage drop) where SEO intent is strong."
+ },
+ {
+  "name": "Hardware-companion / tool utility app (ASO intent)",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence audit: 697 LED controller (re-scraped .md): verified $165k/30d but profit margin 33% and revenue tripled May-Nov ($47k->$160k) = paid user acquisition, $6.99/WEEK paywall on functions OEM apps give free; listed for $4.04M: an outlier, not an ASO-only new-entrant model. 803 Stud Finder (re-scraped): revenue fell $13.2k (Jan) -> $5.4k (Oct), App Store sync stale since 2026-11-13, seller exiting; phone-magnetometer stud finding is unreliable (refund/review risk). 805 TollTracker (re-scraped) is a Bulgarian speed-camera warning app - not a hardware companion; Nov spike. Apple tightened Guideline 4.3(b) in June 2026 against apps 'indistinguishable from what is already widely available' and may pull low-effort apps. Halal/ethics: charging weekly subs for free OEM functionality or inaccurate sensor 'tools' borders on deceptive marketing.",
+  "extra_penalty": 12,
+  "extra_penalty_reason": "Top example is a paid-ads outlier at 33% margin; second is declining; third is a different niche; Apple 4.3(b) crackdown; deceptive-paywall ethics risk.",
+  "fin_inputs": {},
+  "better_alternative": "A genuinely differentiated companion app for a specific prosumer device whose OEM app is poor (e.g., a niche lab/hobby instrument), sold as a fair one-time or annual purchase."
+ },
+ {
+  "name": "Self-serve booking SaaS for therapists/psychologists",
+  "verdict": "eliminated",
+  "notes": "[skeptic_C] Evidence 51 (re-scraped trustmrr.com/startup/calendesk.md): verified but not a new-entrant analogue. Founded 2020 (6 years), Poland, DR 68, targets psychologists AND lawyers, coaches, beauty, fitness; price $79-147/mo; 382 subs, MRR $20.7k, -2.4% 30d; revenue flat at $27-36k/mo all of 2026; no margin data. Market is crowded with HIPAA-ready options: SimplePractice (~$49), TherapyNotes (BAA in ToS since Apr 2026), TheraNest $29-89, Jane, Acuity ($69 with BAA), Schedly $9 with BAA, Mint $19, Cal.com. US therapists need a signed BAA, encryption, audit logs, breach liability; Calendly forbids PHI. A solo PR owner would carry HIPAA obligations (security risk analysis, incident response). Acquisition is paid ads/SEO against EHR giants (s_cac already 1). Support: calendar sync, payments, client no-shows: >2h/wk.",
+  "extra_penalty": 10,
+  "extra_penalty_reason": "Sole example is a 6-year-old generalist tool with flat revenue; HIPAA/BAA obligations; crowded by EHRs bundling booking; no free channel.",
+  "fin_inputs": {},
+  "better_alternative": "Booking for a non-clinical, non-HIPAA niche with recurring visits and weak tools (e.g., Islamic schools/tutors, mosque facility rental), or a Calendesk-style white-label for coaches."
+ }
+]
