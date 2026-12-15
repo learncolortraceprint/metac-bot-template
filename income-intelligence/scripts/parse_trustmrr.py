@@ -38,7 +38,7 @@ for line in md.splitlines():
 
 # (b) listing cards: **Name** \ Category \ Revenue \ $x \ Price \ $y ... ](url)
 card = re.compile(r"\*\*(.+?)\*\*\s*\\\s*\\\s*(.+?)\\\s*\\\s*Revenue\\\s*\\\s*(\$[\d.,]+[km]?)\\\s*\\\s*Price\\\s*\\\s*(\$[\d.,]+[km]?)\\.*?\]\((https://trustmrr\.com/startup/[^)]+)\)", re.S)
-for m in card.finditer(md):
+for m in []:  # disabled: /api/ai covers these cards with clean JSON (regex mis-joined cards)
     name, cat, rev, price, url = (g.strip() for g in m.groups())
     if name.startswith("Private") or name.startswith("Anonymous"):
         name = f"{name} ({url.rsplit('/',1)[-1]})"

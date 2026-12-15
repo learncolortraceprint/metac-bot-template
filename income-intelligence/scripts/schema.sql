@@ -98,6 +98,18 @@ CREATE TABLE IF NOT EXISTS opportunities (
   model_id            TEXT REFERENCES business_models(model_id),
   niche               TEXT,
   thesis              TEXT,
+  customer            TEXT,
+  offer               TEXT,
+  price_point         TEXT,
+  primary_channel     TEXT,
+  owner_tasks         TEXT,   -- what still needs a human
+  automatable_tasks   TEXT,
+  unsolved_complaints TEXT,
+  differentiation     TEXT,
+  market_trend        TEXT,
+  key_risks           TEXT,
+  sources             TEXT,
+  notes               TEXT,
   evidence_business_ids TEXT,                    -- comma list of businesses.business_id
   -- scoring (Phase 6)
   s_profit            REAL,   -- /25

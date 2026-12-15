@@ -28,6 +28,10 @@ def upsert(con, table, rec, required):
     for k, v in list(row.items()):
         if isinstance(v, (list, dict)):
             row[k] = json.dumps(v, ensure_ascii=False)
+    if table == "opportunities":
+        subs = ["s_profit","s_automation","s_wtp","s_recurring","s_capital","s_cac","s_time_to_rev","s_defensibility"]
+        if all(isinstance(row.get(k), (int, float)) for k in subs):
+            row["total_score"] = round(sum(row[k] for k in subs) - (row.get("penalty") or 0), 1)
     if table == "businesses":
         row.setdefault("collected_on", today)
     keys = list(row)
@@ -48,7 +52,8 @@ def main():
     spec = {"business": ("businesses", ["name", "source_url"]),
             "niche": ("niches", ["name"]),
             "model": ("business_models", ["model_id", "name"]),
-            "source": ("sources", ["name"])}
+            "source": ("sources", ["name"]),
+            "opportunity": ("opportunities", ["name"])}
     # models first so foreign keys resolve
     lines = []
     for f in files:
