@@ -57,6 +57,13 @@ for bid, nn, ev, prof, rev in con.execute("SELECT business_id,norm_name,revenue_
     if key not in groups or score < groups[key][0]:
         groups[key] = (score, bid)
 con.executemany("UPDATE businesses SET is_primary=1 WHERE business_id=?", [(b,) for _, b in groups.values()])
+# same TrustMRR startup page captured twice under different names (skeptic_A: ids 75/562) -> keep one
+dups = con.execute("""SELECT source_url, MIN(business_id) FROM businesses WHERE is_primary=1 AND source_url LIKE '%/startup/%.md'
+    GROUP BY source_url HAVING COUNT(*)>1""").fetchall()
+for url, keep in dups:
+    con.execute("UPDATE businesses SET is_primary=0 WHERE source_url=? AND business_id<>? AND is_primary=1", (url, keep))
+print("same-page duplicates collapsed:", len(dups))
+con.execute("UPDATE businesses SET source_date='2020-11-07', confidence='low', notes=COALESCE(notes,'')||'; source is a 2020 Indie Hackers post (redated by skeptic audit)' WHERE name LIKE 'Agile Docs%'")
 con.execute("DROP VIEW IF EXISTS v_businesses")
 con.execute("CREATE VIEW v_businesses AS SELECT * FROM businesses WHERE is_primary=1")
 con.commit()
