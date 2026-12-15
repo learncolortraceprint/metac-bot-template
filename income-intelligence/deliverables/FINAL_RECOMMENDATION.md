@@ -21,7 +21,7 @@ What the evidence does support is narrower and still worth doing. The plan is a 
 
 | | 1. Exam-prep course for a compulsory certification | 2. Atlassian Marketplace (Forge) app | 3. Shopify app for an under-served operational niche |
 |---|---|---|---|
-| **Score** (after penalties) | 59–60 (two variants) | 58 | 56 |
+| **Score** (after penalties) | 59 (the top-ranked 60, language-test prep, fails its finances: base case ~$450/mo by month 36, payback month 22) | 58 | 56 |
 | **Why it's here** | Strongest *payment-verified* willingness to pay in the dataset. Tree Nerd Academy (arborist exam prep) made **$40k in 30 days and $307k over 12 months** (verified) from $60–229 one-time sales. A Spanish food-handler course made $22–40k a month (verified, declining). FreeTCF made about $20k a month (verified, declining). | Best low-touch fit: Atlassian bills customers and handles discovery. **0% revenue share on the first $1M** of Forge revenue (2026 terms). Business buyers churn about 2–3% a month. | Most direct verified evidence among subscription apps. Rubix made about $5k in 30 days (verified). The Mergify listing shows **$12.1k/month profit** (broker-listed, verified P&L). **0% Shopify share on the first $1M.** |
 | **Customer** | People who must pass a licence or certification exam | Jira/Confluence admins at small and mid-size teams | Shopify merchants with one specific operational pain |
 | **Revenue type** | One-time (biggest weakness), with renewals or upsells possible | Recurring, per user | Recurring, low price (about $10–20 a month) |
@@ -47,6 +47,8 @@ What the evidence does support is narrower and still worth doing. The plan is a 
 3. **Not yet:** any product build beyond a test, any paid subscription, or any acquisition.
 
 ## Owner-level caveats
+
+- **Build cost versus the test budget.** The validation plan only tests demand. Building the exam-prep product costs more than the test budget: about $2,000 in the base case (and $600 for the Atlassian app, $800 for Shopify). That is a separate approval, made only after a test passes.
 
 - **Building needs more time than running.** The under-2-hours figure applies *once stable*. Building each product (by AI coding agents you supervise, or a contractor) and the first 6–12 months will take more of your time, plausibly 5–10 h/week per active product.
 - **Puerto Rico.** Stripe officially supports PR businesses as US businesses. Act 60's 4% export-services rate *may* apply. Whether SaaS or digital products qualify as export services must be confirmed by a PR tax professional before you rely on it. The models exclude tax.

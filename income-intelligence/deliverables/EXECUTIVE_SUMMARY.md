@@ -15,11 +15,13 @@
 
 | # | Opportunity | Score | Base case, month 36 | Owner h/wk (stable) | Key evidence |
 |---|---|---|---|---|---|
-| 1 | **Exam-prep course for a compulsory certification**: one-time web course, subject expert on revenue share | 59–60 | ~$3.6k/mo net | ~2 | Tree Nerd Academy $40k/30d, $307k/12mo (payment-verified, outlier) |
+| 1 | **Exam-prep course for a compulsory certification**: one-time web course, subject expert on revenue share | 59 | ~$3.6k/mo net | ~2 | Tree Nerd Academy $40k/30d, $307k/12mo (payment-verified, outlier) |
 | 2 | **Atlassian Marketplace (Forge) app** filling a Jira/Confluence gap | 58 | ~$5.1k/mo net | ~2 | 0% revenue share to $1M; Agile Docs $4.1k MRR solo (founder-reported, 2020) |
 | 3 | **Shopify app for an under-served operational niche** | 56 | ~$4.5k/mo net | ~3 | Mergify $12.1k/mo profit (broker P&L); Rubix ~$5k/30d (verified) |
 | alt | Backup SaaS for a growing no-code platform | 54 | ~$3.7k/mo net | ~2 | Cloud Backup for Podio $2.3k MRR, $366k lifetime (verified) |
 
+   - *Note:* the top-scored item (60) is immigration language-test prep (TCF/CELPIP). Its finances fail: in the base case it makes ~$450/mo by month 36 and only pays back in month 22, because the assumed monthly churn is 40%. That is why pick #1 is a *specific* exam without an established leader (59).
+   - The base-case build cost for exam prep is about $2,000, which is above the validation budget. The $450 test only checks demand; building would be a separate decision.
 4. **Recommended next step:** approve the validation plan, **$950 cash ceiling and about 10 weeks**, with kill/continue thresholds fixed in advance. Don't build or buy anything beyond those tests yet.
 
 ## What it takes to hit the profit targets
