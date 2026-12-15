@@ -18,3 +18,7 @@ agent_baserates (failures + benchmark numbers + Puerto Rico specifics).
 - agent_marketplaces done: 185 businesses, 20 niches, 10 sources; 23 Firecrawl scrapes. Raw copied to raw/marketplaces/.
 - agent_trustmrr done: 275 businesses (13 categories + 9 startup .md pages); 23 scrapes. Low-touch clusters: paperwork/legal-form services, niche exam prep, niche job boards, small dev APIs, Chrome extensions, WP maintenance retainers.
 - agent_content done: 132 businesses, 37 niches, 12 sources; 13 scrapes. Affiliate/pSEO/faceless YouTube/KDP low-content/Etsy/microstock show sourced decline; durable = paid B2B data pubs, evergreen memberships, own-channel templates, asset back-catalogues.
+- agent_baserates done: 60 failure records + 11 sources; BENCHMARKS.md (7 topic tables, A/B/C quality). 9 scrapes. Key: indie SaaS median MRR $145, 23.6% reach $1k MRR, 6.1% reach $10k; B2C AI <$50/mo keeps 23% gross revenue retention.
+  Note: a stray write put ~14 vertical-SaaS records into agent_baserates.jsonl mid-run; agent restored its master copy. Checked against agent_b2b at merge.
+- agent_platforms done: 77 businesses, 24 ecosystem niches, 3 sources; 18 scrapes. Best ecosystems for low-touch: Atlassian Marketplace and Google Workspace add-ons (vendor-billed, low rev share, B2B prices); Shopify runner-up.
+- WebSearch: shared cap of ~200 per turn hit by agents late in the run; some figures snippet-only and rated low/C.
