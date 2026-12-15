@@ -66,3 +66,20 @@ print("unique (primary) businesses:", q("SELECT COUNT(*) FROM v_businesses"),
       "| null model:", q("SELECT COUNT(*) FROM businesses WHERE model_id IS NULL"),
       "| with profit:", q("SELECT COUNT(*) FROM v_businesses WHERE monthly_profit_usd IS NOT NULL"),
       "| failed/shut:", q("SELECT COUNT(*) FROM v_businesses WHERE status IN ('failed','shut_down')"))
+
+# 5. Apply skeptic verdicts (Phase 7) if present: analysis/skeptic_verdicts.json = [{name, verdict, notes, extra_penalty, extra_penalty_reason}]
+import json
+SV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "analysis", "skeptic_verdicts.json")
+if os.path.exists(SV):
+    n = 0
+    for v in json.load(open(SV)):
+        cur = con.execute("SELECT penalty, penalty_reasons FROM opportunities WHERE name=?", (v["name"],)).fetchone()
+        if not cur:
+            print("skeptic verdict for unknown opportunity:", v["name"]); continue
+        pen = (cur[0] or 0) + (v.get("extra_penalty") or 0)
+        reasons = "; ".join(filter(None, [cur[1], f"skeptic: {v['extra_penalty_reason']}" if v.get("extra_penalty") else None]))
+        con.execute("""UPDATE opportunities SET skeptic_verdict=?, skeptic_notes=?, penalty=?, penalty_reasons=?,
+            total_score = s_profit+s_automation+s_wtp+s_recurring+s_capital+s_cac+s_time_to_rev+s_defensibility-? WHERE name=?""",
+            (v["verdict"], v.get("notes"), pen, reasons, pen, v["name"]))
+        n += 1
+    con.commit(); print("skeptic verdicts applied:", n)
