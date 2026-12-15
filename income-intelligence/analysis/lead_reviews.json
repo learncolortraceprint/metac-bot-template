@@ -1,0 +1,10 @@
+[
+ {
+  "name": "Backup SaaS for a growing no-code platform (Podio pattern)",
+  "verdict": "weakened",
+  "notes": "Promotion proposed by skeptic_B: direct verified evidence (Cloud Backup for Podio, $366k lifetime, $2.3k MRR on a declining host); set-and-forget scheduled jobs, low onboarding, data-insurance churn profile, marketplace intent traffic. Single example with modest MRR; incumbents (e.g. Rewind/BackHub-type vendors) cover the large platforms, so the niche must be a growing platform with weak native restore and no strong backup app; holding customers' data creates security obligations (encryption, breach liability, SOC2 questions from larger buyers); host API rate limits/terms can change; host may ship native backup.",
+  "extra_penalty": 3,
+  "extra_penalty_reason": "single example; data-custody security burden",
+  "fin_inputs": {}
+ }
+]
