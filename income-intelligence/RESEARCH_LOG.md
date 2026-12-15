@@ -17,3 +17,4 @@ agent_content (newsletters, memberships, affiliate, pSEO, YouTube, KDP, POD, tem
 agent_baserates (failures + benchmark numbers + Puerto Rico specifics).
 - agent_marketplaces done: 185 businesses, 20 niches, 10 sources; 23 Firecrawl scrapes. Raw copied to raw/marketplaces/.
 - agent_trustmrr done: 275 businesses (13 categories + 9 startup .md pages); 23 scrapes. Low-touch clusters: paperwork/legal-form services, niche exam prep, niche job boards, small dev APIs, Chrome extensions, WP maintenance retainers.
+- agent_content done: 132 businesses, 37 niches, 12 sources; 13 scrapes. Affiliate/pSEO/faceless YouTube/KDP low-content/Etsy/microstock show sourced decline; durable = paid B2B data pubs, evergreen memberships, own-channel templates, asset back-catalogues.
