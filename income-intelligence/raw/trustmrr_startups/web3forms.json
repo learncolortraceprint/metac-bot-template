@@ -1,0 +1,8 @@
+{"url":"https://trustmrr.com/startup/web3forms.md","scrapeId":"01a27a65-3695-7162-a6a6-cf374ffbf6cd","fetched":"2026-12-15","cachedAt":"2026-12-14","note":"Key fields transcribed from Firecrawl markdown. Paddle API key expired 2026-11-17 so post-Nov-17 revenue shows $0 (sync artifact, not a real collapse).",
+"name":"Web3Forms","website":"https://web3forms.com/","country":"IN","founded":"2020-12-15","founder":"Surjith S M","x_followers":10151,"provider":"Paddle (API key, expired 2026-11-17)",
+"revenue":{"30d_table":3818,"30d_snapshot":47541,"3m":97135,"6m":232493,"12m":365221,"all_time":377409,"growth_30d_pct":7.3},
+"monthly":{"2025-12":4144,"2026-01":9452,"2026-02":12565,"2026-03":20152,"2026-04":27923,"2026-05":34388,"2026-06":47141,"2026-07":45372,"2026-08":46941,"2026-09":44630,"2026-10":47879},
+"mrr":44757,"active_subscriptions":3249,"profit_margin_30d_pct":95.0,
+"pricing":"Free 250 submissions/month; paid plans","persona":"Developers using modern web tech","users":412000,"funding":"Bootstrapped",
+"tech":"Next.js, Tailwind; Vercel, Hetzner, Cloudflare, Paddle","domain_rating":88,"for_sale":false,
+"recommendations":[["Refgrow","refgrow","SaaS","$3,052","+55.2%",null,"Add referral/affiliate program to any SaaS"],["Stealth Company","anonymous-startup-43","Mobile App","$15,677","-0.9%",null,"Photography app"],["Akal AI Inc.","akal-ai-inc","AI","$3,114","+50.5%",null,"Car dealer lead conversion"],["Stealth Company","startup-01b0eb69e64a","SaaS","$6,765","+48.6%","$125,000","LinkedIn buying-signal automation SaaS"],["Rewarx AI Product Photography Generator","rewarx-ai-product-photography-generator","AI","$3,800","+1.8%",null,"AI product photography for e-commerce"]]}

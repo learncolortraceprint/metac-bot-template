@@ -1,0 +1,12 @@
+{"url":"https://trustmrr.com/startup/ai-toolbox.md","scrapeId":"01a27a64-e5f9-766d-9f04-e8969fc3bd17","fetched":"2026-12-15","note":"Key fields transcribed from Firecrawl markdown",
+"name":"AI Toolbox","website":"https://ai-toolbox.co/","founded":"2024-09-08","founder":"Adi Leviim","provider":"Lemon Squeezy, Polar (API key)",
+"revenue":{"30d":29493,"3m":75111,"6m":121953,"12m":158706,"all_time":166316,"growth_30d_pct":19.2},
+"monthly":{"2026-01":2737,"2026-02":4834,"2026-03":6300,"2026-04":6595,"2026-05":6942,"2026-06":12368,"2026-07":12896,"2026-08":17812,"2026-09":22302,"2026-10":23337,"2026-11":29518},
+"mrr":1161,"mrr_growth_30d_pct":-5.9,"active_subscriptions":131,"visitors_30d":22158,"rev_per_visitor":1.34,"profit_margin_30d_pct":92.0,
+"value_prop":"Folders, full-text search, prompt library and bulk export for ChatGPT, Gemini, Claude and Grok in one Chrome extension",
+"pricing":"Monthly $9.99/platform; Annual $59/platform; Lifetime $99/platform; All Access Lifetime $199; Teams from $12/seat/mo",
+"team_size":"2-5 people","funding":"Bootstrapped","users":40000,"additional":"40k CWS users, 4.6/5 from 1,000+ ratings, Featured badge, 2,100+ paying customers, 49% of attributed sales from organic search; opex < $100/mo; ~5 hrs/week",
+"tech":"Next.js, TypeScript; Node/Express, MongoDB, Redis, DigitalOcean, Cloudflare, OpenAI, Resend, Lemon Squeezy, Polar",
+"channels":"Blog, SEO, Reddit, YouTube, Discord, Product Hunt, Word of mouth, Press & PR, Affiliate","domain_rating":41,
+"for_sale":true,"asking_price":920000,"multiple":"2.6x","offers":7,
+"recommendations":[["Stealth Company","startup-0e18ebf4e600","AI","$5,909","+6.5%","$400,000","AI music remix platform"],["White Glove Content","white-glove-content","Content Creation","$44,791","-23.9%","$475,000","Subscription faceless video content production service for creators and brands"],["Vid.AI","vidai-llc","AI","$44,193","+14.4%","$1,500,000","AI script-to-video generator"],["Car Dealer Tracker","car-dealer-tracker","Mobile Apps","$3,425","+136.2%","$119,000","Profitable organically-grown B2B SaaS (iOS/Android/Web) for independent car dealers and flippers: inventory, auction/recon expenses"],["Stealth Company","private-enterprise-118","Mobile Apps","$53,540","-6.2%","$1,500,000",null]]}

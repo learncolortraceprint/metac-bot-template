@@ -1,0 +1,6 @@
+{"url":"https://trustmrr.com/startup/property-vendors.md","scrapeId":"01a27a65-ba44-75cb-afa0-0177766303ac","fetched":"2026-12-15","note":"Key fields transcribed from Firecrawl markdown",
+"name":"Property Vendors","website":"https://propertyvendors.com/","country":"IE","founded":"2018-03-08","provider":"Stripe (API key)",
+"revenue":{"30d":3812,"3m":9198,"6m":18119,"12m":35143,"all_time":158554,"growth_30d_pct":49.6},
+"monthly":{"2026-01":2668,"2026-02":3435,"2026-03":2487,"2026-04":2744,"2026-05":2731,"2026-06":2965,"2026-07":4131,"2026-08":2610,"2026-09":2207,"2026-10":2886,"2026-11":3351},
+"mrr":404,"active_subscriptions":26,"persona":"Property preservation contractors","audience":"B2B","users":62463,"domain_rating":33,"for_sale":false,
+"recommendations":[["Jiro Build","jiro-build","Design Tools","$8,885","+70.2%",null,"AI-ready design prompts/templates library + site builder"],["Lyro","lyro","AI","$6,249","+29.7%","$23,000","AI song generator"],["TurboStarter","turbostarter","Developer Tools","$3,482","-28.2%","$100,000","SaaS starter kit/boilerplate"],["colorize.cc","colorize-cc","AI","$3,351","-3.0%",null,"AI photo colorization and restoration"],["AIWriteBook","aiwritebook","Content Creation","$4,081","-41.7%",null,"AI book creation platform, 15,700+ authors"]]}

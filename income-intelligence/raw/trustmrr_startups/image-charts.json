@@ -1,0 +1,8 @@
+{"url":"https://trustmrr.com/startup/image-charts.md","scrapeId":"01a27a65-7f06-713a-a7dc-ad151ebdce30","fetched":"2026-12-15","note":"Key fields transcribed from Firecrawl markdown",
+"name":"Image-Charts","website":"https://www.image-charts.com/","country":"FR","founded":"2017-01-02","founder":"Francois-Guillaume Ribreau","provider":"Stripe (API key)",
+"revenue":{"30d":3979,"3m":9216,"6m":23221,"12m":75297,"all_time":548636,"growth_30d_pct":37.0},
+"monthly":{"2026-01":18673,"2026-02":6626,"2026-03":3045,"2026-04":17007,"2026-05":2604,"2026-06":3055,"2026-07":9141,"2026-08":2311,"2026-09":2460,"2026-10":2316,"2026-11":4587},
+"mrr":6009,"mrr_growth_30d_pct":-3.6,"active_subscriptions":48,
+"pricing":"Free; Business $89/mo (paid yearly); Enterprise $224/mo (paid yearly)","persona":"Marketers, business owners, developers, low-code users","audience":"B2B","funding":"Bootstrapped",
+"value_prop":"Chart images via API with Zapier/Make integrations for emails, reports, PDFs","domain_rating":50,"for_sale":false,
+"recommendations":[["Stealth Company","ai-photo-editor-app","Mobile Apps","$65,504","+12.1%","$1,500,000","AI photo aesthetic app"],["Karmable, Inc.","karmable-inc","AI","$50,370","+70.6%",null,"Helps brands show up on AI search; Reddit GTM"]]}

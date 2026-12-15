@@ -1,0 +1,8 @@
+{"url":"https://trustmrr.com/startup/coldsire.md","scrapeId":"01a27a65-7f1e-76df-b47a-1441077d8646","fetched":"2026-12-15","note":"Key fields transcribed from Firecrawl markdown",
+"name":"ColdSire","website":"https://coldsire.com/","country":"US","founded":"2023-05-18","founder":"Imad Bouziani","provider":"Stripe (API key)",
+"revenue":{"30d":8448,"3m":33626,"6m":80341,"12m":222182,"all_time":1064246,"growth_30d_pct":-23.1},
+"monthly":{"2026-01":29830,"2026-02":24611,"2026-03":24422,"2026-04":20058,"2026-05":18470,"2026-06":16827,"2026-07":16048,"2026-08":15139,"2026-09":15246,"2026-10":12804,"2026-11":9620},
+"mrr":11125,"mrr_growth_30d_pct":-23.9,"active_subscriptions":785,"profit_margin_30d_pct":38.0,
+"pricing":"Google Workspace $6/mo per account; Microsoft 365 $6/mo per account; .com domains $15/yr","persona":"Cold emailers, sales teams, agencies","team_size":"2-5 people","users":180,
+"tech":"React; Supabase, Railway, Vercel, Stripe","channels":"Word of mouth, Affiliate","domain_rating":17,
+"for_sale":true,"asking_price":149000,"multiple":"1.5x","offers":30,"seller_message":"180 paying companies, ~1,530 mailboxes, 1,423 domains; two contractors, almost no founder time."}

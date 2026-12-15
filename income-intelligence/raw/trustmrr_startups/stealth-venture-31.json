@@ -1,0 +1,8 @@
+{"url":"https://trustmrr.com/startup/stealth-venture-31.md","scrapeId":"01a27a65-ba31-77cc-ad13-3a973ed49186","fetched":"2026-12-15","cachedAt":"2026-12-14","note":"Key fields transcribed from Firecrawl markdown",
+"name":"Stealth Company (dynamic QR code SaaS)","description":"Claims profitable bootstrapped dynamic QR SaaS, $118K TTM revenue, 30% YoY growth, 38,492 customers.","country":"US","founded":"2026-02-05","provider":"Stripe (API key)",
+"revenue":{"30d":1944,"3m":20598,"6m":79610,"12m":120581,"all_time":120581,"growth_30d_pct":-79.3},
+"monthly":{"2026-02":1211,"2026-03":9447,"2026-04":11905,"2026-05":12798,"2026-06":12407,"2026-07":21019,"2026-08":24515,"2026-09":12103,"2026-10":10637,"2026-11":4275},
+"mrr":7043,"mrr_growth_30d_pct":-6.9,"active_subscriptions":517,"profit_margin_30d_pct":25.0,
+"pricing":"$12/mo Basic, $23/mo Advanced, $56/mo Professional, billed annually","persona":"Small businesses, marketers, restaurants, retailers, event organizers","team_size":"2-5 people","users":39000,
+"tech":"React/Next.js/Tailwind; Node, MongoDB, AWS, Cloudflare, Stripe","channels":"Blog, SEO, Google Ads",
+"for_sale":true,"asking_price":190000,"multiple":"8.1x","offers":2}

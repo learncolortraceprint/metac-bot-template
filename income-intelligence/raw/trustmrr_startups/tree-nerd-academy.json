@@ -1,0 +1,8 @@
+{"url":"https://trustmrr.com/startup/tree-nerd-academy.md","scrapeId":"01a27a65-ba26-7439-8b72-1f36de51a25f","fetched":"2026-12-15","cachedAt":"2026-12-14","note":"Key fields transcribed from Firecrawl markdown",
+"name":"Tree Nerd Academy","website":"https://treenerdacademy.com/","country":"SE","founded":"2025-12-04","founder":"Herman Palmgren","provider":"Stripe (API key)",
+"revenue":{"30d":40250,"3m":117639,"6m":217227,"12m":307296,"all_time":307296,"growth_30d_pct":-8.3},
+"monthly":{"2026-01":466,"2026-02":18832,"2026-03":21517,"2026-04":14469,"2026-05":15493,"2026-06":33229,"2026-07":38886,"2026-08":33224,"2026-09":34236,"2026-10":34940,"2026-11":43625},
+"mrr":0,"visitors_30d":10650,"rev_per_visitor":3.82,"profit_margin_30d_pct":95.0,
+"value_prop":"Pass the ISA Certified Arborist Exam - or get your money back","pricing":"Starter $60; Self-Study $199; Inner Circle $229 (one-time, lifetime updates)","persona":"Arborists","audience":"B2C","users":753,
+"tech":"Next.js, Stripe","domain_rating":6,"for_sale":false,
+"recommendations":[["Dropkiller","dropkiller","E-commerce","$49,511","+28.6%",null,"Subscription product research / ad creatives for e-commerce entrepreneurs"],["NETTIFY","nettify","No-Code","$3,945","-20.3%","$225,000","Website builder for small businesses"],["Coaching Marketing Kit","coaching-marketing-kit","Design Tools","$10,240","+42.4%",null,"Canva templates for digital creators"],["Setup Ai - Chart Analysis","setup-ai-chart-analysis","Mobile Apps","$3,443","-94.4%",null,"AI trade plans from forex/crypto/stock charts"],["Stealth Company","startup-b9a1c98bef27","Mobile Apps","$5,789","+18.5%","$20,000","Christian Bible widget app for women"]]}
