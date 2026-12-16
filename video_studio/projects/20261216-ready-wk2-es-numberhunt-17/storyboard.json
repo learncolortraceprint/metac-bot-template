@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 9.0,
+      "narration": "",
+      "on_screen_text": "Caza de Números 17: Encuentra el 7",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 9.0,
+      "narration": "",
+      "on_screen_text": "Number Hunt 18: Find the 6",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

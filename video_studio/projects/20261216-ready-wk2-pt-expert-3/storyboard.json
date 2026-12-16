@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 6.0,
+      "narration": "",
+      "on_screen_text": "Nível 3: Ache os 2 🐨",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

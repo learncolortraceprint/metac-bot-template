@@ -1,0 +1,12 @@
+topic: ready wk2 en expert 6
+channel: waaw-shorts
+format: short
+created_at: '2026-12-16T14:24:56+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '5'
+  crowd: S
+  seed: 9303
+updated_at: '2026-12-16T14:26:19+00:00'
