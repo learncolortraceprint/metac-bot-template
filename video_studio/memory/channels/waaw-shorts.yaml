@@ -6,12 +6,12 @@
 #      O/Q 8/B b/d p/q l/I 5/S 🐻/🐨 🚓/🚔 😀/😃 (l/I drawn in DejaVu Serif Bold, sans makes them identical),
 #      timer 5 s HARD / 3 s EXPERT, badge on screen, EXPERT has 2 odd ones.
 #      Title: "EXPERT Level N: Find the ___ among the ___ #shorts" (HARD alike; ES DIFÍCIL/EXPERTO Nivel,
-#      PT DIFÍCIL/EXPERT Nível). Script: batches/waaw_ready_hx1.py. Next numbers after hx1: EN HARD 6+,
-#      EN EXPERT 6+, ES DIFÍCIL 4+, ES EXPERTO 3+, PT DIFÍCIL 4+, PT EXPERT 3+.
+#      PT DIFÍCIL/EXPERT Nível). Script: batches/waaw_ready_hx1.py. Next numbers after wk2 (2026-12-16): EN HARD 8+,
+#      EN EXPERT 8+, ES DIFÍCIL 5+, ES EXPERTO 4+, PT DIFÍCIL 5+, PT EXPERT 4+.
 #   3. Every video ends with a 1 s card "SUBSCRIBE for Level N+1 👆" in its language
 #      (PuzzleSpec end_card, end_seconds=1.0).
 #   4. Only the winners: Spot It odd-emoji, Level hidden-letter and (owner OK 2026-12-14) Number Hunt
-#      ("Find the Different Number", code: batches/waaw_batch13.py, next number 17+). EN/ES/PT only. No Indonesian, Arabic,
+#      ("Find the Different Number", code: batches/waaw_batch13.py, next number 19+ after wk2). EN/ES/PT only. No Indonesian, Arabic,
 #      French, Italian or Hindi (another chat makes FR/IT/HI), no flags, phonics, mazes or worksheets.
 #   5. DONE 2026-12-12: 30 "1%" videos re-made (ready/onepct, Drive CanYouFindIt-01..30). #31 not found.
 #   No music, no women, no pigs, no holiday content, no "1%" hooks.
@@ -20,7 +20,7 @@
 #   (O/Q, l/I, 😀/😃) fit only grids up to ~13x22; use 15x26 / 16x28 for bold pairs (b/d, p/q, 8/B, 5/S).
 #   Each .txt ends with a "PINNED COMMENT" block for the owner to post and pin.
 # Older (2026-12-09): ~20 a week, mostly 8 s Level and Spot It, each truly different. Week 1 script:
-#   batches/waaw_ready_w1.py. Regular numbering after w1: EN Level 126+, EN Spot It 26+, ES Nivel 37+, PT Nível 67+.
+#   batches/waaw_ready_w1.py. Regular numbering after wk2 (batches/waaw_ready_wk2.py): EN Level 127+, EN Spot It 27+, ES Nivel 39+, PT Nível 69+.
 # Updated 2026-12-06 from vidIQ channel audit (period 2026-11-04..12-03) + channel_videos.
 name: WaaW Shorts
 slug: waaw-shorts
