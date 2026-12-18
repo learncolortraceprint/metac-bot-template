@@ -1,8 +1,8 @@
 # 10 preguntas de práctica originales: examen de Ley y Negocios de California
 
-**BORRADOR, SIN VERIFICAR.** El experto con licencia en California debe revisar cada pregunta contra la ley vigente antes de usarla. La sección citada indica dónde verificar. Las preguntas son originales; ninguna viene del examen oficial.
+**BORRADOR.** Las preguntas 1–5, 9 y 10 se verificaron contra fuentes públicas el 2026-12-18 (texto del código, CSLB y guías de derecho de retención). Las preguntas 6–8 están pendientes de verificación. Antes del lanzamiento, todas deben revisarse contra el texto oficial en leginfo.legislature.ca.gov. Las preguntas son originales; ninguna viene del examen oficial.
 
-*(English note for the owner: draft only. The expert must verify every answer against the cited law before use.)*
+*(English note for the owner: questions 1–5, 9 and 10 were checked against public sources on 2026-12-18; 6–8 are still unverified. The question on cancellation periods was removed because the law may have changed in 2025. Have the whole set reviewed once against the official code text before launch.)*
 
 ---
 
@@ -44,7 +44,7 @@
 - C) 90 días desde el registro del aviso
 - D) No cambia
 
-*Verificar: Código Civil §8412.*
+*Verificar: Código Civil §8412. Nota: rige el plazo que venza primero (90 días desde la terminación o 60 días desde el registro del aviso).*
 
 **6. (Seguridad)** ¿Qué empleadores de California deben tener un Programa de Prevención de Lesiones y Enfermedades (IIPP) por escrito?
 - A) Solo los que tienen más de 50 empleados
@@ -78,10 +78,10 @@
 
 *Verificar: Código Laboral §1174(d).*
 
-**10. (Contratos)** Un propietario que firma un contrato de mejoras al hogar en su propia casa generalmente tiene derecho a cancelarlo dentro de:
-- A) 24 horas
-- B) 3 días hábiles (5 si el propietario tiene 65 años o más) ✅
-- C) 10 días
-- D) No puede cancelar
+**10. (Derechos de retención)** Si el propietario registra un aviso de terminación, ¿cuánto tiempo tiene un **subcontratista o proveedor** para registrar su lien?
+- A) 15 días
+- B) 30 días ✅
+- C) 60 días
+- D) 90 días
 
-*Verificar: Código Civil §1689.5–1689.7 y Código de Negocios y Profesiones §7159. El experto debe confirmar las condiciones exactas.*
+*Verificar: Código Civil §8414 (el contratista directo tiene 60 días; los demás reclamantes, 30).*
