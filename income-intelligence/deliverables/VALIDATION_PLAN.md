@@ -1,6 +1,15 @@
 # Validation plan: three low-cost experiments
 
-**Status: proposed, awaiting owner approval.** Nothing below has been started.
+**Status: the owner said to start on 2026-12-18. The free phase (weeks 1–3, $0) is under way. Before any money is spent or any account is opened, the owner confirms again at the week-3 decision point.**
+
+**Revised order (stage-gated).**
+1. **Weeks 1–3:** desk research and interviews for A, B and C, all at $0.
+2. **After that:** money goes only to ideas that pass their week-3 rules.
+3. **Exam prep (A) runs first**, because pre-orders give the fastest signal of whether people will pay.
+
+Expected spend: $450–600. The ceiling stays at $950.
+
+**Progress files:** `validation/` (research outputs and the interview kit).
 **Total cash ceiling: $950** (inside the $500–1,000 budget), about 10 weeks, run in parallel.
 Each test produces first-party evidence and has thresholds fixed *before* it starts, so the decision is mechanical.
 
