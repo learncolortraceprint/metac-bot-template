@@ -197,6 +197,9 @@ def render_frames(spec: PuzzleSpec):
     odd_ids: list[int] = []
     while len(odd_ids) < spec.odd_count:   # odd ones far apart, never touching
         i = rng.randrange(n_cells)
+        r_, c_ = divmod(i, spec.cols)   # 2026-12-23: never on the outer ring, so the zoom reveal never clips the circle
+        if spec.rows > 4 and spec.cols > 4 and (r_ in (0, spec.rows - 1) or c_ in (0, spec.cols - 1)):
+            continue
         if all(abs(i // spec.cols - j // spec.cols) + abs(i % spec.cols - j % spec.cols) > 4 for j in odd_ids):
             odd_ids.append(i)
     top, bottom, margin = L["top"], L["bottom"], L["margin"]

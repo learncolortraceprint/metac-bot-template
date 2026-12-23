@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 9.0,
+      "narration": "",
+      "on_screen_text": "Number Hunt 19: Find the 1",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 9.0,
+      "narration": "",
+      "on_screen_text": "Caça aos Números 20: Ache o 8",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 6.0,
+      "narration": "",
+      "on_screen_text": "Level 8: Find the 2 \"S\"s",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

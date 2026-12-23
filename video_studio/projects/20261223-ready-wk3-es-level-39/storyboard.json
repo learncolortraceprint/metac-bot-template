@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "duration": 9.0,
+      "narration": "",
+      "on_screen_text": "Nivel 39: Encuentra la m",
+      "visual": {
+        "kind": "graphic",
+        "asset": "puzzle"
+      },
+      "id": "s01"
+    }
+  ]
+}

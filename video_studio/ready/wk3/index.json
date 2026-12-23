@@ -1,0 +1,202 @@
+[
+ {
+  "file": "EN_HARD-8",
+  "project": "20261223-ready-wk3-en-hard-8",
+  "title": "HARD Level 8: Find the \"O\" among the \"Q\"s #shorts",
+  "kind": "hard",
+  "odd": "O",
+  "crowd": "Q",
+  "grid": "13x22",
+  "seed": 9401
+ },
+ {
+  "file": "EN_HARD-9",
+  "project": "20261223-ready-wk3-en-hard-9",
+  "title": "HARD Level 9: Find the Bear 🐻 among the Koalas 🐨 #shorts",
+  "kind": "hard",
+  "odd": "🐻",
+  "crowd": "🐨",
+  "grid": "12x20",
+  "seed": 9402
+ },
+ {
+  "file": "EN_EXPERT-8",
+  "project": "20261223-ready-wk3-en-expert-8",
+  "title": "EXPERT Level 8: Find the 2 \"S\"s among the \"5\"s #shorts",
+  "kind": "expert",
+  "odd": "S",
+  "crowd": "5",
+  "grid": "15x26",
+  "seed": 9433
+ },
+ {
+  "file": "ES_DIFICIL-5",
+  "project": "20261223-ready-wk3-es-hard-5",
+  "title": "DIFÍCIL Nivel 5: Encuentra la \"d\" entre las \"b\" #shorts",
+  "kind": "hard",
+  "odd": "d",
+  "crowd": "b",
+  "grid": "15x26",
+  "seed": 9404
+ },
+ {
+  "file": "ES_DIFICIL-6",
+  "project": "20261223-ready-wk3-es-hard-6",
+  "title": "DIFÍCIL Nivel 6: Encuentra la patrulla de frente 🚔 entre las 🚓 #shorts",
+  "kind": "hard",
+  "odd": "🚔",
+  "crowd": "🚓",
+  "grid": "13x22",
+  "seed": 9405
+ },
+ {
+  "file": "PT_DIFICIL-5",
+  "project": "20261223-ready-wk3-pt-hard-5",
+  "title": "DIFÍCIL Nível 5: Ache o \"q\" entre os \"p\" #shorts",
+  "kind": "hard",
+  "odd": "q",
+  "crowd": "p",
+  "grid": "14x24",
+  "seed": 9406
+ },
+ {
+  "file": "EN_Level-127",
+  "project": "20261223-ready-wk3-en-level-127",
+  "title": "Find the Odd One Out: \"R\" Among the \"P\"s | Level 127 #shorts",
+  "kind": "level",
+  "odd": "R",
+  "crowd": "P",
+  "grid": "8x12",
+  "seed": 9411
+ },
+ {
+  "file": "EN_SpotIt-27",
+  "project": "20261223-ready-wk3-en-spot-27",
+  "title": "Find the Odd Emoji: Snail Among the Caterpillars | Spot It! Level 27 #shorts",
+  "kind": "spot",
+  "odd": "🐌",
+  "crowd": "🐛",
+  "grid": "7x10",
+  "seed": 9412
+ },
+ {
+  "file": "ES_Nivel-39",
+  "project": "20261223-ready-wk3-es-level-39",
+  "title": "Encuentra el diferente: la \"m\" entre las n | Nivel 39 #shorts",
+  "kind": "level",
+  "odd": "m",
+  "crowd": "n",
+  "grid": "9x13",
+  "seed": 9413
+ },
+ {
+  "file": "ES_SpotIt-40",
+  "project": "20261223-ready-wk3-es-spot-40",
+  "title": "Encuentra el emoji diferente: el cactus entre las palmeras | Nivel 40 #shorts",
+  "kind": "spot",
+  "odd": "🌵",
+  "crowd": "🌴",
+  "grid": "7x10",
+  "seed": 9444
+ },
+ {
+  "file": "PT_Nivel-69",
+  "project": "20261223-ready-wk3-pt-level-69",
+  "title": "Ache o diferente: o \"G\" entre os \"C\" | Nível 69 #shorts",
+  "kind": "level",
+  "odd": "G",
+  "crowd": "C",
+  "grid": "8x11",
+  "seed": 9415
+ },
+ {
+  "file": "PT_SpotIt-70",
+  "project": "20261223-ready-wk3-pt-spot-70",
+  "title": "Ache o emoji diferente: o kiwi entre os melões | Nível 70 #shorts",
+  "kind": "spot",
+  "odd": "🥝",
+  "crowd": "🍈",
+  "grid": "7x10",
+  "seed": 9416
+ },
+ {
+  "file": "EN_NumberHunt-19",
+  "project": "20261223-ready-wk3-en-numberhunt-19",
+  "title": "Find the Different Number: \"1\" Among the 7s | Number Hunt 19 #shorts",
+  "kind": "numberhunt",
+  "odd": "1",
+  "crowd": "7",
+  "grid": "9x14",
+  "seed": 9421
+ },
+ {
+  "file": "EN_NumberHunt-20",
+  "project": "20261223-ready-wk3-en-numberhunt-20",
+  "title": "Find the Different Number: \"9\" Among the 6s | Number Hunt 20 #shorts",
+  "kind": "numberhunt",
+  "odd": "9",
+  "crowd": "6",
+  "grid": "10x15",
+  "seed": 9422
+ },
+ {
+  "file": "ES_NumberHunt-19",
+  "project": "20261223-ready-wk3-es-numberhunt-19",
+  "title": "Encuentra el número diferente: el \"3\" entre los 8 | Caza de Números 19 #shorts",
+  "kind": "numberhunt",
+  "odd": "3",
+  "crowd": "8",
+  "grid": "9x14",
+  "seed": 9423
+ },
+ {
+  "file": "ES_NumberHunt-20",
+  "project": "20261223-ready-wk3-es-numberhunt-20",
+  "title": "Encuentra el número diferente: el \"0\" entre los 6 | Caza de Números 20 #shorts",
+  "kind": "numberhunt",
+  "odd": "0",
+  "crowd": "6",
+  "grid": "10x15",
+  "seed": 9424
+ },
+ {
+  "file": "ES_NumberHunt-21",
+  "project": "20261223-ready-wk3-es-numberhunt-21",
+  "title": "Encuentra el número diferente: el \"4\" entre los 1 | Caza de Números 21 #shorts",
+  "kind": "numberhunt",
+  "odd": "4",
+  "crowd": "1",
+  "grid": "10x16",
+  "seed": 9425
+ },
+ {
+  "file": "PT_NumberHunt-19",
+  "project": "20261223-ready-wk3-pt-numberhunt-19",
+  "title": "Encontre o número diferente: o \"2\" entre os 7 | Caça aos Números 19 #shorts",
+  "kind": "numberhunt",
+  "odd": "2",
+  "crowd": "7",
+  "grid": "9x14",
+  "seed": 9456
+ },
+ {
+  "file": "PT_NumberHunt-20",
+  "project": "20261223-ready-wk3-pt-numberhunt-20",
+  "title": "Encontre o número diferente: o \"8\" entre os 0 | Caça aos Números 20 #shorts",
+  "kind": "numberhunt",
+  "odd": "8",
+  "crowd": "0",
+  "grid": "10x15",
+  "seed": 9427
+ },
+ {
+  "file": "PT_NumberHunt-21",
+  "project": "20261223-ready-wk3-pt-numberhunt-21",
+  "title": "Encontre o número diferente: o \"6\" entre os 5 | Caça aos Números 21 #shorts",
+  "kind": "numberhunt",
+  "odd": "6",
+  "crowd": "5",
+  "grid": "10x16",
+  "seed": 9428
+ }
+]

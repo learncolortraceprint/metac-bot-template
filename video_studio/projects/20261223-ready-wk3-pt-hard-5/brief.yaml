@@ -1,0 +1,12 @@
+topic: ready wk3 pt hard 5
+channel: waaw-shorts
+format: short
+created_at: '2026-12-23T14:25:21+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: q
+  crowd: p
+  seed: 9406
+updated_at: '2026-12-23T14:26:39+00:00'
