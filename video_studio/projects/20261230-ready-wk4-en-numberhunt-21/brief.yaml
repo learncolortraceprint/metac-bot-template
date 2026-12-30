@@ -1,0 +1,12 @@
+topic: ready wk4 en numberhunt 21
+channel: waaw-shorts
+format: short
+created_at: '2026-12-30T14:25:53+00:00'
+status: qc_passed
+factual: false
+kind: puzzle
+puzzle:
+  odd: '8'
+  crowd: '3'
+  seed: 9521
+updated_at: '2026-12-30T14:26:42+00:00'

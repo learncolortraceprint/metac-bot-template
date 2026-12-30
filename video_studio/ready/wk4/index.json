@@ -1,0 +1,202 @@
+[
+ {
+  "file": "EN_HARD-10",
+  "project": "20261230-ready-wk4-en-hard-10",
+  "title": "HARD Level 10: Find the \"F\" among the \"E\"s #shorts",
+  "kind": "hard",
+  "odd": "F",
+  "crowd": "E",
+  "grid": "14x24",
+  "seed": 9501
+ },
+ {
+  "file": "EN_HARD-11",
+  "project": "20261230-ready-wk4-en-hard-11",
+  "title": "HARD Level 11: Find the Mouse 🐁 among the Rats 🐀 #shorts",
+  "kind": "hard",
+  "odd": "🐁",
+  "crowd": "🐀",
+  "grid": "12x20",
+  "seed": 9502
+ },
+ {
+  "file": "EN_EXPERT-9",
+  "project": "20261230-ready-wk4-en-expert-9",
+  "title": "EXPERT Level 9: Find the 2 \"8\"s among the \"3\"s #shorts",
+  "kind": "expert",
+  "odd": "8",
+  "crowd": "3",
+  "grid": "15x26",
+  "seed": 9503
+ },
+ {
+  "file": "ES_DIFICIL-7",
+  "project": "20261230-ready-wk4-es-hard-7",
+  "title": "DIFÍCIL Nivel 7: Encuentra la \"h\" entre las \"b\" #shorts",
+  "kind": "hard",
+  "odd": "h",
+  "crowd": "b",
+  "grid": "15x26",
+  "seed": 9504
+ },
+ {
+  "file": "ES_DIFICIL-8",
+  "project": "20261230-ready-wk4-es-hard-8",
+  "title": "DIFÍCIL Nivel 8: Encuentra el búfalo 🐃 entre los bueyes 🐂 #shorts",
+  "kind": "hard",
+  "odd": "🐃",
+  "crowd": "🐂",
+  "grid": "12x20",
+  "seed": 9505
+ },
+ {
+  "file": "PT_DIFICIL-6",
+  "project": "20261230-ready-wk4-pt-hard-6",
+  "title": "DIFÍCIL Nível 6: Ache o \"6\" entre os \"b\" #shorts",
+  "kind": "hard",
+  "odd": "6",
+  "crowd": "b",
+  "grid": "14x24",
+  "seed": 9506
+ },
+ {
+  "file": "EN_Level-128",
+  "project": "20261230-ready-wk4-en-level-128",
+  "title": "Find the Odd One Out: \"K\" Among the \"X\"s | Level 128 #shorts",
+  "kind": "level",
+  "odd": "K",
+  "crowd": "X",
+  "grid": "8x12",
+  "seed": 9511
+ },
+ {
+  "file": "EN_SpotIt-28",
+  "project": "20261230-ready-wk4-en-spot-28",
+  "title": "Find the Odd Emoji: Donut Among the Bagels | Spot It! Level 28 #shorts",
+  "kind": "spot",
+  "odd": "🍩",
+  "crowd": "🥯",
+  "grid": "7x10",
+  "seed": 9512
+ },
+ {
+  "file": "ES_Nivel-41",
+  "project": "20261230-ready-wk4-es-level-41",
+  "title": "Encuentra el diferente: la \"t\" entre las f | Nivel 41 #shorts",
+  "kind": "level",
+  "odd": "t",
+  "crowd": "f",
+  "grid": "9x13",
+  "seed": 9513
+ },
+ {
+  "file": "ES_SpotIt-42",
+  "project": "20261230-ready-wk4-es-spot-42",
+  "title": "Encuentra el emoji diferente: la tortuga entre las ranas | Nivel 42 #shorts",
+  "kind": "spot",
+  "odd": "🐢",
+  "crowd": "🐸",
+  "grid": "7x10",
+  "seed": 9514
+ },
+ {
+  "file": "PT_Nivel-71",
+  "project": "20261230-ready-wk4-pt-level-71",
+  "title": "Ache o diferente: o \"y\" entre os \"v\" | Nível 71 #shorts",
+  "kind": "level",
+  "odd": "y",
+  "crowd": "v",
+  "grid": "9x13",
+  "seed": 9515
+ },
+ {
+  "file": "PT_SpotIt-72",
+  "project": "20261230-ready-wk4-pt-spot-72",
+  "title": "Ache o emoji diferente: o morango entre as cerejas | Nível 72 #shorts",
+  "kind": "spot",
+  "odd": "🍓",
+  "crowd": "🍒",
+  "grid": "7x10",
+  "seed": 9516
+ },
+ {
+  "file": "EN_NumberHunt-21",
+  "project": "20261230-ready-wk4-en-numberhunt-21",
+  "title": "Find the Different Number: \"8\" Among the 3s | Number Hunt 21 #shorts",
+  "kind": "numberhunt",
+  "odd": "8",
+  "crowd": "3",
+  "grid": "9x14",
+  "seed": 9521
+ },
+ {
+  "file": "EN_NumberHunt-22",
+  "project": "20261230-ready-wk4-en-numberhunt-22",
+  "title": "Find the Different Number: \"0\" Among the 8s | Number Hunt 22 #shorts",
+  "kind": "numberhunt",
+  "odd": "0",
+  "crowd": "8",
+  "grid": "10x15",
+  "seed": 9522
+ },
+ {
+  "file": "ES_NumberHunt-22",
+  "project": "20261230-ready-wk4-es-numberhunt-22",
+  "title": "Encuentra el número diferente: el \"5\" entre los 3 | Caza de Números 22 #shorts",
+  "kind": "numberhunt",
+  "odd": "5",
+  "crowd": "3",
+  "grid": "9x14",
+  "seed": 9523
+ },
+ {
+  "file": "ES_NumberHunt-23",
+  "project": "20261230-ready-wk4-es-numberhunt-23",
+  "title": "Encuentra el número diferente: el \"7\" entre los 4 | Caza de Números 23 #shorts",
+  "kind": "numberhunt",
+  "odd": "7",
+  "crowd": "4",
+  "grid": "10x15",
+  "seed": 9524
+ },
+ {
+  "file": "ES_NumberHunt-24",
+  "project": "20261230-ready-wk4-es-numberhunt-24",
+  "title": "Encuentra el número diferente: el \"9\" entre los 0 | Caza de Números 24 #shorts",
+  "kind": "numberhunt",
+  "odd": "9",
+  "crowd": "0",
+  "grid": "10x16",
+  "seed": 9525
+ },
+ {
+  "file": "PT_NumberHunt-22",
+  "project": "20261230-ready-wk4-pt-numberhunt-22",
+  "title": "Encontre o número diferente: o \"1\" entre os 4 | Caça aos Números 22 #shorts",
+  "kind": "numberhunt",
+  "odd": "1",
+  "crowd": "4",
+  "grid": "9x14",
+  "seed": 9526
+ },
+ {
+  "file": "PT_NumberHunt-23",
+  "project": "20261230-ready-wk4-pt-numberhunt-23",
+  "title": "Encontre o número diferente: o \"3\" entre os 2 | Caça aos Números 23 #shorts",
+  "kind": "numberhunt",
+  "odd": "3",
+  "crowd": "2",
+  "grid": "10x15",
+  "seed": 9527
+ },
+ {
+  "file": "PT_NumberHunt-24",
+  "project": "20261230-ready-wk4-pt-numberhunt-24",
+  "title": "Encontre o número diferente: o \"6\" entre os 9 | Caça aos Números 24 #shorts",
+  "kind": "numberhunt",
+  "odd": "6",
+  "crowd": "9",
+  "grid": "10x16",
+  "seed": 9528
+ }
+]
